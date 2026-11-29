@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-28T16:28:36Z",
-  "html_sha256": "68a48737ef5dfd210ee6f440a37525a379efc7862a785c70ebc0b598505e5564",
+  "fetched_at": "2026-11-29T16:36:35Z",
+  "html_sha256": "19b9718bfe56c63c1c8da118c0095347a6b63798e4bd8dcd250ef715006ae8e2",
   "text_sha256": "0957f32c02a621799bdadb5def8b6fbb420b9f21231d0f70435b8af146476895",
-  "byte_size": 90242,
+  "byte_size": 90350,
   "title": "Early Voting Sites - Clay County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

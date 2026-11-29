@@ -241,9 +241,9 @@ TTY:
 Email form:
 Contact Us
 Flagler County Active Voter Registration Totals
-11/28/26
+11/29/26
 Democrat:
-24,049
+24,052
 Republican:
 52,424
 NPA:
@@ -251,7 +251,7 @@ NPA:
 Other:
 4,570
 Total:
-101,987
+101,990
 Accessibility
 |
 Privacy Policy

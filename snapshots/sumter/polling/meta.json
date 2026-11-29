@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-11-28T16:28:36Z",
-  "html_sha256": "bbf06ecbdba8f468a1cd58881b82453cc97b45bd92732c61190811afbead6b3b",
+  "fetched_at": "2026-11-29T16:36:35Z",
+  "html_sha256": "ffe896441d9c1c6e736eb6e7e3b295c25d4439cb138b921b79c834907eadb266",
   "text_sha256": "52a3dd23cd4a577011c2b8a5cc99f89b73cd0021a0c9b247863cc3bc7128243e",
-  "byte_size": 80704,
+  "byte_size": 80703,
   "title": "Election Day | Sumter County Elections, FL",
   "noncitizen_voting": {
     "present": false,

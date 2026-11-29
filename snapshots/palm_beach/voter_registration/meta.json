@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-11-28T16:28:36Z",
-  "html_sha256": "b637fe9b4ed0da06bccf0780665034257383c9eb4a6e9f00a29a794c960c618b",
+  "fetched_at": "2026-11-29T16:36:35Z",
+  "html_sha256": "a27fe607d9ebda1bc3f24dc406a37be573fd11bdfda353c368a22cd34203a3c9",
   "text_sha256": "71f95d4465b182fa3ae918d4270d6fdaee613c3aa8630d46d299c1bbba5a726b",
-  "byte_size": 68000,
+  "byte_size": 67998,
   "title": "Voter Registration | Palm Beach County Elections, FL",
   "noncitizen_voting": {
     "present": false,

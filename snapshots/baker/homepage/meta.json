@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-28T16:28:36Z",
-  "html_sha256": "e3afb65c875f06ade9fb6bdc1cb6044d74e00d494d929ffa557900f16d439202",
-  "text_sha256": "423ed5acfedc1207fc896824848924beea6c18b5acd6595b30f11287afc61808",
+  "fetched_at": "2026-11-29T16:36:35Z",
+  "html_sha256": "65f247d08f36222c12d10411ee7cf5fcc41e46f100272311de67e2abdb074b64",
+  "text_sha256": "93f868702120dc4efe4552ea888dee17c6181a93ba88394841b024235538d639",
   "byte_size": 6888,
   "title": "votebakerfl.gov | 522: Connection timed out",
   "noncitizen_voting": {

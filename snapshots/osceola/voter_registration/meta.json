@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.voteosceola.gov/en-us/voter-information/how-to-register-to-vote/"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-11-28T16:28:36Z",
-  "html_sha256": "4e66a6f839d8568541d0621ec6bb5fec634363ad1cf50a9ec43ee0e81a524131",
-  "text_sha256": "851a6686ecc042adce514147bff19a87e37fa9b9d72f9390a2914108ddb31442",
-  "byte_size": 54834,
-  "title": "How to Register to Vote – Vote Osceola",
+  "fetched_at": "2026-11-29T16:36:35Z",
+  "html_sha256": "cc66c205cd3a47dc670be2357d898932871ce30847d00500556a65e62024b0e1",
+  "text_sha256": "6390995b05efaa64d1aa41a666856c3b615e15752b644b9c9ed6a3638832de1c",
+  "byte_size": 3184,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

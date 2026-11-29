@@ -2,18 +2,19 @@
   "county": "Sarasota",
   "page_type": "homepage",
   "requested_url": "https://www.sarasotavotes.gov",
-  "final_url": "https://www.sarasotavotes.gov",
+  "final_url": "https://www.sarasotavotes.gov/",
   "redirect_chain": [
-    "https://www.sarasotavotes.gov"
+    "https://www.sarasotavotes.gov",
+    "https://www.sarasotavotes.gov/"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-11-28T16:28:36Z",
-  "html_sha256": "d683a083e80d886177bf57c141eba89fd72748cfa2f381421ccc23a7cba4d8ed",
-  "text_sha256": "8a843fb1db0daef350bc59aa43a9d8567175cc18704fa0b91f3c5d5d0122efdd",
-  "byte_size": 68583,
+  "fetched_at": "2026-11-29T16:36:35Z",
+  "html_sha256": "62f31fbc820d1c13cd6cad50b31e993f99d6115cf164b0a9bcc1b34eb97e6ced",
+  "text_sha256": "0e194161557e30f7daf8e1c88d9a02b4055998e6fdf9a06775340d0d89903396",
+  "byte_size": 91446,
   "title": "Sarasota County Supervisor of Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,
