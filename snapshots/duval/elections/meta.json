@@ -8,12 +8,12 @@
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-29T16:36:35Z",
-  "html_sha256": "6526afce447dacaa989e09701273673b618b6d858599440ff401186d61fee658",
-  "text_sha256": "039b8c8189618daec62cfd2fdce6a92358b2a9d8e144905880c0f8f4d066a446",
-  "byte_size": 99966,
+  "fetched_at": "2026-11-30T20:37:09Z",
+  "html_sha256": "953f41e08680d8162dd37e021f87db67704878501c802fb05fad232cc7499cdb",
+  "text_sha256": "c2d0cce00ec6ae7dad0d1b51def0a30063b27b0549642eca05740d5f5a97a5e3",
+  "byte_size": 83856,
   "title": "Voter Information | Duval County Elections, FL Official Website",
   "noncitizen_voting": {
     "present": false,
@@ -25,7 +25,7 @@
     "terms": [
       "military_overseas_voter"
     ],
-    "count": 6
+    "count": 7
   },
   "error": null
 }

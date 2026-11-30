@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://votebakerfl.gov/precinct-finder/"
   ],
-  "http_status": 522,
+  "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-29T16:36:35Z",
-  "html_sha256": "f55b0fc7efcab64c9c3a9d05b002de95d0c55c54deaa89d5d53f6b19555d97d2",
-  "text_sha256": "8f51975feaeaddf98f82b09601033f0a16c97135dc9146a63666263e0ea43792",
-  "byte_size": 6888,
-  "title": "votebakerfl.gov | 522: Connection timed out",
+  "fetched_at": "2026-11-30T20:37:09Z",
+  "html_sha256": "5df0a60fd2a52b46b7bbc2c2973ed1f30b9d7f8cfe72d39f58298ff8ca1e6c29",
+  "text_sha256": "fd251add43a41d2d8627d2836dd57f37031ccc17b0cfd826db9f94e16da0635f",
+  "byte_size": 13068,
+  "title": "Baker County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

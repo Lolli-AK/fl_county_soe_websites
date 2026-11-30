@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://votebakerfl.gov"
   ],
-  "http_status": 522,
+  "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-29T16:36:35Z",
-  "html_sha256": "65f247d08f36222c12d10411ee7cf5fcc41e46f100272311de67e2abdb074b64",
-  "text_sha256": "93f868702120dc4efe4552ea888dee17c6181a93ba88394841b024235538d639",
-  "byte_size": 6888,
-  "title": "votebakerfl.gov | 522: Connection timed out",
+  "fetched_at": "2026-11-30T20:37:09Z",
+  "html_sha256": "6dbcad5b8d9ed0321c7b120e759f020f62b6e98cdace0f12679861b28b0e846f",
+  "text_sha256": "0056a7599a81fe5064c686842ac99d59befc8edc9b3047c7902c142daf10935a",
+  "byte_size": 25611,
+  "title": "Baker County Supervisor of Elections � Civic Template",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

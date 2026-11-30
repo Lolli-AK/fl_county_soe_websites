@@ -110,7 +110,7 @@ Elections
 Election Results
 Election Results
 Please choose from the list below. Results are listed from most current - 1996.
-83 Result(s) Found
+84 Result(s) Found
 2026 Primary Election Results
 Election Day: August 18, 2026
 Interactive Results for the 2026 Primary Election
@@ -118,6 +118,12 @@ Interactive Results for the 2026 Primary Election
 (PDF, 17KB)
 2026 Primary Precinct Level Results
 (PDF, 300KB)
+2026 General Election Results
+Interactive Results
+2026 General Election Summary Results
+(PDF, 19KB)
+2026 General Election Precinct Results
+(PDF, 339KB)
 2026 City of Flagler Beach Election Results
 Election Day: March 3, 2026
 2026 City of Flagler Beach Election Summary Results
@@ -172,13 +178,6 @@ Election Day: March 7, 2023
 2023 Town of Beverly Beach - Official Election Summary Results Report
 (PDF, 41KB)
 2023 City of Flagler Beach and Town of Beverly Beach Interactive Results
-2022 General Election Results
-Election Day: November 8, 2022
-2022 General Election Official Election Summary Results Report
-(PDF, 2MB)
-2022 General Election Official Precinct-Level Results Report
-(PDF, 263KB)
-2022 General Election Interactive Results
 Page
 1
 2
@@ -241,7 +240,7 @@ TTY:
 Email form:
 Contact Us
 Flagler County Active Voter Registration Totals
-11/29/26
+11/30/26
 Democrat:
 24,052
 Republican:

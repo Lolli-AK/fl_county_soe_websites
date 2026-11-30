@@ -8,12 +8,12 @@
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-29T16:36:35Z",
-  "html_sha256": "2b73a82aa87d90b23548ac52b4c5a85a8cf671e9701b8790ac868a601fcd6244",
-  "text_sha256": "eb93c8c5ad1d30a4fa2265c3f0ead8bd94d81d65fe45c95cc1c617f43a3fb128",
-  "byte_size": 77524,
+  "fetched_at": "2026-11-30T20:37:09Z",
+  "html_sha256": "4a9456f5f1ca9972c421ff1cb0286953ea4b6e9226e49a5f5a01e6d30bc4ceb0",
+  "text_sha256": "371b6b031e4cfd5805cd517505c9957638cdf1611fcf08dcc32a94c451846937",
+  "byte_size": 61954,
   "title": "Request a Ballot  | Duval County Elections, FL Official Website",
   "noncitizen_voting": {
     "present": false,
@@ -27,7 +27,7 @@
       "uocava_form",
       "military_overseas_voter"
     ],
-    "count": 38
+    "count": 39
   },
   "error": null
 }
