@@ -9,13 +9,18 @@ name: freshness
 # "Captured" means the snapshot step, or the resume step after it, succeeded.
 # Commits are the wrong signal: a zero-diff run commits nothing by design.
 #
-# Scheduled at 22:00 UTC because GitHub starts the 08:00 daily cron hours late
-# (12:00-16:00 is typical), and 30h back from here always reaches the previous
-# day's run. One missed day trips it.
+# Checked every 3 hours. A once-a-day check missed a real hole: GitHub started
+# the 08:00 daily run as late as 20:35 UTC in late November, so when no run
+# started on 2026-12-01 the 22:00 check still saw the Nov 30 capture (25h old),
+# and by the next day's check the Dec 2 05:05 run had landed. The gap was 32h
+# and nothing fired. Normal day-to-day gaps between captures have stayed under
+# 29h (max 28.1h through Dec 2), and every real miss was 32h or more, so 30h
+# still separates the two; checking every 3 hours flags a miss within 3h of
+# crossing it.
 
 on:
   schedule:
-    - cron: "0 22 * * *"
+    - cron: "15 */3 * * *"
   workflow_dispatch: {}
 
 permissions:
