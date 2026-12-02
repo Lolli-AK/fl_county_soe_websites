@@ -137,73 +137,97 @@ Stay in the know.
 Here you’ll find all of the important dates for upcoming elections in Orange County, including registration deadlines, early voting windows, public meeting schedules, and more.
 VOTER STATISTICS
 Registered Active Voters
-as of 11/29/2026
+as of 11/30/2026
 Switch to details
 Switch to summary
 Party
 Count
 Percentage
 Dem.
-329,473
-39.37%
+330,645
+39.40%
 Rep.
-230,072
-27.49%
+230,387
+27.46%
 Other
-34,305
+34,393
 4.10%
 NPA
-243,081
+243,700
 29.04%
 Total
-836,931
+839,125
 100%
 Party Name
 Count
 Florida Democratic Party
-329,473
+330,645
 NO PARTY AFFILIATION
-243,081
+243,700
 Republican Party Of Florida
-230,072
+230,387
 Independent Party of Florida
-19,125
+19,167
 Boricua Party
-3,215
+3,221
 America First Party of Florida
-2,774
+2,781
 Conservative Party of Florida
-2,487
+2,496
 Libertarian Party of Florida
-2,125
+2,132
 Constitution Party of Florida
-1,081
+1,084
 Coalition With A Purpose Party
-1,005
+1,011
 American Solidarity Party of Florida
-808
+813
 Green Party of Florida
-747
+749
 Ecology Party of Florida
-357
+358
 Party for Socialism and Liberation – Florida
-264
+263
 Florida Forward Party
 250
 We the People Florida
-55
+56
 Jeffersonian Party of Florida
 6
 MGTOW Party
 6
 Total
-836,931
+839,125
 Vote By Mail Standing Request Totals
-as of 11/29/2026
+as of 11/30/2026
 Election Name
 Count
+2027 Belle Isle General
+23
+2027 Belle Isle Runoff
+23
+2027 Edgewood General
+23
+2027 Ocoee General
+23
+2027 Ocoee Runoff
+23
+2027 Orlando General
+28
+2027 Orlando Runoff
+28
+2027 Windermere General
+23
+2027 Winter Garden General
+24
+2027 Winter Garden Runoff
+24
+2027 Winter Park General
+25
+2027 Winter Park Runoff
+25
 Permanent VBM requests 2027-2028
-1,590
+1,626
 BY THE NUMBERS
 Get a quick snapshot of elections in Orange County. We highlight key statistics that capture the scale, accuracy, and impact of our election operations.
 8

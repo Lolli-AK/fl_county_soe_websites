@@ -759,13 +759,19 @@ Voting System Post Election Audit Report
 document seq
 4.00
 2026 General Election
-2 documents
+4 documents
 Official Election Summary Report
 document seq
 1.00
 Official Statement of Votes Cast
 document seq
 2.00
+Voter Turnout Analysis
+document seq
+3.00
+Voting System Post Election Audit Report
+document seq
+4.00
 qualifying office
 2509 Crill Ave, Suite 900
 Palatka, FL 32177

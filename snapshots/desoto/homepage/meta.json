@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-30T20:37:09Z",
-  "html_sha256": "f715d3084cd7ccef07cf79122165c39f6653fa367782a721e0d2b56233575a80",
-  "text_sha256": "48a7cf5a5bc650471d249a29ef8ca299954e81aaf7582d048946bbcbdaf81182",
-  "byte_size": 107427,
+  "fetched_at": "2026-12-02T05:10:27Z",
+  "html_sha256": "c3fd21fba4fb6a2d6aab08eac8111f10d2f5fb693e933babf23cea245da4a5b4",
+  "text_sha256": "7ec7a91b31f51f08ce53a86385f2a8cdb39d32beedeeff804bdc974c1743b87e",
+  "byte_size": 86061,
   "title": "DeSoto, FL – DeSoto County elections website.",
   "noncitizen_voting": {
     "present": false,
@@ -21,11 +21,9 @@
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 4
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }

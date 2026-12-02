@@ -147,7 +147,7 @@ View All News
 /CivicAlerts.aspx
 Follow Us on Facebook
 Calendar
-November 2026
+December 2026
 S
 M
 T
@@ -155,6 +155,8 @@ W
 T
 F
 S
+29
+30
 1
 2
 3
@@ -185,12 +187,17 @@ S
 28
 29
 30
+31
 1
 2
-3
-4
-5
-There are no published events in current month.
+Wed, Dec. 2
+Voter Education @ Lecanto High School
+Fri, Dec. 4
+Voter Outreach @ Christmas Tree Lighting
+Thu, Dec. 10
+Voter Outreach @ The Reserve at Citrus
+Sat, Dec. 19
+Voter Outreach @ Market at the Depot
 View All Events
 /Calendar.aspx
 Election Dates

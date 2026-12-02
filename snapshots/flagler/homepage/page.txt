@@ -105,12 +105,15 @@ Select the Escape key to close the menu. Focus will then be set to the first men
 Search
 Home
 [rotating image slideshow removed for determinism]
+2027 City Elections
+Election Day: March 2, 2027
+Voter Registration Deadline: February 1, 2027
+The City of Flagler Beach and Town of Beverly Beach have elections scheduled for March 2, 2027. The City of Bunnell does not have an election scheduled in 2027.
+2027 City Elections
 2026 General Election
 Election Day: November 3, 2026
-Voter Registration Deadline: October 5, 2026
-2026 General Election Information
 Election Results
-Election results will be available after 7:00 PM on Election Day. Thank you for voting!
+Flagler County turnout was 15th in the state! Thank you for voting!
 Flagler County Election Results
 Statewide Election Results
 Vote by Mail
@@ -122,12 +125,6 @@ Election Results
 Events
 News
 Events
-01
-Dec
-2026
-Matanzas High School Registration Drive
-December 01, 2026
-The Elections Office visits high schools to help students get a head start on voting and being involved in their community. By pre-registering at age 16, students can take action early and be ready to vote as soon as they turn 18
 26
 Feb
 2027
@@ -206,7 +203,7 @@ TTY:
 Email form:
 Contact Us
 Flagler County Active Voter Registration Totals
-11/30/26
+12/2/26
 Democrat:
 24,052
 Republican:

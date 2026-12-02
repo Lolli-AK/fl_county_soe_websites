@@ -42,7 +42,7 @@ Notify Me allows you to subscribe to an unlimited number of email lists. Receive
 Read on...
 View All News
 /CivicAlerts.aspx
-November 2026
+December 2026
 Sun
 Mon
 Tue
@@ -50,6 +50,8 @@ Wed
 Thu
 Fri
 Sat
+29
+30
 1
 2
 3
@@ -80,12 +82,13 @@ Sat
 28
 29
 30
+31
 1
 2
-3
-4
-5
-There are no published events in current month.
+Fri, Dec. 25
+Christmas Day
+Christmas Day
+Read on...
 View All Events
 /Calendar.aspx
 Contact Us

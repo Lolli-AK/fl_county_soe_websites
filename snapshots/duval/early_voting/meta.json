@@ -6,24 +6,26 @@
   "redirect_chain": [
     "https://www.duvalelections.gov/236/Early-Voting"
   ],
-  "http_status": 404,
+  "http_status": 200,
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-11-30T20:37:09Z",
-  "html_sha256": "e5348e88a0bbdfe08bd2c5321967642ebb5fc62fcdd9d57283979f9582065021",
-  "text_sha256": "b69c386a3eb36207ccf2aafb71b177108949cca2c76722d5463c007bdbc1a62c",
-  "byte_size": 33057,
-  "title": "Custom404 • Duval County Elections, FL • CivicEngage",
+  "fetched_at": "2026-12-02T05:10:27Z",
+  "html_sha256": "11181ae0a658fdc9544ea04d98655b7c9b96335bbe3ea340878408a39d0124cb",
+  "text_sha256": "0061ba2d46713f6b9a50118b1e20066766416c27a8d9ab3b91dfc57e2c8ca059",
+  "byte_size": 56195,
+  "title": "Early Voting | Duval County Elections, FL Official Website",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 1
   },
   "error": null
 }
