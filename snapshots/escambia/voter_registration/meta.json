@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-02T05:10:27Z",
-  "html_sha256": "b0f3faf4907f1ebc47ea6d1b71c5a2c50f8d5ad8e63d95d5add18fe41dbcd258",
+  "fetched_at": "2026-12-03T09:34:26Z",
+  "html_sha256": "76f90bd9eee59ce1620d3ed01b2d4a1b0f31e41ed1aa6a633b900d10c5fed1bb",
   "text_sha256": "05e78e87b50435a73fce10eccc8b0d429ea8d2c6abaa8f665a8b2b09207b3319",
-  "byte_size": 43276,
+  "byte_size": 43357,
   "title": "Register to Vote",
   "noncitizen_voting": {
     "present": false,

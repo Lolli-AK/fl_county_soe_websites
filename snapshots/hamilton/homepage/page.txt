@@ -140,11 +140,11 @@ Request a Mail Ballot
 Become a Poll Worker
 Early Voting
 Candidate Financial Reporting Login
-Voter Totals as of: 12/01/2026
+Voter Totals as of: 12/02/2026
 Democrats
-2,368
+2,367
 Republicans
-3,817
+3,818
 Other
 1,071
 Total

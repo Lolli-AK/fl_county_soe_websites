@@ -2,19 +2,18 @@
   "county": "Marion",
   "page_type": "homepage",
   "requested_url": "https://www.votemarion.gov",
-  "final_url": "https://www.votemarion.gov/",
+  "final_url": "https://www.votemarion.gov",
   "redirect_chain": [
-    "https://www.votemarion.gov",
-    "https://www.votemarion.gov/"
+    "https://www.votemarion.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-02T05:10:27Z",
-  "html_sha256": "af5b5891397b299286749888d7dea595cfec98f9015e6fb49f999ecefa878ae3",
-  "text_sha256": "3a9e0170d79c7f7c7134ce58c3fda68ddbbb4f00f3423829d20fe1217c1b2868",
-  "byte_size": 74168,
+  "fetched_at": "2026-12-03T09:34:26Z",
+  "html_sha256": "70cb816c68eddffe480dec2606565d82af8ac1c9af62ef3df562cf89a484e935",
+  "text_sha256": "427cf16cad2316487e329face3d32da344cc30d802a276cdcb9b74b5e900e5a4",
+  "byte_size": 69461,
   "title": "Marion County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

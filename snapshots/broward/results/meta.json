@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-02T05:10:27Z",
-  "html_sha256": "66d7e7b2998971b0475a0125f4ecc7a0b3761247587e97486e5ecfc7deede460",
+  "fetched_at": "2026-12-03T09:34:26Z",
+  "html_sha256": "6df590d3cc7a90726feb4e9910157bc70da5b08049c01afc17f936c9aa0f0f88",
   "text_sha256": "108fce37537efe5d120ca92d6c88b7c4573a008d190b65a06f6ebdeb6571f00d",
-  "byte_size": 54319,
+  "byte_size": 54340,
   "title": "Election Results Information | Broward County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

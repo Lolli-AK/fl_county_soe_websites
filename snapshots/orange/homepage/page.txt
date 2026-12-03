@@ -137,59 +137,59 @@ Stay in the know.
 Here you’ll find all of the important dates for upcoming elections in Orange County, including registration deadlines, early voting windows, public meeting schedules, and more.
 VOTER STATISTICS
 Registered Active Voters
-as of 11/30/2026
+as of 12/02/2026
 Switch to details
 Switch to summary
 Party
 Count
 Percentage
 Dem.
-330,645
-39.40%
+329,454
+39.41%
 Rep.
-230,387
-27.46%
+229,669
+27.47%
 Other
-34,393
+34,245
 4.10%
 NPA
-243,700
-29.04%
+242,673
+29.03%
 Total
-839,125
+836,041
 100%
 Party Name
 Count
 Florida Democratic Party
-330,645
+329,454
 NO PARTY AFFILIATION
-243,700
+242,673
 Republican Party Of Florida
-230,387
+229,669
 Independent Party of Florida
-19,167
+19,106
 Boricua Party
-3,221
+3,207
 America First Party of Florida
-2,781
+2,783
 Conservative Party of Florida
-2,496
+2,472
 Libertarian Party of Florida
-2,132
+2,115
 Constitution Party of Florida
-1,084
+1,072
 Coalition With A Purpose Party
-1,011
+1,007
 American Solidarity Party of Florida
-813
+808
 Green Party of Florida
-749
+742
 Ecology Party of Florida
-358
+355
 Party for Socialism and Liberation – Florida
-263
+264
 Florida Forward Party
-250
+246
 We the People Florida
 56
 Jeffersonian Party of Florida
@@ -197,9 +197,9 @@ Jeffersonian Party of Florida
 MGTOW Party
 6
 Total
-839,125
+836,041
 Vote By Mail Standing Request Totals
-as of 11/30/2026
+as of 12/02/2026
 Election Name
 Count
 2027 Belle Isle General
@@ -209,13 +209,13 @@ Count
 2027 Edgewood General
 23
 2027 Ocoee General
-23
+25
 2027 Ocoee Runoff
-23
+25
 2027 Orlando General
-28
+38
 2027 Orlando Runoff
-28
+37
 2027 Windermere General
 23
 2027 Winter Garden General
@@ -223,11 +223,11 @@ Count
 2027 Winter Garden Runoff
 24
 2027 Winter Park General
-25
+27
 2027 Winter Park Runoff
-25
+27
 Permanent VBM requests 2027-2028
-1,626
+1,645
 BY THE NUMBERS
 Get a quick snapshot of elections in Orange County. We highlight key statistics that capture the scale, accuracy, and impact of our election operations.
 8
@@ -236,7 +236,7 @@ Languages our composite ballots are provided in.
 Community partners who have joined Adopt-A-Precinct since it began.
 263
 Voting precincts ready to serve voters across Orange County.
-50,020
+59,413
 Voters tracking their Vote-by-Mail ballot using BallotTrax.
 Latest News
 Orange County Supervisor of Elections Condemns Hate Symbols Near Early Voting Location

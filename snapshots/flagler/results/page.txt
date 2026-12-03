@@ -10,12 +10,8 @@ Instagram
 Contact Us
 English
 Select this as your preferred language
-Spanish
-Select this as your preferred language
 English
 is your current preferred language.
-Spanish
-Select this as your preferred language
 Open
 Search
 Menu
@@ -240,17 +236,17 @@ TTY:
 Email form:
 Contact Us
 Flagler County Active Voter Registration Totals
-12/2/26
+12/3/26
 Democrat:
-24,052
+24,067
 Republican:
-52,424
+52,532
 NPA:
-20,944
+20,980
 Other:
-4,570
+4,589
 Total:
-101,990
+102,168
 Accessibility
 |
 Privacy Policy

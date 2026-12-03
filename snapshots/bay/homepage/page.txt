@@ -163,15 +163,15 @@ Election Worker Resources
 Election Worker Login
 Active Registered
 Voters
-(12/01/2026)
+(12/02/2026)
 Democrats
-24,627
+24,622
 Republicans
-76,410
+76,399
 Other
-29,738
+29,740
 Total
-130,775
+130,761
 Upcoming Elections
 All Upcoming Elections
 Municipal Super Tuesday
@@ -197,7 +197,7 @@ All Upcoming Dates
 Stay Up to Date
 Bay County
 Supervisor of Elections
-posted 1 day ago
+posted 2 days ago
 🗳🗳2027 Municipal Election Notice
 Cities with offices up for election:
 📍 Lynn Haven

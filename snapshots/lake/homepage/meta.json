@@ -2,19 +2,18 @@
   "county": "Lake",
   "page_type": "homepage",
   "requested_url": "https://www.lakevotes.gov",
-  "final_url": "https://www.lakevotes.gov/",
+  "final_url": "https://www.lakevotes.gov",
   "redirect_chain": [
-    "https://www.lakevotes.gov",
-    "https://www.lakevotes.gov/"
+    "https://www.lakevotes.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-02T05:10:27Z",
-  "html_sha256": "f8763b7c48465188705842cd25ce6e129d9ac40410c72aa3f0a274db32789f1f",
-  "text_sha256": "fe6326e8b536ca4d96b452e0abd6540e0a603848d58f461acf04385d9faf58ec",
-  "byte_size": 128767,
+  "fetched_at": "2026-12-03T09:34:26Z",
+  "html_sha256": "ca2ebaa3f667cb6ea28e1cb4af58425a24cdffd52a27c7f63324f95b5ed11336",
+  "text_sha256": "0947317a34c97fb2ed2181c4d915405a9ecca77940a5546cfc61f3d85c49ab5f",
+  "byte_size": 106244,
   "title": "Lake County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

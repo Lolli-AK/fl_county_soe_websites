@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-02T05:10:27Z",
-  "html_sha256": "c838957141d52f2169dabfd8954171751bc0a28b2f0e451034acbc31019cd8f8",
+  "fetched_at": "2026-12-03T09:34:26Z",
+  "html_sha256": "05b8a5341b5af805800d768f853eb654d1faf079527a8ffe99122d15c2abdcb5",
   "text_sha256": "7753095405fd5aed12b8201fd081b2c845deff57678a05e888ef69cfd9b5e6eb",
-  "byte_size": 91834,
+  "byte_size": 91836,
   "title": "Precinct Finder - Clay County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

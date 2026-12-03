@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-02T05:10:27Z",
-  "html_sha256": "06be01829bdacd188755a186efa83ee3172eda2634fac1a9537353bdda90cfb5",
-  "text_sha256": "e7c1a48586b5de269764e071b05576d11a0c42b307b12083856da52405a5015b",
+  "fetched_at": "2026-12-03T09:34:26Z",
+  "html_sha256": "73f8624090a34bee996a2e31cab9ea642e4930d23985aac744c9dadb94fa5e97",
+  "text_sha256": "ed58fb77b6ec4e7d423361d12f7f773deaf86c813cbfdf17350a71b7bae3a093",
   "byte_size": 70577,
   "title": "Home | Flagler County Elections Office",
   "noncitizen_voting": {
