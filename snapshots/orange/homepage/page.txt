@@ -62,8 +62,6 @@ Access voting materials and assistance in multiple languages.
 Know Your Rights
 Learn about your rights as a voter and how to protect them.
 Upcoming Elections
-Election Center
-Your One-Stop Shop for the 2026 General Election
 Election Calendar
 View key election dates and deadlines in one place.
 2026 Voter Guide
@@ -137,69 +135,69 @@ Stay in the know.
 Here you’ll find all of the important dates for upcoming elections in Orange County, including registration deadlines, early voting windows, public meeting schedules, and more.
 VOTER STATISTICS
 Registered Active Voters
-as of 12/02/2026
+as of 12/03/2026
 Switch to details
 Switch to summary
 Party
 Count
 Percentage
 Dem.
-329,454
+329,486
 39.41%
 Rep.
-229,669
+229,691
 27.47%
 Other
-34,245
+34,272
 4.10%
 NPA
-242,673
-29.03%
+242,669
+29.02%
 Total
-836,041
+836,118
 100%
 Party Name
 Count
 Florida Democratic Party
-329,454
+329,486
 NO PARTY AFFILIATION
-242,673
+242,669
 Republican Party Of Florida
-229,669
+229,691
 Independent Party of Florida
-19,106
+19,113
 Boricua Party
-3,207
+3,210
 America First Party of Florida
-2,783
+2,788
 Conservative Party of Florida
-2,472
+2,473
 Libertarian Party of Florida
-2,115
+2,114
 Constitution Party of Florida
-1,072
+1,073
 Coalition With A Purpose Party
-1,007
+1,011
 American Solidarity Party of Florida
-808
+811
 Green Party of Florida
-742
+744
 Ecology Party of Florida
 355
 Party for Socialism and Liberation – Florida
 264
 Florida Forward Party
-246
+247
 We the People Florida
-56
+57
 Jeffersonian Party of Florida
 6
 MGTOW Party
 6
 Total
-836,041
+836,118
 Vote By Mail Standing Request Totals
-as of 12/02/2026
+as of 12/03/2026
 Election Name
 Count
 2027 Belle Isle General
@@ -207,27 +205,27 @@ Count
 2027 Belle Isle Runoff
 23
 2027 Edgewood General
-23
+22
 2027 Ocoee General
-25
+24
 2027 Ocoee Runoff
-25
+24
 2027 Orlando General
-38
-2027 Orlando Runoff
 37
+2027 Orlando Runoff
+36
 2027 Windermere General
-23
+22
 2027 Winter Garden General
 24
 2027 Winter Garden Runoff
 24
 2027 Winter Park General
-27
+26
 2027 Winter Park Runoff
-27
+26
 Permanent VBM requests 2027-2028
-1,645
+1,648
 BY THE NUMBERS
 Get a quick snapshot of elections in Orange County. We highlight key statistics that capture the scale, accuracy, and impact of our election operations.
 8

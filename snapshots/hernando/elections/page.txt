@@ -8,11 +8,12 @@ Resources
 Unofficial Voter Turnout
 Canvassing Board Information
 Early Voting Locations
-Election Worker
-Adopt-A-Precinct
+Election Worker Information
 Election Worker Positions
-Enrollment Paperwork
 Requirements & Application
+Enrollment Paperwork
+Adopt-A-Precinct
+Florida Polling Place Procedure Manual
 Election Preparation Reports
 Offices Up for Election
 Past Election Results
@@ -35,7 +36,7 @@ Canvassing Board Information
 Canvassing Board Information
 Early Voting Locations
 View an interactive map showing locations for early voting.
-Election Worker
+Election Worker Information
 Gather information for election workers.
 Election Preparation Reports
 Election Resource Allocation Reports

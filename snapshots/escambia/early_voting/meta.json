@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-03T09:34:26Z",
-  "html_sha256": "dfc2cea90d010ca638b0d91daaf8addc63e3759c0d6f29fca919d125fbf495f7",
+  "fetched_at": "2026-12-04T16:31:20Z",
+  "html_sha256": "06297d6a1ed5b80afd28cc600d700178c223cc002bbec16fbc178549af7633c3",
   "text_sha256": "4478240ad52bb785ca0b5c0c32180d85c1e91b2855fbb84a1273244aa7b54d8d",
-  "byte_size": 37974,
+  "byte_size": 37893,
   "title": "Early Voting Locations",
   "noncitizen_voting": {
     "present": false,

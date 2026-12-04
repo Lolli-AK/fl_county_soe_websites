@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-03T09:34:26Z",
-  "html_sha256": "88be79c4dfb4d36b8a435f397d769c0f5d7a7fc30f85420012c988cae8527dc6",
+  "fetched_at": "2026-12-04T16:31:20Z",
+  "html_sha256": "0d47e35bdfd27b4065c01845a624d0fe0fd5eeacad42ac812bcd46c3476cfac5",
   "text_sha256": "ae3ceb4fe13e7711c729845957811f7bb5b9bd8b8615cd133eb7e3875d7de1b6",
-  "byte_size": 45550,
+  "byte_size": 45535,
   "title": "Charlotte County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,
