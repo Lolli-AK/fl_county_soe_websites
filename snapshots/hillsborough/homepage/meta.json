@@ -2,18 +2,19 @@
   "county": "Hillsborough",
   "page_type": "homepage",
   "requested_url": "https://www.votehillsborough.gov",
-  "final_url": "https://www.votehillsborough.gov",
+  "final_url": "https://www.votehillsborough.gov/",
   "redirect_chain": [
-    "https://www.votehillsborough.gov"
+    "https://www.votehillsborough.gov",
+    "https://www.votehillsborough.gov/"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-04T16:31:20Z",
-  "html_sha256": "e4f19003af9896197d132cccb4cefaa88813f919004722f773fd4c033742be5f",
-  "text_sha256": "e8aeedebcc278000f5e0be5de19d8e481250b3b785e579695af3d659f7c070d1",
-  "byte_size": 54434,
+  "fetched_at": "2026-12-05T16:40:30Z",
+  "html_sha256": "40fabaa6916434ae1d2c05e1d6a6423e8d4eb971bc04d5b9437e63fa2ce8623d",
+  "text_sha256": "56857d56a321d4efa42bb3a132bf4d89ae96eb8b64d8868085f846003813b9fb",
+  "byte_size": 76336,
   "title": "Hillsborough County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

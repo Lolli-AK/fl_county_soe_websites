@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-04T16:31:20Z",
-  "html_sha256": "212afd8504572f602664e6f0aacc8718ded206717c9bd1cefae73c1276bf0ae8",
+  "fetched_at": "2026-12-05T16:40:30Z",
+  "html_sha256": "9ed060b6a0adaacd26810b05a2075d1c54c1f109795c5f8cb928b89efcd1255b",
   "text_sha256": "f120a24dc68a1ac70ce1ff69006aba443ac0aed854c4367db2223f10556a5992",
-  "byte_size": 44928,
+  "byte_size": 44847,
   "title": "EscambiaVotes.gov",
   "noncitizen_voting": {
     "present": false,

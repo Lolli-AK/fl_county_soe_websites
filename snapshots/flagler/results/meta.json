@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-04T16:31:20Z",
-  "html_sha256": "52dbdc3f9857811cedf5c53c368218bcf042bc4295f77c3c6fa132a4b935d8be",
-  "text_sha256": "b2213f2ee2d4b7beb0ff963c7ef07d98a04e23bace75b4684c2cb9d248be0640",
+  "fetched_at": "2026-12-05T16:40:30Z",
+  "html_sha256": "18ff1235d06de80dcc449cd4f8b82921a7468e148dd22c25f13c75e3f8b00dc2",
+  "text_sha256": "e9fddc42e0b73978cf163a719191d047a3ee256ad67cfe84ab4a548a5ce75cd4",
   "byte_size": 77548,
   "title": "Election Results | Flagler County Elections Office",
   "noncitizen_voting": {

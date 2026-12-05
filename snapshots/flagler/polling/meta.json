@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-04T16:31:20Z",
-  "html_sha256": "5d2f86fe1e81d3aa4d51a3370ae03093700aaa15f96fb5394d5b4faf201870db",
-  "text_sha256": "f4756d0da3a64178509c1e4750a01491d8c8f8366e58ec88e81dd1d6b8e17b8b",
+  "fetched_at": "2026-12-05T16:40:30Z",
+  "html_sha256": "744e6ed020a7122bc20cf59a07550fa185e4a628be4effd5721a2e6cbf0a2514",
+  "text_sha256": "06dc6f77175cde643c9957e0bc5ac390b064907dad7e253f4dc4b20e57de1a79",
   "byte_size": 48295,
   "title": "Find Your Precinct | Flagler County Elections Office",
   "noncitizen_voting": {

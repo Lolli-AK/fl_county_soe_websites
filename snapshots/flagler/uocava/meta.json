@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-04T16:31:20Z",
-  "html_sha256": "40342dcd0dd2cbdc90f8f881a8ddb4eaee5ab8984a1240f2a3e77094a679d2d3",
-  "text_sha256": "248b0af0b4c5bb0e828b68a62f46006d3b077931dd84a7f6935c82a6d6971a66",
+  "fetched_at": "2026-12-05T16:40:30Z",
+  "html_sha256": "bc64c6e350083b97392617fe46144ee3682e61af07ecd0b8283fc56b300592c5",
+  "text_sha256": "63ca62d02b57d5c283c82de99991cab7ef1a47666e8c3621f873d9a0949dc802",
   "byte_size": 64764,
   "title": "Military Overseas Voting | Flagler County Elections Office",
   "noncitizen_voting": {
