@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "9970c75689d10289ac7a1f60e33774e5097302b9b518cdda5c32c99d996b2189",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "b9cb2876de77ce2d123b36fda3b8f758feadc41938cf4468620919d827f03948",
   "text_sha256": "fdc8f37335ac2650a811f83b44614931afd109d7c2c2371540914226b6b5ae5a",
-  "byte_size": 62907,
+  "byte_size": 62950,
   "title": "Military & Overseas Voters | Palm Beach County Elections, FL",
   "noncitizen_voting": {
     "present": false,

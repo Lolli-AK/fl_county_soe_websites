@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "a2a683ad975bbaadef6c6804f994c88b8fa612ae9d8f8c491fa43b27c671cc87",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "ebe45996efa51d7f4a76165a55c434dfec4c9820d8429cadae78595b7f38bec2",
   "text_sha256": "d561e6c08ea51f464c91ce8c4752638105497715acf40ba0079b92b53dd02e88",
-  "byte_size": 50499,
+  "byte_size": 50522,
   "title": "Voting Precincts | Hillsborough County Elections, FL",
   "noncitizen_voting": {
     "present": false,

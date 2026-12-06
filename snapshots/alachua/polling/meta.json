@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "6e8ce5ea76b16ab5d5f91cf0fcf987bbb785aa91d41d79d8eaad958c2239975a",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "1107d267a2af12b167130a1fd6ba55da40a1b6233c09c3108317a8e97a74c5be",
   "text_sha256": "f40d20a8566c81e9e125a52cfd7cc045ea66efaff6803a42a964475db3ce00dd",
-  "byte_size": 44367,
+  "byte_size": 44268,
   "title": "Precinct Voting | Alachua County Elections, FL",
   "noncitizen_voting": {
     "present": false,

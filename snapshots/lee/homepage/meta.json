@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "a2a50fe5e0549cc00ff5db35c9161c80057db8002d146eb70a0b34a8d05cf8ce",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "ad2012aec52227b1a202d06e26e8344c7f0c150adbf62ce34dbbd7cc68963e7b",
   "text_sha256": "89f9660f4116b4f5faeb1f1bd0b97c085c9b9dcd11df0dfee68a80126e908173",
-  "byte_size": 113067,
+  "byte_size": 113188,
   "title": "Lee County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "bc27243f45e180c37318c2e0237929450e71a0a7c93ac1f705fde4928bb69488",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "b9b9d730c9994aeda422ec0a63ddbde1fc8d6f9db0ff222415750cea69c7a7e5",
   "text_sha256": "4aaceef59fe35d99ecc2e5fd01968eca0271a3e0d51297653ccc62ae214c672d",
-  "byte_size": 48694,
+  "byte_size": 48675,
   "title": "Military & Overseas Voting | Polk County SOE, FL",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "412bf67f7643240689574c26507094aa810fc9537f09050aa33d5cf445c92baa",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "977fd02bcfd68cefd04995afd79a0931d362bcf9ee778cb0dd4957210b13b25e",
   "text_sha256": "fda8158a23c04ba560e0ed7735922bac4a57ff86969f2a632b22143a03340d80",
-  "byte_size": 51874,
+  "byte_size": 51741,
   "title": "Election Information | Hernando County SOE, FL",
   "noncitizen_voting": {
     "present": false,

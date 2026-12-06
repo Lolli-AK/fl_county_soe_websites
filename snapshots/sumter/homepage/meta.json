@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "dadac5a1bbdc6863ed9e6d1bbc3b035920ab048e5b22c8c95bfe5237f614d0ba",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "547b4e7b2a60f7ad5f1872a99ed2a3e79bb5cd4bc5967be92f2c93dd0e120618",
   "text_sha256": "891b0d815149e9bd46b7cfebfb61e1a77a52d4215c80781c430649ef2a64a6e1",
-  "byte_size": 72550,
+  "byte_size": 72508,
   "title": "Sumter County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

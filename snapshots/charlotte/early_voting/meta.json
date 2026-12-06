@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "e69a318fcad78e466f60a30a9e2834cdfed9f6ef17c196385414fe81100591e6",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "1a347cff5fbe9ee815466011d8b32e2017fa0278bf15650e543a7f31289bdd68",
   "text_sha256": "8d20bad8e56a2f64e92512d9995651fec824e61fc2b293ab285824ccf66d6c29",
-  "byte_size": 58355,
+  "byte_size": 58288,
   "title": "Early Voting Locations | Charlotte County Elections, FL",
   "noncitizen_voting": {
     "present": false,

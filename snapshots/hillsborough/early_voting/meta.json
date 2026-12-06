@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "2478ce83b52e60df949deaa734325567d34b7a5c27d9952bd9b5e974631a3c74",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "c3af22eb43128207327771c47cef195934d62a806bee941bcb9dbb005c0939f3",
   "text_sha256": "63fad4fd5d43079adc1fc94d84c0cdb25cd2b87d7b9e7002ddac9251212d30f4",
-  "byte_size": 69453,
+  "byte_size": 69495,
   "title": "Early Voting | Hillsborough County Elections, FL",
   "noncitizen_voting": {
     "present": false,

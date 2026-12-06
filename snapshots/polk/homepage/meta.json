@@ -2,19 +2,18 @@
   "county": "Polk",
   "page_type": "homepage",
   "requested_url": "https://www.polkelections.gov",
-  "final_url": "https://www.polkelections.gov/",
+  "final_url": "https://www.polkelections.gov",
   "redirect_chain": [
-    "https://www.polkelections.gov",
-    "https://www.polkelections.gov/"
+    "https://www.polkelections.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "e3dd80e61f414d6f781403dfe0b35458b6ba76bda4f7266b1f0c060f24260bee",
-  "text_sha256": "f664d2b34d60ff89296d059dc16cc5031f3555592ddd2095d63f8bb659db1dcc",
-  "byte_size": 99782,
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "d00b5ecdddf28975f22788badbddfb3f93ee05f0e26b74e6f648ee6d41415279",
+  "text_sha256": "f4bb007a22222b41ad3cc2822f5c53e9a6a268b8097a98e3f2aed10d6f0c6737",
+  "byte_size": 77407,
   "title": "Polk County SOE, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

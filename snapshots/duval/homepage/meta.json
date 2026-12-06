@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "eab2f20f66a9a4bf971b6fad90b6c7e0b4f46c0698c18ba604775aeb318f3244",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "e31d5d6f0b6a1f58fec47f83eccb2938d5d593cb7c1bd180b29c173cf7063b43",
   "text_sha256": "55b7ae699278907a3f5ab6777357078014884a2df47859fb5075226f961a6d3f",
-  "byte_size": 71242,
+  "byte_size": 71132,
   "title": "Duval County Elections, FL Official Website | Official Website",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "c056b672d88671a54944468ab2e1a2534576c14ee002dcc31bca58f0832abbc4",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "11a54eedb3bed81d6b8b17c720e002b7dd1e5cf0ac429c2f897eaa3cc9226b8d",
   "text_sha256": "2370049399b85930acb8213e4eba778278c770303ec4c8ddcb329ee0077a4bd2",
-  "byte_size": 67159,
+  "byte_size": 67180,
   "title": "Upcoming Elections | Collier County Elections, FL",
   "noncitizen_voting": {
     "present": false,

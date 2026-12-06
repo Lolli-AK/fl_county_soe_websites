@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "7f267256a4f7ef2542f75e7e5e56eddb18de66780860f3be68ff584608f13ac2",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "8324b21d5bfebbd089b17ef0ae0717afba642d4a7f0391de4cd967d5ec1c8358",
   "text_sha256": "dab25ad0828957e23f8294129f984731489b01b7395a6edc0f358a1bc3efb782",
-  "byte_size": 83195,
+  "byte_size": 83302,
   "title": "Find My Precinct | Collier County Elections, FL",
   "noncitizen_voting": {
     "present": false,

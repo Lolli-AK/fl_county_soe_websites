@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "ed717d607d42d662b298929e62473d0581e6752d164648f85e787c9ad79cd746",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "8436ae51b99e3f0d8d7709f819d9f333451cb4d62c0c45fbd35849e8b4b00e77",
   "text_sha256": "07db868a949bb6081fcc4f0c2c0d88d5467a268a6aca790837489577aa67c542",
-  "byte_size": 67923,
+  "byte_size": 67853,
   "title": "Marion County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

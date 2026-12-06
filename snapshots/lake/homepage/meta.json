@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "954929589004b1b68c1872bcc9995c2d07cbe5ac8bb422120ec8b55776e63d30",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "e59cc5d58a39b7badcbde0f131bd2314cb49870f76b896d10c99d4dc09b35cf5",
   "text_sha256": "0947317a34c97fb2ed2181c4d915405a9ecca77940a5546cfc61f3d85c49ab5f",
-  "byte_size": 106244,
+  "byte_size": 106134,
   "title": "Lake County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "a7977203a1ba0a53b26695530ee4048b7288996993e5aaaeeed23517a1d4e761",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "b2d390500f5d9d34e4bc5082b565e9217dd199f2346f7db48fb850f5505ddfd5",
   "text_sha256": "41b7e0592bec6262b7154ed8bdc70b1a8d589ca23f806b7ccd4738cfd00ab46b",
-  "byte_size": 45999,
+  "byte_size": 45868,
   "title": "Voter Registration | Lake County Elections, FL",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "3c7bc5a885967f3928e8598dcc2f7cdac8e0f80bea241bf9bf141a874b40da68",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "42bb6918d742fdf11d691ef774154c83323b1ed5bde093a77ef2ff23ac8cc9c1",
   "text_sha256": "8d245739efc8052cf0fd8553255bea72e98a110d2b40da9d4cc6a3f9eb0fb2d1",
-  "byte_size": 46275,
+  "byte_size": 46168,
   "title": "How Do I Register to Vote? | Lee County Elections, FL",
   "noncitizen_voting": {
     "present": false,

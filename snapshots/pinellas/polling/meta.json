@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "0197bfed59f29de1b1911ecdc30dd27f231fd62a468703a1a0fed1643f440ac7",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "44c1340c7aa0c84a357646d36f02745377a334d4d1be876db81ed6889100364f",
   "text_sha256": "f245b788e5439dd7ba636223fa10c98f629ba1b827ecc5886e81caeba2b00538",
-  "byte_size": 45897,
+  "byte_size": 45800,
   "title": "Find Precinct & Polling Place | Pinellas County Election, FL",
   "noncitizen_voting": {
     "present": false,

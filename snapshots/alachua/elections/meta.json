@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-05T16:40:30Z",
-  "html_sha256": "b24b4dee3fef22b52f58d3bd3e51b48203e38bbde2ea8d4f038b5f7b9a97475f",
+  "fetched_at": "2026-12-06T16:41:27Z",
+  "html_sha256": "78b60fea619b8f40a49469046921ec971badbacf5503848d24cc356db8ebdc8e",
   "text_sha256": "b73376806e9154015c3f8fe79417105cf2e71cbcc8ab9c87ccba45b85f7c77ba",
-  "byte_size": 45897,
+  "byte_size": 45798,
   "title": "Upcoming Elections | Alachua County Elections, FL",
   "noncitizen_voting": {
     "present": false,
