@@ -2,19 +2,18 @@
   "county": "Alachua",
   "page_type": "homepage",
   "requested_url": "https://www.votealachua.gov",
-  "final_url": "https://www.votealachua.gov/",
+  "final_url": "https://www.votealachua.gov",
   "redirect_chain": [
-    "https://www.votealachua.gov",
-    "https://www.votealachua.gov/"
+    "https://www.votealachua.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-06T16:41:27Z",
-  "html_sha256": "1fb395ec384123f04deb9304a22b367a2c52d0acf5bf1236fdc49d8c7db39f42",
-  "text_sha256": "7f491ab8de882c6ebac632a6281bbee5b109170d3e0c6ea51d287a1f06d5bd30",
-  "byte_size": 50440,
+  "fetched_at": "2026-12-07T21:10:02Z",
+  "html_sha256": "5ae9d33847fe2630058f13be1894e633cc239d2227c13e775a728cab0d0b011c",
+  "text_sha256": "97c8ccf879f9e49b70262f961919d245b7a5657b116fb538b17faaf67741026c",
+  "byte_size": 48939,
   "title": "Alachua County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

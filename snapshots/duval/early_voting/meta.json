@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-06T16:41:27Z",
-  "html_sha256": "9d77ca985c99766e11b7f5446263b88136ce5d9352cbe97f4de7e4b73c9c1e43",
+  "fetched_at": "2026-12-07T21:10:02Z",
+  "html_sha256": "11150003097127371a7f9577589b5ec1835eaa67f3879bee5115ad4cd43eae21",
   "text_sha256": "7b7df8d769ea1f8c72c4b1de54c4badf67ce0699b7ac0187994e6b76f005647a",
-  "byte_size": 79256,
+  "byte_size": 79446,
   "title": "Early Voting | Duval County Elections, FL Official Website",
   "noncitizen_voting": {
     "present": false,

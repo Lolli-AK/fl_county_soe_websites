@@ -2,19 +2,18 @@
   "county": "Charlotte",
   "page_type": "homepage",
   "requested_url": "https://www.soecharlottecountyfl.gov",
-  "final_url": "https://www.soecharlottecountyfl.gov/",
+  "final_url": "https://www.soecharlottecountyfl.gov",
   "redirect_chain": [
-    "https://www.soecharlottecountyfl.gov",
-    "https://www.soecharlottecountyfl.gov/"
+    "https://www.soecharlottecountyfl.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-06T16:41:27Z",
-  "html_sha256": "b5c2e5f5bbefa3e05fa77eb2507559add9cf54a5eadc2512ec6e0c313d58ebb2",
-  "text_sha256": "9dcb26a006a17ca0c9b5003ecbd38660a1256d377b86ef7fe49d2c99d5e7a4e5",
-  "byte_size": 47461,
+  "fetched_at": "2026-12-07T21:10:02Z",
+  "html_sha256": "8faeb1b6a7eb398527ae1fa44846c2a59ffe2ede1b003bd85e6b7ae968211973",
+  "text_sha256": "ae3ceb4fe13e7711c729845957811f7bb5b9bd8b8615cd133eb7e3875d7de1b6",
+  "byte_size": 45425,
   "title": "Charlotte County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

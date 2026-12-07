@@ -135,41 +135,41 @@ Stay in the know.
 Here you’ll find all of the important dates for upcoming elections in Orange County, including registration deadlines, early voting windows, public meeting schedules, and more.
 VOTER STATISTICS
 Registered Active Voters
-as of 12/05/2026
+as of 12/06/2026
 Switch to details
 Switch to summary
 Party
 Count
 Percentage
 Dem.
-329,542
+329,546
 39.41%
 Rep.
-229,719
+229,722
 27.47%
 Other
-34,307
+34,310
 4.10%
 NPA
-242,687
+242,695
 29.02%
 Total
-836,255
+836,273
 100%
 Party Name
 Count
 Florida Democratic Party
-329,542
+329,546
 NO PARTY AFFILIATION
-242,687
+242,695
 Republican Party Of Florida
-229,719
+229,722
 Independent Party of Florida
 19,124
 Boricua Party
 3,212
 America First Party of Florida
-2,797
+2,800
 Conservative Party of Florida
 2,478
 Libertarian Party of Florida
@@ -195,9 +195,9 @@ Jeffersonian Party of Florida
 MGTOW Party
 6
 Total
-836,255
+836,273
 Vote By Mail Standing Request Totals
-as of 12/05/2026
+as of 12/06/2026
 Election Name
 Count
 2027 Belle Isle General

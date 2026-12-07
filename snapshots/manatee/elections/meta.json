@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-06T16:41:27Z",
-  "html_sha256": "584cf5593b867706ca598707511252165d485f77d6ecbd53f70ef353d398a870",
-  "text_sha256": "fbb6b766c869b364b05b863313d55fc697663fd7f2b89642bfb3048ea43d2839",
+  "fetched_at": "2026-12-07T21:10:02Z",
+  "html_sha256": "949665567eae5079c89a5269c054d65c2d903b93a6211b3a7570830645d57d57",
+  "text_sha256": "1a6e5afb92d1181c55eac55831dc0b9bce2c50c9a2d435abb4768e8ebc6cf126",
   "byte_size": 105523,
   "title": "Election Dates - Vote Manatee",
   "noncitizen_voting": {
