@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:10:02Z",
-  "html_sha256": "3a25698bfac3ee8daf63a7b196efdb8a0b66760ecbfafc150fa6ced03deb6adc",
+  "fetched_at": "2026-12-08T20:01:31Z",
+  "html_sha256": "475b83e4e3d4778e9dd0d6c53a5b19682727f0844606937b2a9f7da611ae9c43",
   "text_sha256": "73465d2eeb4243e6cf06715b43cba45f8e995caecbbce0f7e17db587663f2984",
-  "byte_size": 44158,
+  "byte_size": 44239,
   "title": "Absentee Voting and Registration",
   "noncitizen_voting": {
     "present": false,

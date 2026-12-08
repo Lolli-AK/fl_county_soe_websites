@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:10:02Z",
-  "html_sha256": "dc2fdcfdec16f927b6db6eaf8aa48fec75dd3ebb87c5c731a2089ff29c375fac",
+  "fetched_at": "2026-12-08T20:01:31Z",
+  "html_sha256": "75af2d4a1a81eba5a78cfe41b1dc9d7ad47ce5b9ef4a68979abd8e19fa7c46f2",
   "text_sha256": "ff8cf2051f375149c1171c9fee67f9e24a12c4ac229fc0672fbca6509668057f",
-  "byte_size": 75723,
+  "byte_size": 75721,
   "title": "Seminole County Supervisor of Elections Announces Polling Location Changes & New Interactive Polling Place Map; New Voter Information Cards Mailed to 45,000 Voters – voteseminole.gov",
   "noncitizen_voting": {
     "present": false,

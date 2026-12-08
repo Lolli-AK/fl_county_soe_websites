@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:10:02Z",
-  "html_sha256": "3e607314afcf8a82c043365daddacb5f1e6e91b91f6513c165451575ca7fc9e3",
-  "text_sha256": "e12dfb6d28668b438e844351da38552b7bc2f98ba6304f0fbb63510d7c7dcdf4",
+  "fetched_at": "2026-12-08T20:01:31Z",
+  "html_sha256": "90216df58dfe169c65c7395044581524752b83d53099fcd113dfecebf627592e",
+  "text_sha256": "44389ab84ddf6e98f89a79e05e21f70106cbbe24278c342e9d8360e348bc66eb",
   "byte_size": 101932,
   "title": "Register to Vote - Vote Manatee",
   "noncitizen_voting": {

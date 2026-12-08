@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-07T21:10:02Z",
-  "html_sha256": "870fc2ef22de82bde5c87a3e8c5ee3497f6f48a25e6b64b43c44019ced02bd74",
+  "fetched_at": "2026-12-08T20:01:31Z",
+  "html_sha256": "f065d2dbac72df73c3750cc14797c149eaab0d01cfd34c16c441e9dd258035af",
   "text_sha256": "d0557511c07d6c728b37a82f7f68ec3dc4507fe9ae781c9abbf0469bd67a0840",
-  "byte_size": 81697,
+  "byte_size": 81695,
   "title": "Election Results Archive by Year – voteseminole.gov",
   "noncitizen_voting": {
     "present": false,
