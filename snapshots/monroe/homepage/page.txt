@@ -85,14 +85,14 @@ Supervisor of Elections
 Monroe County
 Active Registered Voters
 Democratic
-14,949
+14,960
 Republican
-25,486
+25,493
 Others
-15,039
+15,040
 Total
-55,474
-Last updated 2026-12-08
+55,493
+Last updated 2026-12-09
 Monroe County Supervisor of Elections
 The Official Website of Monroe Co FL Supervisor of Elections
 Welcome
@@ -147,8 +147,6 @@ View Upcoming Elections
 Dates to Remember
 Marathon Office only - Closed for Move
 11/30/2026 - 1/3/2027
-Key West Office only - Closed for Maintenance
-12/4/2026
 Christmas - All Offices Closed
 12/23/2026 - 12/27/2026
 New Year's Holiday - All Offices Closed

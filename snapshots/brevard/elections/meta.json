@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-08T20:01:31Z",
-  "html_sha256": "4d49dc127dccc72aa2782551aa26d12df7f5da45eeb3cde1deb5624c15fc4f3f",
-  "text_sha256": "6eb22617e0d85bfb22a8026c736e1f2ca3e5c2e39e544a647960413b89c55507",
-  "byte_size": 117153,
+  "fetched_at": "2026-12-09T22:54:22Z",
+  "html_sha256": "a113048960e6e2b7186eb9253013378afc7254631765f56428a0d54a78b1b175",
+  "text_sha256": "8066e5de94ffbd8c7d63bf03c96450f6c388c5a9ccf943caff149687d8618b1e",
+  "byte_size": 120009,
   "title": "Brevard County Supervisor of Elections > Election Information > Current Elections",
   "noncitizen_voting": {
     "present": false,
@@ -23,10 +23,11 @@
   "uocava": {
     "present": true,
     "terms": [
+      "uocava",
       "fvap",
       "military_overseas_voter"
     ],
-    "count": 2
+    "count": 4
   },
   "error": null
 }

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-08T20:01:31Z",
-  "html_sha256": "09a952ef4dc8a1c010b2f7d5468e54820cd640674e1576ce58ddeef0750ef949",
+  "fetched_at": "2026-12-09T22:54:22Z",
+  "html_sha256": "38dfa0cfae4a180ed27f6b2c54d9463face3dbd2077333c31a1952150f0888c1",
   "text_sha256": "7e76a5b3ae7499fb67716c8f33d1eba20aefea406c89b146f5531c365bd8a456",
-  "byte_size": 97077,
+  "byte_size": 97075,
   "title": "Early Voting Locations - Vote Manatee",
   "noncitizen_voting": {
     "present": false,

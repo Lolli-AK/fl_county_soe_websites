@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-08T20:01:31Z",
-  "html_sha256": "e5b860af1ee208a664189c7b0cff38f1d8fcd1901eaa71983578104c64a9354c",
-  "text_sha256": "d87e1715dd9ca859e7246f5fa40d9f40860a6ea9f732bb93ec9a8539ddd757ff",
-  "byte_size": 114043,
+  "fetched_at": "2026-12-09T22:54:22Z",
+  "html_sha256": "50db429009e9e12ed4c92c6ba36b0a6e26080d837284ac708f73eddeb8f51f6d",
+  "text_sha256": "e411f45247f35f98d416bd2f09944b0ad68a3d12cf155ce6ec7a0834c8cca545",
+  "byte_size": 124980,
   "title": "Orange County Supervisor of Elections | Karen Castor Dentel | Florida",
   "noncitizen_voting": {
     "present": false,
@@ -23,9 +23,10 @@
   "uocava": {
     "present": true,
     "terms": [
+      "uocava",
       "military_overseas_voter"
     ],
-    "count": 2
+    "count": 3
   },
   "error": null
 }
