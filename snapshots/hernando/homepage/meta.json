@@ -2,18 +2,19 @@
   "county": "Hernando",
   "page_type": "homepage",
   "requested_url": "https://www.hernandovotes.gov",
-  "final_url": "https://www.hernandovotes.gov",
+  "final_url": "https://www.hernandovotes.gov/",
   "redirect_chain": [
-    "https://www.hernandovotes.gov"
+    "https://www.hernandovotes.gov",
+    "https://www.hernandovotes.gov/"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-09T22:54:22Z",
-  "html_sha256": "5f6b77fdfa4dce4d131d8f6e3987c0b7eaa2b97b1200f4e97e770b6b9410c6fb",
-  "text_sha256": "5538c9c3f5f29d5f31431c08aea3685484edd3005a9636b5277d24fcfaa07641",
-  "byte_size": 63333,
+  "fetched_at": "2026-12-11T00:50:43Z",
+  "html_sha256": "f71b9f2e1e1f69284801bb49ce32d54daad53cf8ee56f16f3b646b91e0be06d8",
+  "text_sha256": "679cfaab6ec98782e98621894ac6c77cd88614cea5db5147d221cc0d5267ba9a",
+  "byte_size": 71509,
   "title": "Hernando County SOE, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

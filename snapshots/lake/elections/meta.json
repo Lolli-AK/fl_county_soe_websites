@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.lakevotes.gov/101/Election-Information"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-09T22:54:22Z",
-  "html_sha256": "6c8967fcab61f29a49f64c5abd6541dacf28c2dfa6baaadbebb6e450f1751819",
-  "text_sha256": "19445d6c8c29bf8e3fb3267d6ef863eb6568f4b52187345f1813058b960b92ea",
-  "byte_size": 53038,
-  "title": "Election Information | Lake County Elections, FL",
+  "fetched_at": "2026-12-11T00:50:43Z",
+  "html_sha256": "039dde23424f1a507e8175cb7a29e484972f22b1f77c9bbea0a2b3051aae2623",
+  "text_sha256": "8c693938580fbab48d51b763d94f5bba215863ba29971792505b8ac63624bbc5",
+  "byte_size": 3329,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

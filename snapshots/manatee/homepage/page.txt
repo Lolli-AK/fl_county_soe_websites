@@ -86,17 +86,17 @@ Florida Commission on Ethics (External Link)
 search
 Active Registered Voters
 as of:
-12/09/2026
+12/10/2026
 Democratic
-69,679
+69,754
 Republican
-144,784
+145,038
 No Party Affiliation
-65,755
+65,830
 Other
-10,461
+10,508
 Total
-290,679
+291,130
 Check your Voter Registration Status
 Am I Registered?
 Link to Register to Vote
@@ -107,8 +107,6 @@ Link to information about vote by mail
 Vote by Mail
 Link to get a sample ballot
 Sample Ballot
-Manatee County Unofficial Voter Turnout
-Manatee County Unofficial Election Results
 Message from Supervisor of Elections
 Scott Farrington
 Welcome to the Manatee County Supervisor of Elections website. Whether you’re a first-time voter, a longtime resident, we want you to know that your voice matters and your participation strengthens our democracy.

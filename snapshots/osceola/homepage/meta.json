@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.voteosceola.gov/en-us/"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-09T22:54:22Z",
-  "html_sha256": "e8d9ecc1cf71f5890af2f3ad09c005c4a3b3a04393b1402c159e8f13cf347b88",
-  "text_sha256": "8091249e4bb233fe1e722a5e7bf03867d977372a8ce070adde4a0b446d543cd6",
-  "byte_size": 56450,
-  "title": "Vote Osceola",
+  "fetched_at": "2026-12-11T00:50:43Z",
+  "html_sha256": "edc06b016c02e86516325b6a5df93fbff47893220f9f995da51a4ce30beab8c5",
+  "text_sha256": "c58b895141be4d73a8105a587076b165868c0c0b6c073f46a77d7afffeb87297",
+  "byte_size": 3184,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

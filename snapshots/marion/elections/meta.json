@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.votemarion.gov/31/Elections"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-09T22:54:22Z",
-  "html_sha256": "30e9afe7ee0075eee95e1024386423d28a0185e997e37126b7eed2e222949fbc",
-  "text_sha256": "dce9905256d7957b4b30e1ab7af32dcbc970ca731d5f00b375caa55b8e298fa3",
-  "byte_size": 56936,
-  "title": "Elections | Marion County Elections, FL",
+  "fetched_at": "2026-12-11T00:50:43Z",
+  "html_sha256": "db4a227809558bf7f252d4537f8e1ad14e3a760b2453147fdacc817cd9bd66fb",
+  "text_sha256": "7e9cc60f40a395f4324c28da742201a20c4109c03e9dfb7fb70641a6bc70bcb4",
+  "byte_size": 3329,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

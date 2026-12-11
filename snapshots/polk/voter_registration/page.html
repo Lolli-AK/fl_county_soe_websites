@@ -16,10 +16,17 @@
   <meta content="" name="description"/>
   <meta content="cancel registration,remove,removal,cancellation" name="keywords"/>
  </head>
- <body class="wide">
+ <body class="wide ae-registration-form-locations-h1" data-audioeye-device-desktop="" data-audioeye-launcher="">
+  <div aria-live="polite" class="ae-blurb-noaudio" data-nosnippet="" id="ae_enabled_site" role="status">
+   <div>
+    <p data-modulename="launcher">
+     This website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press "shift + =". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled "Explore your accessibility options".
+    </p>
+   </div>
+  </div>
   <div class="cp-PopOver cp-PopOver--modal" id="popoverModal">
    <div class="cp-PopOver-header">
-    <h3 class="cp-PopOver-title">
+    <h3 aria-hidden="true" class="cp-PopOver-title" role="presentation" tabindex="-1">
     </h3>
     <button class="cp-Btn cp-PopOver-close" onclick="closePopOverModal(event)">
     </button>
@@ -35,8 +42,8 @@
   </div>
   <div id="fb-root">
   </div>
-  <div id="skipToContentLinks">
-   <a class="skipToContentLink" href="#ccGUID" target="_self">
+  <div class="ae-exclude" id="skipToContentLinks">
+   <a class="skipToContentLink ae-exclude" href="#ccGUID" target="_self">
     Skip to Main Content
    </a>
   </div>
@@ -99,30 +106,30 @@
            </a>
           </li>
          </ol>
-         <aside class="megaMenu" data-cprole="megaMenu" id="megaMenu">
+         <aside class="megaMenu" data-cprole="megaMenu" id="megaMenu" role="presentation">
           <input id="megaMenuPopupDirection" type="hidden"/>
           <input id="megaMenuWidthReference" type="hidden"/>
-          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_27 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu27" role="menu">
+          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_27 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu27">
            <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
            </div>
           </aside>
-          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_101 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu101" role="menu">
+          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_101 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu101">
            <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
            </div>
           </aside>
-          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_31 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu31" role="menu">
+          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_31 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu31">
            <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
            </div>
           </aside>
-          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_35 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu35" role="menu">
+          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_35 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu35">
            <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
            </div>
           </aside>
-          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_9 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu9" role="menu">
+          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_9 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu9">
            <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
            </div>
           </aside>
-          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_177 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu177" role="menu">
+          <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_177 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu177">
            <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
            </div>
           </aside>
@@ -135,10 +142,10 @@
             <div class="row nest first last">
              <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
               <div data-widget-controller-path="/Layout/WidgetSearch" data-widget-id="GUID">
-               <section aria-label="Search" class="widget widgetSearch skin43 widgetOptionSet15" id="widgetPreviewSearch">
+               <section class="widget widgetSearch skin43 widgetOptionSet15" id="widgetPreviewSearch">
                 <div class="widgetBody buttonRightInside">
-                 <input class="widgetSearchBox widgetSearchBoxGUID" cp5ph="true" id="searchFieldGUID" name="searchField" onchange="searchBtnApplyQuery();" placeholder="Search..." type="text" value=""/>
-                 <a class="widgetSearchButton widgetSearchButtonGUID" href="/Search/Results" id="btnSearchIcon" role="button">
+                 <input aria-label="Search Site" class="widgetSearchBox widgetSearchBoxGUID" cp5ph="true" id="searchFieldGUID" name="searchField" onchange="searchBtnApplyQuery();" placeholder="Search..." type="text" value=""/>
+                 <a class="widgetSearchButton widgetSearchButtonGUID" href="/Search/Results" id="btnSearchIcon">
                   <img alt="Search" class="imageHover" data-hover="/ImageRepository/Document?documentID=102" data-image="/ImageRepository/Document?documentID=103" src="/ImageRepository/Document?documentID=103"/>
                  </a>
                  <label aria-hidden="true" class="searchLabel" for="searchFieldGUID">
@@ -176,7 +183,7 @@
                     <nav class="widgetGraphicLinksNav">
                      <div class="row">
                       <div class="col col1 first">
-                       <ul class="semanticList">
+                       <ul class="semanticList" role="presentation">
                         <li class="widgetItem GraphicLinks">
                          <a class="widgetDesc widgetGraphicLinksLink" href="https://www.facebook.com/PolkElections" target="_self">
                           <img alt="Facebook" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=48'" onfocus="this.src='/ImageRepository/Document?documentID=48'" onmouseout="this.src='/ImageRepository/Document?documentID=48'" onmouseover="this.src='/ImageRepository/Document?documentID=48'" src="/ImageRepository/Document?documentID=48"/>
@@ -185,7 +192,7 @@
                        </ul>
                       </div>
                       <div class="col col1">
-                       <ul class="semanticList">
+                       <ul class="semanticList" role="presentation">
                         <li class="widgetItem GraphicLinks">
                          <a class="widgetDesc widgetGraphicLinksLink" href="https://x.com/PolkElections1" target="_self">
                           <img alt="X" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=65'" onfocus="this.src='/ImageRepository/Document?documentID=65'" onmouseout="this.src='/ImageRepository/Document?documentID=65'" onmouseover="this.src='/ImageRepository/Document?documentID=65'" src="/ImageRepository/Document?documentID=65"/>
@@ -194,7 +201,7 @@
                        </ul>
                       </div>
                       <div class="col col1 last">
-                       <ul class="semanticList">
+                       <ul class="semanticList" role="presentation">
                         <li class="widgetItem GraphicLinks">
                          <a class="widgetDesc widgetGraphicLinksLink" href="https://www.instagram.com/polkelections/" target="_self">
                           <img alt="Instagram" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=49'" onfocus="this.src='/ImageRepository/Document?documentID=49'" onmouseout="this.src='/ImageRepository/Document?documentID=49'" onmouseover="this.src='/ImageRepository/Document?documentID=49'" src="/ImageRepository/Document?documentID=49"/>
@@ -227,43 +234,43 @@
         <div class="siteWrap4">
          <div class="mainWrap" data-cprole="structuralContainer" id="mainWrapTS" role="main">
           <div class="siteSidebar" data-cprole="structuralContainer" id="siteSidebarTS">
-           <aside data-cprole="contentContainer" id="sidebarContainer1TS">
+           <aside data-cprole="contentContainer" id="sidebarContainer1TS" role="presentation">
             <div class="pageContent cpGrid cpGrid24 showInMobile" data-containerid="GUID" id="ccGUID">
             </div>
            </aside>
            <nav class="siteNav secondaryNav" data-cprole="nav" id="secondaryNav">
-            <ol class="rootNavMenu accordionNav" data-parent="185" id="secondaryMenusecondaryNav" role="menu">
+            <ol class="rootNavMenu accordionNav" data-parent="185" id="secondaryMenusecondaryNav">
              <li class="topMenuItem sideNavLi hasAccordionChildren" data-pageid="201" id="SideItem201" role="none">
               <div class="accordionNavItem">
-               <a class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem" href="/Faq.aspx?TID=17" role="menuitem" target="_self">
+               <a class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem" href="/Faq.aspx?TID=17" target="_self">
                 Registration FAQs
                </a>
               </div>
              </li>
              <li class="topMenuItem sideNavLi hasAccordionChildren" data-pageid="202" id="SideItem202" role="none">
               <div class="accordionNavItem">
-               <a class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem" href="/202/Eligibility-Info" role="menuitem" target="_self">
+               <a class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem" href="/202/Eligibility-Info" target="_self">
                 Eligibility Info
                </a>
               </div>
              </li>
              <li class="topMenuItem sideNavLi hasAccordionChildren" data-pageid="203" id="SideItem203" role="none">
               <div class="accordionNavItem">
-               <a class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem" href="/203/Registration-Form-RANDOM" role="menuitem" target="_self">
+               <a class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem" href="/203/Registration-Form-RANDOM" target="_self">
                 Registration Form Locations
                </a>
               </div>
              </li>
              <li class="topMenuItem sideNavLi hasAccordionChildren" data-pageid="205" id="SideItem205" role="none">
               <div class="accordionNavItem">
-               <a class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem" href="/205/Registration-RANDOM" role="menuitem" target="_self">
+               <a class="navMainItem secondaryNavItem cpComponent" data-type="SecondaryMainItem" href="/205/Registration-RANDOM" target="_self">
                 Registration Cancellations
                </a>
               </div>
              </li>
             </ol>
            </nav>
-           <aside data-cprole="contentContainer" id="sidebarContainer2TS">
+           <aside data-cprole="contentContainer" id="sidebarContainer2TS" role="presentation">
             <div class="pageContent cpGrid cpGrid24 showInMobile" data-containerid="GUID" id="ccGUID">
             </div>
            </aside>
@@ -288,7 +295,7 @@
                </a>
               </li>
               <li data-pageid="203" id="currentBCPage">
-               <a aria-current="page" class="breadCrumb" href="">
+               <a aria-current="page" class="breadCrumb" href="" role="button" tabindex="0">
                 Registration Form Locations
                </a>
               </li>
@@ -338,7 +345,7 @@
                   <div class="inner col col12 first last idGUID" data-widgetcontainerid="GUID">
                    <div class="widget widgetTabbed skin43 accordionTabs" data-widgetid="GUID" id="divTabbedGUID">
                     <div class="cpTabPanels">
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_0" aria-expanded="false" class="tabButton" href="#tabGUID_0" id="tabBtnNarrowGUID_0" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="0" data-tabname="ALTURAS">
@@ -347,9 +354,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_0" class="tabbedWidget cpTabPanel" id="tabGUID_0" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_0" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -381,7 +388,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_1" aria-expanded="false" class="tabButton" href="#tabGUID_1" id="tabBtnNarrowGUID_1" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="1" data-tabname="AUBURNDALE">
@@ -390,9 +397,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_1" class="tabbedWidget cpTabPanel" id="tabGUID_1" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_1" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -494,7 +501,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_2" aria-expanded="false" class="tabButton" href="#tabGUID_2" id="tabBtnNarrowGUID_2" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="2" data-tabname="BABSON PARK">
@@ -503,9 +510,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_2" class="tabbedWidget cpTabPanel" id="tabGUID_2" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_2" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -535,7 +542,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_3" aria-expanded="false" class="tabButton" href="#tabGUID_3" id="tabBtnNarrowGUID_3" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="3" data-tabname="BARTOW">
@@ -544,9 +551,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_3" class="tabbedWidget cpTabPanel" id="tabGUID_3" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_3" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -674,7 +681,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_4" aria-expanded="false" class="tabButton" href="#tabGUID_4" id="tabBtnNarrowGUID_4" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="4" data-tabname="BRADLEY">
@@ -683,9 +690,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_4" class="tabbedWidget cpTabPanel" id="tabGUID_4" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_4" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -717,7 +724,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_5" aria-expanded="false" class="tabButton" href="#tabGUID_5" id="tabBtnNarrowGUID_5" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="5" data-tabname="DAVENPORT">
@@ -726,9 +733,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_5" class="tabbedWidget cpTabPanel" id="tabGUID_5" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_5" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -776,7 +783,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_6" aria-expanded="false" class="tabButton" href="#tabGUID_6" id="tabBtnNarrowGUID_6" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="6" data-tabname="DUNDEE">
@@ -785,9 +792,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_6" class="tabbedWidget cpTabPanel" id="tabGUID_6" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_6" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -835,7 +842,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_7" aria-expanded="false" class="tabButton" href="#tabGUID_7" id="tabBtnNarrowGUID_7" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="7" data-tabname="EAGLE LAKE">
@@ -844,9 +851,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_7" class="tabbedWidget cpTabPanel" id="tabGUID_7" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_7" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -894,7 +901,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_8" aria-expanded="false" class="tabButton" href="#tabGUID_8" id="tabBtnNarrowGUID_8" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="8" data-tabname="FEDHAVEN NALCREST">
@@ -903,9 +910,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_8" class="tabbedWidget cpTabPanel" id="tabGUID_8" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_8" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -969,7 +976,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_9" aria-expanded="false" class="tabButton" href="#tabGUID_9" id="tabBtnNarrowGUID_9" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="9" data-tabname="FORT MEADE">
@@ -978,9 +985,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_9" class="tabbedWidget cpTabPanel" id="tabGUID_9" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_9" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1036,7 +1043,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_10" aria-expanded="false" class="tabButton" href="#tabGUID_10" id="tabBtnNarrowGUID_10" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="10" data-tabname="FROSTPROOF">
@@ -1045,9 +1052,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_10" class="tabbedWidget cpTabPanel" id="tabGUID_10" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_10" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1111,7 +1118,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_11" aria-expanded="false" class="tabButton" href="#tabGUID_11" id="tabBtnNarrowGUID_11" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="11" data-tabname="HAINES CITY">
@@ -1120,9 +1127,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_11" class="tabbedWidget cpTabPanel" id="tabGUID_11" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_11" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1194,7 +1201,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_12" aria-expanded="false" class="tabButton" href="#tabGUID_12" id="tabBtnNarrowGUID_12" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="12" data-tabname="HIGHLAND CITY">
@@ -1203,9 +1210,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_12" class="tabbedWidget cpTabPanel" id="tabGUID_12" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_12" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1245,7 +1252,7 @@
                   <div class="inner col col12 first last idGUID" data-widgetcontainerid="GUID">
                    <div class="widget widgetTabbed skin43 accordionTabs" data-widgetid="GUID" id="divTabbedGUID">
                     <div class="cpTabPanels">
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_0" aria-expanded="false" class="tabButton" href="#tabGUID_0" id="tabBtnNarrowGUID_0" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="0" data-tabname="HOMELAND">
@@ -1254,9 +1261,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_0" class="tabbedWidget cpTabPanel" id="tabGUID_0" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_0" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1288,7 +1295,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_1" aria-expanded="false" class="tabButton" href="#tabGUID_1" id="tabBtnNarrowGUID_1" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="1" data-tabname="INDIAN LAKE ESTATES">
@@ -1297,9 +1304,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_1" class="tabbedWidget cpTabPanel" id="tabGUID_1" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_1" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1339,7 +1346,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_2" aria-expanded="false" class="tabButton" href="#tabGUID_2" id="tabBtnNarrowGUID_2" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="2" data-tabname="LAKE ALFRED">
@@ -1348,9 +1355,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_2" class="tabbedWidget cpTabPanel" id="tabGUID_2" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_2" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1430,7 +1437,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_3" aria-expanded="false" class="tabButton" href="#tabGUID_3" id="tabBtnNarrowGUID_3" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="3" data-tabname="LAKE HAMILTON">
@@ -1439,9 +1446,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_3" class="tabbedWidget cpTabPanel" id="tabGUID_3" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_3" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1481,7 +1488,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_4" aria-expanded="false" class="tabButton" href="#tabGUID_4" id="tabBtnNarrowGUID_4" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="4" data-tabname="LAKE WALES">
@@ -1490,9 +1497,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_4" class="tabbedWidget cpTabPanel" id="tabGUID_4" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_4" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1620,7 +1627,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_5" aria-expanded="false" class="tabButton" href="#tabGUID_5" id="tabBtnNarrowGUID_5" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="5" data-tabname="LAKELAND">
@@ -1629,9 +1636,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_5" class="tabbedWidget cpTabPanel" id="tabGUID_5" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_5" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1895,7 +1902,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_6" aria-expanded="false" class="tabButton" href="#tabGUID_6" id="tabBtnNarrowGUID_6" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="6" data-tabname="LOUGHMAN">
@@ -1904,9 +1911,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_6" class="tabbedWidget cpTabPanel" id="tabGUID_6" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_6" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -1938,7 +1945,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_7" aria-expanded="false" class="tabButton" href="#tabGUID_7" id="tabBtnNarrowGUID_7" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="7" data-tabname="MULBERRY">
@@ -1947,9 +1954,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_7" class="tabbedWidget cpTabPanel" id="tabGUID_7" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_7" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -2013,7 +2020,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_8" aria-expanded="false" class="tabButton" href="#tabGUID_8" id="tabBtnNarrowGUID_8" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="8" data-tabname="NICHOLS">
@@ -2022,9 +2029,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_8" class="tabbedWidget cpTabPanel" id="tabGUID_8" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_8" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -2056,7 +2063,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_9" aria-expanded="false" class="tabButton" href="#tabGUID_9" id="tabBtnNarrowGUID_9" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="9" data-tabname="POINCIANA">
@@ -2065,9 +2072,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_9" class="tabbedWidget cpTabPanel" id="tabGUID_9" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_9" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -2099,7 +2106,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_10" aria-expanded="false" class="tabButton" href="#tabGUID_10" id="tabBtnNarrowGUID_10" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="10" data-tabname="POLK CITY">
@@ -2108,9 +2115,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_10" class="tabbedWidget cpTabPanel" id="tabGUID_10" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_10" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -2158,7 +2165,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_11" aria-expanded="false" class="tabButton" href="#tabGUID_11" id="tabBtnNarrowGUID_11" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="11" data-tabname="WAVERLY">
@@ -2167,9 +2174,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_11" class="tabbedWidget cpTabPanel" id="tabGUID_11" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_11" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -2201,7 +2208,7 @@
                        </section>
                       </div>
                      </div>
-                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion">
+                     <ol aria-hidden="UNRENDERED_EXPR" class="tabbedWidgetNarrow cpTabs accordion" role="presentation">
                       <li class="" role="presentation">
                        <a aria-controls="tabGUID_12" aria-expanded="false" class="tabButton" href="#tabGUID_12" id="tabBtnNarrowGUID_12" role="button">
                         <span class="tabName editable" contenteditable="false" data-sequence="12" data-tabname="WINTER HAVEN">
@@ -2210,9 +2217,9 @@
                        </a>
                       </li>
                      </ol>
-                     <div aria-labelledby="tabBtnGUID_12" class="tabbedWidget cpTabPanel" id="tabGUID_12" role="region">
+                     <div class="tabbedWidget cpTabPanel" id="tabGUID_12" role="region">
                       <div data-widget-controller-path="/Layout/WidgetTable" data-widget-id="GUID">
-                       <section aria-label="Table" class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
+                       <section class="widget widgetTable pageStyles" data-elementqueryclasses='{"narrow-wide":"max-width:25em"}' id="tableWidgetGUID">
                         <div class="widgetBody">
                          <table>
                           <thead>
@@ -2397,15 +2404,15 @@
                <div class="row nest first last">
                 <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-                  <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin56 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                   <header class="widgetHeader" id="headerGUID">
+                  <section class="widget widgetInfoAdvanced skin56 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                   <header class="widgetHeader" id="headerGUID" role="presentation">
                     <div class="">
                     </div>
                    </header>
                    <div class="widgetBody cpGrid cpGrid1">
                     <div class="row">
                      <div class="col col1 first last">
-                      <ol class="pageStyles semanticList">
+                      <ol class="pageStyles semanticList" role="presentation">
                        <li class="InfoAdvanced widgetItem fr-view">
                         <p>
                          <a href="/">
@@ -2431,7 +2438,7 @@
                 <div class="inner col col8 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
                   <section aria-labelledby="headerGUID" class="widget widgetInfoAdvanced skin37 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                   <header class="widgetHeader" id="headerGUID">
+                   <header class="widgetHeader" id="headerGUID" role="presentation">
                     <div class="">
                      <h3>
                       Contact Us
@@ -2484,10 +2491,8 @@
                        <li class="InfoAdvanced widgetItem fr-view">
                         <p>
                          Email:
-                         <a href="/cdn-cgi/l/email-protection#REDACTED">
-                          <span class="__cf_email__">
-                           [email protected]
-                          </span>
+                         <a href="mailto:info@polkelections.gov">
+                          info@polkelections.gov
                          </a>
                         </p>
                        </li>
@@ -2515,7 +2520,7 @@
                 <div class="inner col col8 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/QuickLinks/Widget" data-widget-id="GUID">
                   <section aria-labelledby="quickLinksHeaderGUID" class="widget widgetQuickLinks skin37 widgetOptionSet28" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="quickLinks" id="widgetQuicklinkGUID">
-                   <header class="widgetHeader" id="quickLinksHeaderGUID">
+                   <header class="widgetHeader" id="quickLinksHeaderGUID" role="presentation">
                     <div class="">
                      <h3>
                       <a href="/QuickLinks.aspx?CID=15">
@@ -2592,7 +2597,7 @@
                 <div class="inner col col6 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/QuickLinks/Widget" data-widget-id="GUID">
                   <section aria-labelledby="quickLinksHeaderGUID" class="widget widgetQuickLinks skin37 widgetOptionSet28" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="quickLinks" id="widgetQuicklinkGUID">
-                   <header class="widgetHeader" id="quickLinksHeaderGUID">
+                   <header class="widgetHeader" id="quickLinksHeaderGUID" role="presentation">
                     <div class="">
                      <h3>
                       <a href="/QuickLinks.aspx?CID=16">
@@ -2678,7 +2683,7 @@
                     <nav class="widgetGraphicLinksNav">
                      <div class="row autoWidths center">
                       <div class="col col1 first">
-                       <ul class="semanticList">
+                       <ul class="semanticList" role="presentation">
                         <li class="widgetItem GraphicLinks">
                          <a class="widgetDesc widgetGraphicLinksLink" href="https://www.facebook.com/PolkElections" target="_self">
                           <img alt="Facebook" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=48'" onfocus="this.src='/ImageRepository/Document?documentID=48'" onmouseout="this.src='/ImageRepository/Document?documentID=48'" onmouseover="this.src='/ImageRepository/Document?documentID=48'" src="/ImageRepository/Document?documentID=48"/>
@@ -2687,7 +2692,7 @@
                        </ul>
                       </div>
                       <div class="col col1">
-                       <ul class="semanticList">
+                       <ul class="semanticList" role="presentation">
                         <li class="widgetItem GraphicLinks">
                          <a class="widgetDesc widgetGraphicLinksLink" href="https://x.com/PolkElections1" target="_self">
                           <img alt="X" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=65'" onfocus="this.src='/ImageRepository/Document?documentID=65'" onmouseout="this.src='/ImageRepository/Document?documentID=65'" onmouseover="this.src='/ImageRepository/Document?documentID=65'" src="/ImageRepository/Document?documentID=65"/>
@@ -2696,7 +2701,7 @@
                        </ul>
                       </div>
                       <div class="col col1 last">
-                       <ul class="semanticList">
+                       <ul class="semanticList" role="presentation">
                         <li class="widgetItem GraphicLinks">
                          <a class="widgetDesc widgetGraphicLinksLink" href="https://www.instagram.com/polkelections/" target="_self">
                           <img alt="Instagram" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=49'" onfocus="this.src='/ImageRepository/Document?documentID=49'" onmouseout="this.src='/ImageRepository/Document?documentID=49'" onmouseover="this.src='/ImageRepository/Document?documentID=49'" src="/ImageRepository/Document?documentID=49"/>
@@ -2797,6 +2802,37 @@
   <div>
   </div>
   <div id="root-picker-outlet">
+  </div>
+  <div data-nosnippet="" id="ae_app">
+   <div class="ae-module" id="ae_helpers">
+   </div>
+   <div class="ae-module" id="ae_compliance">
+   </div>
+   <aside aria-label="Accessibility options" class="ae-module ae-active ae-cta-position-preset-left-lower" dir="ltr" id="ae_launcher">
+    <button aria-label="Explore your accessibility options">
+     <div class="ae-left">
+      <span>
+       Explore your accessibility options
+      </span>
+     </div>
+     <div class="ae-right">
+      <span class="icomoon-wrapper">
+       <div>
+        <span class="icomoon-cta ae-icon-launcher-universalaccess ae-initial-cta">
+         <span class="icomoon-cta path1 a11y-icon-figure-and-border">
+         </span>
+         <span class="icomoon-cta path2 a11y-icon-background">
+         </span>
+        </span>
+       </div>
+      </span>
+     </div>
+    </button>
+   </aside>
+   <span aria-hidden="true" id="ae_placeholder_toolbar">
+   </span>
+   <span aria-hidden="true" id="ae_placeholder_site-menu">
+   </span>
   </div>
  </body>
 </html>

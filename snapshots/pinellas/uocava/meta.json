@@ -6,29 +6,24 @@
   "redirect_chain": [
     "https://www.votepinellas.gov/191/Military-Overseas-Voters"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-09T22:54:22Z",
-  "html_sha256": "521ab03ceb0e76ca05d2feb0045a8c789a1320689e79911b863cd28fce47206b",
-  "text_sha256": "461ea2a588e9a4557c238dc80f4beda984da83bb4734f19db24dac368fd1d370",
-  "byte_size": 63588,
-  "title": "Military & Overseas Voters | Pinellas County Election, FL",
+  "fetched_at": "2026-12-11T00:50:43Z",
+  "html_sha256": "60041714e05da388ca8dcb3ea01d8189a026c2714d56fafa9c67d6115402a095",
+  "text_sha256": "c1ddbbdfd9f46355dac4935ffdc902dead1022cb018c00791fa72cb576a6ec1a",
+  "byte_size": 3329,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava",
-      "uocava_form",
-      "military_overseas_voter",
-      "citizen_abroad"
-    ],
-    "count": 35
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }
