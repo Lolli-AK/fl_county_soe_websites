@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-12T00:57:23Z",
-  "html_sha256": "ac8e19b1a076b7e18533fa333af4a345e686f7d91074bae8d2ae7f9ac7dceafa",
+  "fetched_at": "2026-12-12T23:29:27Z",
+  "html_sha256": "f6869eab2548ddc60600febee0393210b8bc80af2cfd8832f98ee0121d151040",
   "text_sha256": "97272e373d5923b0b5140f9c857075735278645945ab578ce9db18d4b553a99c",
-  "byte_size": 95463,
+  "byte_size": 95465,
   "title": "Register to Vote/Update Your Information - Clay County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

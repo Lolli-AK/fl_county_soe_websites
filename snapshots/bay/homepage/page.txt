@@ -163,15 +163,15 @@ Election Worker Resources
 Election Worker Login
 Active Registered
 Voters
-(12/11/2026)
+(12/12/2026)
 Democrats
-24,674
+24,682
 Republicans
-76,644
+76,676
 Other
-29,818
+29,825
 Total
-131,136
+131,183
 Upcoming Elections
 All Upcoming Elections
 Municipal Super Tuesday
