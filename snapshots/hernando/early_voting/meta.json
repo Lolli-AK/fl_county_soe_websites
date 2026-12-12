@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.hernandovotes.gov/1200/Early-Voting-Locations"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:50:43Z",
-  "html_sha256": "9907238f30aed21f2e7fdfa9f9d6321a37146e568a7a055e210bc60aadc48ce0",
-  "text_sha256": "1b5aa226e380c749397e8089f07abb7284e3ccf55240ed90f91953801340958a",
-  "byte_size": 3329,
-  "title": "Attention Required! | Cloudflare",
+  "fetched_at": "2026-12-12T00:57:23Z",
+  "html_sha256": "d1d6a10e142ba22db1c323fa8f2ffaa42285d48e812793165df0a704eb9015dd",
+  "text_sha256": "503e787312e71507366bd766429c6da3625f95e754e38f4f78740550431299f0",
+  "byte_size": 45656,
+  "title": "Early Voting Locations | Hernando County SOE, FL",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

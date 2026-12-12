@@ -8,12 +8,12 @@
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:50:43Z",
-  "html_sha256": "7385510e88809c87c9b3abafab94fe63c0a3adb47dcc6db8ccea3908f0f284c6",
-  "text_sha256": "19118e98617c552f63457f0e0a881570005026137661f953661c1268d2d9679c",
-  "byte_size": 130905,
+  "fetched_at": "2026-12-12T00:57:23Z",
+  "html_sha256": "b1d91a929b482801faba77c5c7d58e21880b1e8da4c6fb1950844ddbeec1ac89",
+  "text_sha256": "4a2c42437c92a7b0ac990810625b18686997ee91061059598762f37f40a26022",
+  "byte_size": 132262,
   "title": "Dates & Deadlines",
   "noncitizen_voting": {
     "present": false,
@@ -26,7 +26,7 @@
       "uocava",
       "military_overseas_voter"
     ],
-    "count": 6
+    "count": 7
   },
   "error": null
 }

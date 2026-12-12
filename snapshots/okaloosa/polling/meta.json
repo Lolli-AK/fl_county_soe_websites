@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:50:43Z",
-  "html_sha256": "c3df366b7adfa04ab35ba5906edc9d8deaca8d884b2be0de6ddd336c7d28ee73",
+  "fetched_at": "2026-12-12T00:57:23Z",
+  "html_sha256": "bbb302d00e1576324755fe2a3d93ee201e7b410c5a5fd24f1b575ab9baaaf446",
   "text_sha256": "60bcfbdb71158534bee9bcba8f4d8ba1e49b322d29e7c1a2be942096b9a2d94e",
-  "byte_size": 65727,
+  "byte_size": 65841,
   "title": "Notice of Polling Place Change | Okaloosa County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

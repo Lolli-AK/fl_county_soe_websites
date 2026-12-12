@@ -2,19 +2,18 @@
   "county": "Palm Beach",
   "page_type": "homepage",
   "requested_url": "https://www.votepalmbeach.gov",
-  "final_url": "https://www.votepalmbeach.gov/",
+  "final_url": "https://www.votepalmbeach.gov",
   "redirect_chain": [
-    "https://www.votepalmbeach.gov",
-    "https://www.votepalmbeach.gov/"
+    "https://www.votepalmbeach.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:50:43Z",
-  "html_sha256": "718c6afe40fa27964625ec4581993e7f5e8b23d10646ffca8560412d925b891e",
-  "text_sha256": "7f711c004c819a2de063ff155c7ff07b7fa9ad2de966e6b167ab364adfa17c79",
-  "byte_size": 67276,
+  "fetched_at": "2026-12-12T00:57:23Z",
+  "html_sha256": "b7929fd13d04a6211c70d599b43b9ca71bb6920d65ab5409f7c94320ba6da97d",
+  "text_sha256": "c76a606deaf997afa7659ed4999c0ac6fcd801e3e99b3c3208cf5c0db181762f",
+  "byte_size": 63804,
   "title": "Palm Beach County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

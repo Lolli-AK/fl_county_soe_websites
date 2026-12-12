@@ -2,19 +2,18 @@
   "county": "Lee",
   "page_type": "homepage",
   "requested_url": "https://www.lee.vote",
-  "final_url": "https://www.lee.vote/",
+  "final_url": "https://www.lee.vote",
   "redirect_chain": [
-    "https://www.lee.vote",
-    "https://www.lee.vote/"
+    "https://www.lee.vote"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-11T00:50:43Z",
-  "html_sha256": "b0cab51688c6efa16071313e622b11f6cf3ef6bc6501b1cafc692bebeb22f9fe",
-  "text_sha256": "a25d3e43011e8aa0a42e2cbca1a11ff5dd66b25e260cc7f119a43ca316d049d9",
-  "byte_size": 150223,
+  "fetched_at": "2026-12-12T00:57:23Z",
+  "html_sha256": "c553faa3f3fe98f27ac607ac8f9e29ad8d8a30797bbba994d208c3d186d0a1e6",
+  "text_sha256": "445ba1b07ba55c9fd9c090f3c2699a99e94592bd015ea44f579522d7b200a61e",
+  "byte_size": 114235,
   "title": "Lee County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,
