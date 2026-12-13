@@ -6,26 +6,24 @@
   "redirect_chain": [
     "https://www.duvalelections.gov/236/Early-Voting"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-12T23:29:27Z",
-  "html_sha256": "f3055104df61495496a19d4aebc20b2b7df67c5332346f07b1991ee44fd7102c",
-  "text_sha256": "cae19effcbb338ba08d66f20f7f83569448142dcad52a1a194a794429e2364c1",
-  "byte_size": 56950,
-  "title": "Early Voting | Duval County Elections, FL Official Website",
+  "fetched_at": "2026-12-13T23:19:14Z",
+  "html_sha256": "f70b276fcd1ebd820428e69e2691c4f7363e5efcf413811c19df34d3a295d389",
+  "text_sha256": "d4df426c6957f296ffcda970b09d6ffba6cbea83f5a9501b87facf72495feca9",
+  "byte_size": 3333,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 1
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

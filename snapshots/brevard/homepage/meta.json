@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-12T23:29:27Z",
-  "html_sha256": "ac1beff26d0868ff7936012a8e963b4a24e0058422decaec51268ec2daf8a554",
-  "text_sha256": "f0a465db2d362c5f983206d2a8728c925dafe8dd6566cc6989ecedff24efacf6",
+  "fetched_at": "2026-12-13T23:19:14Z",
+  "html_sha256": "be74bd51607b3873f7eae9f3480c4803542cb5ac788ca04e99c9698cc97145e6",
+  "text_sha256": "ec3fcaafc0bf1438c774b59d7f2a646cdc71b2a7b65f3bcdb35f49d978f32667",
   "byte_size": 142422,
   "title": "Brevard County Supervisor of Elections",
   "noncitizen_voting": {
