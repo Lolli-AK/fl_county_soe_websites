@@ -156,8 +156,8 @@ Español
 Empowering Voters.
 Strengthening Democracy.
 Supervisor of Elections Mary Jane Arrington
-Vote by Mail Cure Affidavit
-Find Your Polling Location
+Register to Vote
+Request A Mail Ballot
 Search Our Website
 Register to Vote Online
 Get Started
@@ -165,6 +165,17 @@ Request a Mail Ballot
 Get Started
 Mary Jane Arrington
 Learn More
+87,522
+Democrats
+73,257
+Republicans
+84,864
+Other Parties
+245,643
+Total Registered
+Active Registered Voters
+Active Registered Voters as of 10/5/25
+Make a Public Records Request
 First Name
 Last Name
 Email
@@ -187,7 +198,6 @@ Hours: M-F 8am – 5pm
 Supervisor of Elections Mary Jane Arrington
 P: 407-742-6000
 TDD: 1-800-955-8771
-E:
-[email protected]
+E: soe@voteosceola.gov
 Copyright Ⓒ Osceola County Supervisor of Elections. All Rights reserved.
 Website by Vast

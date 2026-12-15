@@ -85,14 +85,14 @@ Supervisor of Elections
 Monroe County
 Active Registered Voters
 Democratic
-14,961
+14,962
 Republican
-25,515
+25,516
 Others
-15,043
+15,045
 Total
-55,519
-Last updated 2026-12-13
+55,523
+Last updated 2026-12-15
 Monroe County Supervisor of Elections
 The Official Website of Monroe Co FL Supervisor of Elections
 Welcome
@@ -151,6 +151,24 @@ Christmas - All Offices Closed
 12/23/2026 - 12/27/2026
 New Year's Holiday - All Offices Closed
 12/31/2026 - 1/3/2027
+Martin Luther King, Jr. Day - All Offices Closed
+1/18/2027
+Presidents' Day - All Offices Closed
+2/15/2027
+Good Friday - All Offices Closed
+3/26/2027
+Memorial Day - All Offices Closed
+5/31/2027
+Juneteeth - All Offices Closed
+6/18/2027
+Independence Day - All Offices Closed
+7/3/2027 - 7/5/2027
+Labor Day - All Offices Closed
+9/6/2027
+Columbus Day - All Offices Closed
+10/11/2027
+Veterans Day - All Offices Closed
+11/11/2027 - 11/14/2027
 View All
 The Honorable Sherri Hodies
 Supervisor of Elections,
