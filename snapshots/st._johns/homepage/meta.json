@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-16T03:18:43Z",
-  "html_sha256": "b78be8004eeed463fa1e136dbeb9127abbe9439819fb4c236a1099b71c7bccfc",
+  "fetched_at": "2026-12-16T18:30:34Z",
+  "html_sha256": "ed49d97f7e10256f8c3554002e8ad532e5b73425d18e09c823f75514dea6d40f",
   "text_sha256": "67d94772d3cb9985ce0e250d425885dab7cd68e0bd9670a6bd749d811e0bb96d",
-  "byte_size": 156947,
+  "byte_size": 157003,
   "title": "Elections Information | Vicky Oakes | St. Johns",
   "noncitizen_voting": {
     "present": false,

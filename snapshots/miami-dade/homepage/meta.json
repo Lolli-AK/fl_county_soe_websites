@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-16T03:18:43Z",
-  "html_sha256": "0dcbb21e8868db0e99e9f06d84cd1aa19d37b38da18890314e4626822b5be51a",
+  "fetched_at": "2026-12-16T18:30:34Z",
+  "html_sha256": "c473ddaf642e409c6310d2e775f2025287ded3f6cd9a713bc7e5959dec1c6ab9",
   "text_sha256": "1b1b223d0b77eebd86f3cdcd0f0344f6a7cbef30f9cb67a41f093e4385f7e6d7",
-  "byte_size": 53269,
+  "byte_size": 53279,
   "title": "Office of the Supervisor of Elections of Miami-Dade County",
   "noncitizen_voting": {
     "present": false,

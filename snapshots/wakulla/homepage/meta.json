@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-16T03:18:43Z",
-  "html_sha256": "e681f7799dc4fe1c7eae6996b8190a5461e60c8a41e38c908d6637dd6cf247ac",
+  "fetched_at": "2026-12-16T18:30:34Z",
+  "html_sha256": "bb949c675d3e4ee11d7987e27cce3bdaf783ba3f473a00ef94dbff13c6f564ad",
   "text_sha256": "4ae9ccbb94dd1e4c32ba7cecc7cb94355c614eeab38da7343f4300291e2de6c8",
-  "byte_size": 88814,
+  "byte_size": 88816,
   "title": "Wakulla County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

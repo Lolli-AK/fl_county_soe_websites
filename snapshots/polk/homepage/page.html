@@ -12,17 +12,10 @@
   </title>
   <meta content="" name="description"/>
  </head>
- <body class="wide ae-homepage" data-audioeye-device-desktop="" data-audioeye-launcher="">
-  <div aria-live="polite" class="ae-blurb-noaudio" data-nosnippet="" id="ae_enabled_site" role="status">
-   <div>
-    <p data-modulename="launcher">
-     This website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press "shift + =". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled "Explore your accessibility options".
-    </p>
-   </div>
-  </div>
+ <body class="wide">
   <div class="cp-PopOver cp-PopOver--modal" id="popoverModal">
    <div class="cp-PopOver-header">
-    <h3 aria-hidden="true" class="cp-PopOver-title" role="presentation" tabindex="-1">
+    <h3 class="cp-PopOver-title">
     </h3>
     <button class="cp-Btn cp-PopOver-close" onclick="closePopOverModal(event)">
     </button>
@@ -38,8 +31,8 @@
   </div>
   <div id="fb-root">
   </div>
-  <div class="ae-exclude" id="skipToContentLinks">
-   <a class="skipToContentLink ae-exclude" href="#ccGUID" target="_self">
+  <div id="skipToContentLinks">
+   <a class="skipToContentLink" href="#ccGUID" target="_self">
     Skip to Main Content
    </a>
   </div>
@@ -103,30 +96,30 @@
             </a>
            </li>
           </ol>
-          <aside class="megaMenu" data-cprole="megaMenu" id="megaMenu" role="presentation">
+          <aside class="megaMenu" data-cprole="megaMenu" id="megaMenu">
            <input id="megaMenuPopupDirection" type="hidden"/>
            <input id="megaMenuWidthReference" type="hidden"/>
-           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_27 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu27">
+           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_27 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu27" role="menu">
             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
             </div>
            </aside>
-           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_101 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu101">
+           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_101 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu101" role="menu">
             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
             </div>
            </aside>
-           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_31 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu31">
+           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_31 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu31" role="menu">
             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
             </div>
            </aside>
-           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_35 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu35">
+           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_35 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu35" role="menu">
             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
             </div>
            </aside>
-           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_9 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu9">
+           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_9 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu9" role="menu">
             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
             </div>
            </aside>
-           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_177 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu177">
+           <aside class="contentTop mainNavMegaMenu megaMenuContainer pageID_177 hidden" data-cprole="contentContainer" data-orientation="horizontal" id="mainNavMegaMenu177" role="menu">
             <div class="pageContent cpGrid cpGrid24" data-containerid="GUID" id="ccGUID">
             </div>
            </aside>
@@ -139,10 +132,10 @@
              <div class="row nest first last">
               <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                <div data-widget-controller-path="/Layout/WidgetSearch" data-widget-id="GUID">
-                <section class="widget widgetSearch skin43 widgetOptionSet15" id="widgetPreviewSearch">
+                <section aria-label="Search" class="widget widgetSearch skin43 widgetOptionSet15" id="widgetPreviewSearch">
                  <div class="widgetBody buttonRightInside">
-                  <input aria-label="Search Site" class="widgetSearchBox widgetSearchBoxGUID" cp5ph="true" id="searchFieldGUID" name="searchField" onchange="searchBtnApplyQuery();" placeholder="Search..." type="text" value=""/>
-                  <a class="widgetSearchButton widgetSearchButtonGUID" href="/Search/Results" id="btnSearchIcon">
+                  <input class="widgetSearchBox widgetSearchBoxGUID" cp5ph="true" id="searchFieldGUID" name="searchField" onchange="searchBtnApplyQuery();" placeholder="Search..." type="text" value=""/>
+                  <a class="widgetSearchButton widgetSearchButtonGUID" href="/Search/Results" id="btnSearchIcon" role="button">
                    <img alt="Search" class="imageHover" data-hover="/ImageRepository/Document?documentID=102" data-image="/ImageRepository/Document?documentID=103" src="/ImageRepository/Document?documentID=103"/>
                   </a>
                   <label aria-hidden="true" class="searchLabel" for="searchFieldGUID">
@@ -191,15 +184,15 @@
              <div class="row nest first last">
               <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-                <section class="widget widgetInfoAdvanced skin58 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                 <header class="widgetHeader" id="headerGUID" role="presentation">
+                <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin58 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                 <header class="widgetHeader" id="headerGUID">
                   <div class="">
                   </div>
                  </header>
                  <div class="widgetBody cpGrid cpGrid1">
                   <div class="row">
                    <div class="col col1 first last">
-                    <ol class="pageStyles semanticList" role="presentation">
+                    <ol class="pageStyles semanticList">
                      <li class="InfoAdvanced widgetItem fr-view">
                       <h1 class="headline">
                        Voter Statistics
@@ -285,17 +278,17 @@
                <div class="row nest first last">
                 <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                  <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-                  <section class="widget widgetInfoAdvanced skin62 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                   <header class="widgetHeader" id="headerGUID" role="presentation">
+                  <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin62 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                   <header class="widgetHeader" id="headerGUID">
                     <div class="">
                     </div>
                    </header>
                    <div class="widgetBody cpGrid cpGrid1">
                     <div class="row">
                      <div class="col col1 first last">
-                      <ol class="pageStyles semanticList" role="presentation">
+                      <ol class="pageStyles semanticList">
                        <li class="InfoAdvanced widgetItem fr-view">
-                        <h1 aria-level="2" class="headline" role="heading">
+                        <h1 class="headline">
                          <strong>
                           2026 General Election Results
                          </strong>
@@ -338,7 +331,7 @@
                    </div>
                    <div class="widgetBody cpGrid cpGrid1">
                     <nav class="widgetGraphicLinksNav">
-                     <ul class="semanticList" role="presentation">
+                     <ul class="semanticList">
                       <li class="widgetItem GraphicLinks">
                        <div>
                         <a aria-label="View Results Opens in new window" class="fancyButton fancyButton107" href="https://enr.electionsfl.org/POL/4000/Summary" target="_blank">
@@ -406,7 +399,7 @@
                    <nav class="widgetGraphicLinksNav">
                     <div class="row">
                      <div class="col col1 first">
-                      <ul class="semanticList" role="presentation">
+                      <ul class="semanticList">
                        <li class="widgetItem GraphicLinks">
                         <div>
                          <a class="fancyButton fancyButton94" href="https://registertovoteflorida.gov/home" target="_self">
@@ -423,7 +416,7 @@
                       </ul>
                      </div>
                      <div class="col col1 last">
-                      <ul class="semanticList" role="presentation">
+                      <ul class="semanticList">
                        <li class="widgetItem GraphicLinks">
                         <div>
                          <a class="fancyButton fancyButton95" href="/215/Address-Notice-postcard-reply" target="_self">
@@ -464,7 +457,7 @@
                    <nav class="widgetGraphicLinksNav">
                     <div class="row">
                      <div class="col col1 first">
-                      <ul class="semanticList" role="presentation">
+                      <ul class="semanticList">
                        <li class="widgetItem GraphicLinks">
                         <div>
                          <a class="fancyButton fancyButton96" href="/164/Voter-Lookup" target="_self">
@@ -481,7 +474,7 @@
                       </ul>
                      </div>
                      <div class="col col1 last">
-                      <ul class="semanticList" role="presentation">
+                      <ul class="semanticList">
                        <li class="widgetItem GraphicLinks">
                         <div>
                          <a class="fancyButton fancyButton83" href="/165/Vote-by-Mail" target="_self">
@@ -520,7 +513,7 @@
                    <nav class="widgetGraphicLinksNav">
                     <div class="row">
                      <div class="col col1 first">
-                      <ul class="semanticList" role="presentation">
+                      <ul class="semanticList">
                        <li class="widgetItem GraphicLinks">
                         <div>
                          <a class="fancyButton fancyButton99" href="/163/Where-Do-I-Vote" target="_self">
@@ -537,7 +530,7 @@
                       </ul>
                      </div>
                      <div class="col col1 last">
-                      <ul class="semanticList" role="presentation">
+                      <ul class="semanticList">
                        <li class="widgetItem GraphicLinks">
                         <div>
                          <a class="fancyButton fancyButton97" href="/list.aspx" target="_self">
@@ -614,7 +607,7 @@
                   <nav class="widgetGraphicLinksNav">
                    <div class="row">
                     <div class="col col1 first">
-                     <ul class="semanticList" role="presentation">
+                     <ul class="semanticList">
                       <li class="widgetItem GraphicLinks">
                        <div>
                         <a class="fancyButton fancyButton67" href="/167/Election-Worker" target="_self">
@@ -636,7 +629,7 @@
                      </ul>
                     </div>
                     <div class="col col1 last">
-                     <ul class="semanticList" role="presentation">
+                     <ul class="semanticList">
                       <li class="widgetItem GraphicLinks">
                        <div>
                         <a class="fancyButton fancyButton71" href="/184/List-of-Elected-RANDOM" target="_self">
@@ -680,7 +673,7 @@
                   <nav class="widgetGraphicLinksNav">
                    <div class="row">
                     <div class="col col1 first">
-                     <ul class="semanticList" role="presentation">
+                     <ul class="semanticList">
                       <li class="widgetItem GraphicLinks">
                        <div>
                         <a class="fancyButton fancyButton77" href="/166/Printable-Forms-RANDOM" target="_self">
@@ -702,7 +695,7 @@
                      </ul>
                     </div>
                     <div class="col col1 last">
-                     <ul class="semanticList" role="presentation">
+                     <ul class="semanticList">
                       <li class="widgetItem GraphicLinks">
                        <div>
                         <a class="fancyButton fancyButton78" href="165/Vote-by-Mail" target="_self">
@@ -746,7 +739,7 @@
                   <nav class="widgetGraphicLinksNav">
                    <div class="row">
                     <div class="col col1 first">
-                     <ul class="semanticList" role="presentation">
+                     <ul class="semanticList">
                       <li class="widgetItem GraphicLinks">
                        <div>
                         <a class="fancyButton fancyButton79" href="/222/Public-Notices" target="_self">
@@ -768,7 +761,7 @@
                      </ul>
                     </div>
                     <div class="col col1 last">
-                     <ul class="semanticList" role="presentation">
+                     <ul class="semanticList">
                       <li class="widgetItem GraphicLinks">
                        <div>
                         <a class="fancyButton fancyButton80" href="/9/Get-RANDOM" target="_self">
@@ -813,17 +806,17 @@
              <div class="row nest first last">
               <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-                <section class="widget widgetInfoAdvanced skin59 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                 <header class="widgetHeader" id="headerGUID" role="presentation">
+                <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin59 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                 <header class="widgetHeader" id="headerGUID">
                   <div class="">
                   </div>
                  </header>
                  <div class="widgetBody cpGrid cpGrid1">
                   <div class="row">
                    <div class="col col1 first last">
-                    <ol class="pageStyles semanticList" role="presentation">
+                    <ol class="pageStyles semanticList">
                      <li class="InfoAdvanced widgetItem fr-view">
-                      <h1 aria-level="2" class="headline" role="heading">
+                      <h1 class="headline">
                        News &amp; Events
                       </h1>
                      </li>
@@ -844,11 +837,11 @@
              <div class="row nest first last">
               <div class="inner col col11 first last idGUID" data-widgetcontainerid="GUID">
                <div data-widget-controller-path="/NewsFlash/Widget" data-widget-id="GUID">
-                <section class="widget widgetNewsFlash skin60 widgetOptionSet30" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="newsFlash" id="widgetNewsFlashGUID">
+                <section aria-label="News Flash" class="widget widgetNewsFlash skin60 widgetOptionSet30" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="newsFlash" id="widgetNewsFlashGUID">
                  <div class="widgetBody cpGrid cpGrid1">
                   <div class="row">
                    <div class="col col1 first last">
-                    <ol class="semanticList" role="presentation">
+                    <ol class="semanticList">
                      <li class="widgetItem" data-news-i-d="17">
                       <h2 class="widgetTitle" id="newsFlashItemHeader17">
                        <a href="/CivicAlerts.aspx?AID=17" target="_blank">
@@ -859,9 +852,6 @@
                        Notify Me allows you to subscribe to an unlimited number of email lists. Receive email or text message updates regarding the information you have requested. Check out Notify Me today!
                        <a aria-label="Read on...: Stay Up to Date on All Election Related News with Notify Me!" class="readOn" href="/CivicAlerts.aspx?AID=17" id="newsFlashReadOn17" target="_blank">
                         Read on...
-                        <span class="ae-compliance-indent">
-                         about
-                        </span>
                        </a>
                       </div>
                      </li>
@@ -913,9 +903,6 @@
                      </button>
                     </h3>
                     <table aria-labelledby="miniCalendarHeaderGUID" role="grid" summary="This table represents a monthly calendar displaying days of the month in a grid format. Each row corresponds to a week, and each column corresponds to a day of the week, starting with Sunday. The table includes events marked on specific dates.">
-                     <caption class="ae-compliance-indent">
-                      Calendar
-                     </caption>
                      <thead>
                       <tr>
                        <th scope="col">
@@ -1087,14 +1074,14 @@ Saturday
                          </time>
                         </span>
                        </td>
-                       <td class="today">
+                       <td>
                         <span>
                          <time datetime="2026-12-15">
                           15
                          </time>
                         </span>
                        </td>
-                       <td>
+                       <td class="today">
                         <span>
                          <time datetime="2026-12-16">
                           16
@@ -1146,36 +1133,28 @@ Saturday
                         </span>
                        </td>
                        <td>
-                        <a aria-label="
-Wednesday
- 23 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=23&amp;CID=14%2C24%2C22" tabindex="0">
+                        <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=23&amp;CID=14%2C24%2C22" tabindex="0">
                          <time datetime="2026-12-23">
                           23
                          </time>
                         </a>
                        </td>
                        <td>
-                        <a aria-label="
-Thursday
- 24 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=24&amp;CID=14%2C24%2C22" tabindex="0">
+                        <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=24&amp;CID=14%2C24%2C22" tabindex="0">
                          <time datetime="2026-12-24">
                           24
                          </time>
                         </a>
                        </td>
                        <td>
-                        <a aria-label="
-Friday
- 25 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=25&amp;CID=14%2C24%2C22" tabindex="0">
+                        <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=25&amp;CID=14%2C24%2C22" tabindex="0">
                          <time datetime="2026-12-25">
                           25
                          </time>
                         </a>
                        </td>
                        <td>
-                        <a aria-label="
-Saturday
- 26 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=26&amp;CID=14%2C24%2C22" tabindex="0">
+                        <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=26&amp;CID=14%2C24%2C22" tabindex="0">
                          <time datetime="2026-12-26">
                           26
                          </time>
@@ -1184,9 +1163,7 @@ Saturday
                       </tr>
                       <tr>
                        <td>
-                        <a aria-label="
-Sunday
- 27 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=27&amp;CID=14%2C24%2C22" tabindex="0">
+                        <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=27&amp;CID=14%2C24%2C22" tabindex="0">
                          <time datetime="2026-12-27">
                           27
                          </time>
@@ -1207,27 +1184,21 @@ Sunday
                         </span>
                        </td>
                        <td>
-                        <a aria-label="
-Wednesday
- 30 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=30&amp;CID=14%2C24%2C22" tabindex="0">
+                        <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=30&amp;CID=14%2C24%2C22" tabindex="0">
                          <time datetime="2026-12-30">
                           30
                          </time>
                         </a>
                        </td>
                        <td>
-                        <a aria-label="
-Thursday
- 31 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=31&amp;CID=14%2C24%2C22" tabindex="0">
+                        <a href="/calendar.aspx?view=list&amp;year=2026&amp;month=12&amp;day=31&amp;CID=14%2C24%2C22" tabindex="0">
                          <time datetime="2026-12-31">
                           31
                          </time>
                         </a>
                        </td>
                        <td class="not">
-                        <a aria-label="
-Friday
- 1 December 2026 Click here for more information on events for this date." href="/calendar.aspx?view=list&amp;year=2027&amp;month=1&amp;day=1&amp;CID=14%2C24%2C22" tabindex="0">
+                        <a href="/calendar.aspx?view=list&amp;year=2027&amp;month=1&amp;day=1&amp;CID=14%2C24%2C22" tabindex="0">
                          <time datetime="2027-01-01">
                           1
                          </time>
@@ -1247,7 +1218,7 @@ Friday
                    <div class="row" data-event-list-row="true">
                     <input name="day-list" type="hidden"/>
                     <div class="col col1 first">
-                     <ol class="semanticList" role="presentation">
+                     <ol class="semanticList">
                       <li class="widgetItem" data-event-i-d="761">
                        <h4 class="widgetTitle">
                         Wed, Dec. 23 - Sun, Dec. 27
@@ -1259,7 +1230,7 @@ Friday
                          </a>
                         </strong>
                        </div>
-                       <a aria-label="Read on... About Office Closed - Happy Holidays!" class="readOn" href="/Calendar.aspx?EID=761">
+                       <a class="readOn" href="/Calendar.aspx?EID=761">
                         <span class="visuallyHidden">
                          Office Closed - Happy Holidays!
                         </span>
@@ -1271,7 +1242,7 @@ Friday
                      </ol>
                     </div>
                     <div class="col col1 last">
-                     <ol class="semanticList" role="presentation">
+                     <ol class="semanticList">
                       <li class="widgetItem" data-event-i-d="637">
                        <h4 class="widgetTitle">
                         Fri, Dec. 25
@@ -1283,7 +1254,7 @@ Friday
                          </a>
                         </strong>
                        </div>
-                       <a aria-label="Read on... About Christmas Day" class="readOn" href="/Calendar.aspx?EID=637">
+                       <a class="readOn" href="/Calendar.aspx?EID=637">
                         <span class="visuallyHidden">
                          Christmas Day
                         </span>
@@ -1327,15 +1298,15 @@ Friday
               <div class="row nest first last">
                <div class="inner col col24 first last idGUID" data-widgetcontainerid="GUID">
                 <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
-                 <section class="widget widgetInfoAdvanced skin56 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                  <header class="widgetHeader" id="headerGUID" role="presentation">
+                 <section aria-label="Info Advanced" class="widget widgetInfoAdvanced skin56 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
+                  <header class="widgetHeader" id="headerGUID">
                    <div class="">
                    </div>
                   </header>
                   <div class="widgetBody cpGrid cpGrid1">
                    <div class="row">
                     <div class="col col1 first last">
-                     <ol class="pageStyles semanticList" role="presentation">
+                     <ol class="pageStyles semanticList">
                       <li class="InfoAdvanced widgetItem fr-view">
                        <p>
                         <a href="/">
@@ -1361,7 +1332,7 @@ Friday
                <div class="inner col col8 first last idGUID" data-widgetcontainerid="GUID">
                 <div data-widget-controller-path="/InfoAdvanced/Widget" data-widget-id="GUID">
                  <section aria-labelledby="headerGUID" class="widget widgetInfoAdvanced skin37 widgetOptionSet5" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="infoAdv" id="divInfoAdvGUID">
-                  <header class="widgetHeader" id="headerGUID" role="presentation">
+                  <header class="widgetHeader" id="headerGUID">
                    <div class="">
                     <h3>
                      Contact Us
@@ -1414,8 +1385,10 @@ Friday
                       <li class="InfoAdvanced widgetItem fr-view">
                        <p>
                         Email:
-                        <a href="mailto:info@polkelections.gov">
-                         info@polkelections.gov
+                        <a href="/cdn-cgi/l/email-protection#REDACTED">
+                         <span class="__cf_email__">
+                          [email protected]
+                         </span>
                         </a>
                        </p>
                       </li>
@@ -1443,7 +1416,7 @@ Friday
                <div class="inner col col8 first last idGUID" data-widgetcontainerid="GUID">
                 <div data-widget-controller-path="/QuickLinks/Widget" data-widget-id="GUID">
                  <section aria-labelledby="quickLinksHeaderGUID" class="widget widgetQuickLinks skin37 widgetOptionSet28" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="quickLinks" id="widgetQuicklinkGUID">
-                  <header class="widgetHeader" id="quickLinksHeaderGUID" role="presentation">
+                  <header class="widgetHeader" id="quickLinksHeaderGUID">
                    <div class="">
                     <h3>
                      <a href="/QuickLinks.aspx?CID=15">
@@ -1527,7 +1500,7 @@ Friday
                <div class="inner col col6 first last idGUID" data-widgetcontainerid="GUID">
                 <div data-widget-controller-path="/QuickLinks/Widget" data-widget-id="GUID">
                  <section aria-labelledby="quickLinksHeaderGUID" class="widget widgetQuickLinks skin37 widgetOptionSet28" data-elementqueryclasses='{"wide-narrow":"min-width:25em"}' data-elementquerymatch="matchMultiColumn" data-elementqueryunmatch="unmatchMultiColumn" data-modulewidgettype="quickLinks" id="widgetQuicklinkGUID">
-                  <header class="widgetHeader" id="quickLinksHeaderGUID" role="presentation">
+                  <header class="widgetHeader" id="quickLinksHeaderGUID">
                    <div class="">
                     <h3>
                      <a href="/QuickLinks.aspx?CID=16">
@@ -1613,7 +1586,7 @@ Friday
                    <nav class="widgetGraphicLinksNav">
                     <div class="row autoWidths center">
                      <div class="col col1 first">
-                      <ul class="semanticList" role="presentation">
+                      <ul class="semanticList">
                        <li class="widgetItem GraphicLinks">
                         <a class="widgetDesc widgetGraphicLinksLink" href="https://www.facebook.com/PolkElections" target="_self">
                          <img alt="Facebook" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=48'" onfocus="this.src='/ImageRepository/Document?documentID=48'" onmouseout="this.src='/ImageRepository/Document?documentID=48'" onmouseover="this.src='/ImageRepository/Document?documentID=48'" src="/ImageRepository/Document?documentID=48"/>
@@ -1622,7 +1595,7 @@ Friday
                       </ul>
                      </div>
                      <div class="col col1">
-                      <ul class="semanticList" role="presentation">
+                      <ul class="semanticList">
                        <li class="widgetItem GraphicLinks">
                         <a class="widgetDesc widgetGraphicLinksLink" href="https://x.com/PolkElections1" target="_self">
                          <img alt="X" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=65'" onfocus="this.src='/ImageRepository/Document?documentID=65'" onmouseout="this.src='/ImageRepository/Document?documentID=65'" onmouseover="this.src='/ImageRepository/Document?documentID=65'" src="/ImageRepository/Document?documentID=65"/>
@@ -1631,7 +1604,7 @@ Friday
                       </ul>
                      </div>
                      <div class="col col1 last">
-                      <ul class="semanticList" role="presentation">
+                      <ul class="semanticList">
                        <li class="widgetItem GraphicLinks">
                         <a class="widgetDesc widgetGraphicLinksLink" href="https://www.instagram.com/polkelections/" target="_self">
                          <img alt="Instagram" class="graphicButtonLink" onblur="this.src='/ImageRepository/Document?documentID=49'" onfocus="this.src='/ImageRepository/Document?documentID=49'" onmouseout="this.src='/ImageRepository/Document?documentID=49'" onmouseover="this.src='/ImageRepository/Document?documentID=49'" src="/ImageRepository/Document?documentID=49"/>
@@ -1731,37 +1704,6 @@ Friday
   <div>
   </div>
   <div id="root-picker-outlet">
-  </div>
-  <div data-nosnippet="" id="ae_app">
-   <div class="ae-module" id="ae_helpers">
-   </div>
-   <div class="ae-module" id="ae_compliance">
-   </div>
-   <aside aria-label="Accessibility options" class="ae-module ae-active ae-cta-position-preset-left-lower" dir="ltr" id="ae_launcher">
-    <button aria-label="Explore your accessibility options">
-     <div class="ae-left">
-      <span>
-       Explore your accessibility options
-      </span>
-     </div>
-     <div class="ae-right">
-      <span class="icomoon-wrapper">
-       <div>
-        <span class="icomoon-cta ae-icon-launcher-universalaccess ae-initial-cta">
-         <span class="icomoon-cta path1 a11y-icon-figure-and-border">
-         </span>
-         <span class="icomoon-cta path2 a11y-icon-background">
-         </span>
-        </span>
-       </div>
-      </span>
-     </div>
-    </button>
-   </aside>
-   <span aria-hidden="true" id="ae_placeholder_toolbar">
-   </span>
-   <span aria-hidden="true" id="ae_placeholder_site-menu">
-   </span>
   </div>
  </body>
 </html>
