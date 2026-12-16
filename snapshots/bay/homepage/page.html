@@ -29,6 +29,16 @@
      Skip to content
     </a>
     <header class="transition-all duration-700 flex flex-col lg:flex-wrap w-full fixed z-50 bg-white shadow-[0_3px_36px_#B4BED690]">
+     <div :class="{
+          'max-h-40 py-2': scrollPosition &lt;= 0 &amp;&amp; openMenu != 'mobileMenu',
+          'max-h-0 py-0 invisible': scrollPosition &gt; 0 || openMenu == 'mobileMenu'
+      }" class="prose prose-invert w-full max-w-none bg-accent-dark text-white text-center px-2 leading-tight overflow-hidden transition-all duration-700" tabindex="0">
+      <p>
+       <em>
+        The Supervisor of Elections office will be closed for Christmas, December 23rd – 25th and New Years, December 31st -January 1st.
+       </em>
+      </p>
+     </div>
      <div class="relative z-20 w-full">
       <div :class="{
           'h-28 md:h-32 lg:h-32': scrollPosition &lt;= 0 &amp;&amp; openMenu != 'mobileMenu',
@@ -1027,7 +1037,7 @@
           Active Registered
  Voters
           <span class="block text-lg lg:text-xl">
-           (12/14/2026)
+           (12/15/2026)
           </span>
          </p>
         </div>
@@ -1306,7 +1316,7 @@
          <div aria-hidden="true" class="w-full lg:w-1/2">
           <div class="h-full flex flex-wrap">
            <a aria-label="View link on Facebook (opens in a new tab)" class="block min-w-full max-w-3xl" href="https://www.facebook.com/photo.php" rel="noopener noreferrer" target="_blank">
-            <img alt="View Bay County Supervisor of Elections Facebook post" class="w-full" height="720" v-lazy="'https://scontent.xx.fbcdn.net/v/t39.30808-6/935720800_122240455928511924_7573709639491954161_n.jpg?stp=dst-jpg_p720x720_tt6&amp;_nc_cat=108&amp;ccb=1-7&amp;_nc_sid=127cfc&amp;_nc_ohc=1CvsxxXwuEYQ7kNvwG_mDVC&amp;_nc_oc=Adou4VowTFYfa_bapZCMOc9Gy6VC5QPpKqOyXjjd1Ma8uphIPff3lAcwu9BNBR96pR8&amp;_nc_zt=23&amp;_nc_ht=scontent.xx&amp;edm=AKIiGfEEAAAA&amp;_nc_gid=vKS462h-f-dp9w4OtBdgnQ&amp;_nc_tpa=Q5bMBQL3TYzfDSOAtBqnFifgNzbAzSIJlVi9XLSP2MC3BWzG8pDxHYBYVwbU33td0MkLsuMzjBkPO7_4&amp;oh=00_AQXx7aB_HSiQv5CukIvgOli6CJZueY8aJMKW3Z0hHoLJVQ&amp;oe=6B267E96'" width="858"/>
+            <img alt="View Bay County Supervisor of Elections Facebook post" class="w-full" height="720" v-lazy="'https://scontent.xx.fbcdn.net/v/t39.30808-6/935720800_122240455928511924_7573709639491954161_n.jpg?stp=dst-jpg_p720x720_tt6&amp;_nc_cat=108&amp;ccb=1-7&amp;_nc_sid=127cfc&amp;_nc_ohc=HFkaooji8UwQ7kNvwFFPZ_1&amp;_nc_oc=Adomz63VJ-8keHY4CwE7ZbMGPgelVIrZTEQxz4mbYqeZ2IN0mobAwdCDiDwr4LRAYxs&amp;_nc_zt=23&amp;_nc_ht=scontent.xx&amp;edm=AKIiGfEEAAAA&amp;_nc_gid=CgwDAvrY3fMnEF-PIlAjMQ&amp;_nc_tpa=Q5bMBQKeN4LSEDEVMqYxSglplw7zZdv52fAWUfAI0Rk0ybNtLfTiFByIVfkTpDhDT45lf3Sr_LY3ZVZW&amp;oh=00_AQXbev3pOyBIzmU9-sL48-kU17-7sUPa-_lI7SlmCCxc7Q&amp;oe=6B27D016'" width="858"/>
            </a>
           </div>
          </div>

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-15T04:12:53Z",
-  "html_sha256": "cdc4488971d96c87cac481fcceb8fb3b1c0720d63dea5e65b42d659dc91f2e0a",
+  "fetched_at": "2026-12-16T03:18:43Z",
+  "html_sha256": "903c1378293323d9f39e58a47396d860e3fdfe4c9f17bcc6f700b1d9609f142c",
   "text_sha256": "9bc703ba2c6cab12f7ef0130641fde2652535058bc4728f5a8e4392754d329d9",
-  "byte_size": 68900,
+  "byte_size": 69117,
   "title": "Register to Vote - Martin County",
   "noncitizen_voting": {
     "present": false,

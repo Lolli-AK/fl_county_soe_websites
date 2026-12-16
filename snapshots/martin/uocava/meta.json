@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-15T04:12:53Z",
-  "html_sha256": "277fd8cafc4f8eb907530756b1b12438479993d4c12f87b8677fad2e643df59f",
+  "fetched_at": "2026-12-16T03:18:43Z",
+  "html_sha256": "242325e3dd70671ee93301cf42a1067f8ae8df27209ce21e83b9a19f02dda5e2",
   "text_sha256": "ac51c5482b63cab9cf2228299a802f98f32bdf82f120b8babae2d2bfe318244c",
-  "byte_size": 75537,
+  "byte_size": 75754,
   "title": "Military/Overseas Voters - Martin County",
   "noncitizen_voting": {
     "present": false,

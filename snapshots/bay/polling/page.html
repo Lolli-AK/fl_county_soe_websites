@@ -29,6 +29,16 @@
      Skip to content
     </a>
     <header class="transition-all duration-700 flex flex-col lg:flex-wrap w-full fixed z-50 bg-white shadow-[0_3px_36px_#B4BED690]">
+     <div :class="{
+          'max-h-40 py-2': scrollPosition &lt;= 0 &amp;&amp; openMenu != 'mobileMenu',
+          'max-h-0 py-0 invisible': scrollPosition &gt; 0 || openMenu == 'mobileMenu'
+      }" class="prose prose-invert w-full max-w-none bg-accent-dark text-white text-center px-2 leading-tight overflow-hidden transition-all duration-700" tabindex="0">
+      <p>
+       <em>
+        The Supervisor of Elections office will be closed for Christmas, December 23rd – 25th and New Years, December 31st -January 1st.
+       </em>
+      </p>
+     </div>
      <div class="relative z-20 w-full">
       <div :class="{
           'h-28 md:h-32 lg:h-32': scrollPosition &lt;= 0 &amp;&amp; openMenu != 'mobileMenu',

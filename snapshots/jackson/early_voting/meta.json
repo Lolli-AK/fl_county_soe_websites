@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-15T04:12:53Z",
-  "html_sha256": "1a9e035e843f5cf85004638d37f483228614051065fc3d5fd88aa995910c3db5",
+  "fetched_at": "2026-12-16T03:18:43Z",
+  "html_sha256": "1fa9643cf8632e89d1841a430889e3a4984b592d5cda883c3ef1bfe3b088a0d3",
   "text_sha256": "bc0f33cc1f229ae48499ef83a2474e936d4f5441206dd5befae2760d371eca7d",
-  "byte_size": 68200,
+  "byte_size": 68179,
   "title": "Early Voting – Jackson County (FL) Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

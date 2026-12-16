@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-15T04:12:53Z",
-  "html_sha256": "4e625482426fdd6aac362aacc13bebe8337914bcf1e7075a09896831b51bb708",
+  "fetched_at": "2026-12-16T03:18:43Z",
+  "html_sha256": "7654e6f94ca99d6ae0869a3ab52349d8eb87568f810af5e22a8ca5c6613ac494",
   "text_sha256": "edcfceff26f243819c6b4f7ae5d8bb92f1423b6a46282d58183ec66701298d5f",
-  "byte_size": 75474,
+  "byte_size": 75691,
   "title": "Election Information - Martin County",
   "noncitizen_voting": {
     "present": false,
