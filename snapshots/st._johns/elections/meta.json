@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-16T18:30:34Z",
-  "html_sha256": "65009f593774a1d70f6f55ff92cbb26c1fa50e08a1e7e3e545d336d957e45441",
+  "fetched_at": "2026-12-17T14:44:26Z",
+  "html_sha256": "083df245420b8852e459c72187b26f9e490a2ce0fa6f63b2c93f6fd94eb02856",
   "text_sha256": "bfb5c804c4697ab33f50b159bf8730ebefab0b125c1a8422facc28c61cc9a590",
-  "byte_size": 131594,
+  "byte_size": 131604,
   "title": "Election Dates",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-16T18:30:34Z",
-  "html_sha256": "ea72bc33c811f2e6c707236e43075b41f627c4f505a23533f7bf0266e01c27b8",
+  "fetched_at": "2026-12-17T14:44:26Z",
+  "html_sha256": "ae624a7ea0d512cc56f96def58eec6cb67d7c98b2ae825bdf8ed87bc8b111447",
   "text_sha256": "ddbdd115180f5461626841c09c81e3a03b298f45f5f8829b5fa9601e1cdbd0b7",
-  "byte_size": 128445,
+  "byte_size": 128441,
   "title": "Find Polling Place",
   "noncitizen_voting": {
     "present": false,

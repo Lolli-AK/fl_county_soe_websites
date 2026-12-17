@@ -165,13 +165,13 @@ Request a Mail Ballot
 Get Started
 Mary Jane Arrington
 Learn More
-87,518
+87,509
 Democrats
-73,271
+73,273
 Republicans
-84,851
+84,844
 Other Parties
-245,640
+245,626
 Total Registered
 Active Registered Voters
 Active Registered Voters as of 10/5/25
@@ -198,6 +198,7 @@ Hours: M-F 8am – 5pm
 Supervisor of Elections Mary Jane Arrington
 P: 407-742-6000
 TDD: 1-800-955-8771
-E: soe@voteosceola.gov
+E:
+[email protected]
 Copyright Ⓒ Osceola County Supervisor of Elections. All Rights reserved.
 Website by Vast

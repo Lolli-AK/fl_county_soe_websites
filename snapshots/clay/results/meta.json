@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-16T18:30:34Z",
-  "html_sha256": "4060fab898f604d0cd4d6bc0e35e9d7331488916b39a8b4ab1a762a0a611d1f0",
+  "fetched_at": "2026-12-17T14:44:26Z",
+  "html_sha256": "57cf80df1907ce58e2df2bb697e7127dda7355d840c61d2cb855375c7ee1a9be",
   "text_sha256": "e9c69794e728610e03ed86b4e993f38df4f80a116ed4b51c4828c99682f6e81b",
-  "byte_size": 88999,
+  "byte_size": 88997,
   "title": "Results - Clay County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.voteosceola.gov/en-us/how-to-vote/vote-early/"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-16T18:30:34Z",
-  "html_sha256": "9ded8c958d24e67c3a6ba0cd0aaf9b0bb9b988491c97ebf7124d3f038c2ca283",
-  "text_sha256": "c9a696f2d66d2ca583debd6566a8969a1fab8f84c3c3426140e6adc93e35e14c",
-  "byte_size": 56576,
-  "title": "Vote Early – Vote Osceola",
+  "fetched_at": "2026-12-17T14:44:26Z",
+  "html_sha256": "1fa39d4462a083fd0acd78f15d800e9151468c52281930640ff8087ec5e96c10",
+  "text_sha256": "e1ee25e1b6e5f8b90ef00bf565ca649b749ee96a9a0b82df3ed0fa2b14a5bdd5",
+  "byte_size": 3184,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }
