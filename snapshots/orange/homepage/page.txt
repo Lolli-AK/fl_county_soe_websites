@@ -159,39 +159,39 @@ Read More
 View Calendar
 VOTER STATISTICS
 Registered Active Voters
-as of 12/16/2026
+as of 12/17/2026
 Switch to details
 Switch to summary
 Party
 Count
 Percentage
 Dem.
-330,075
+330,071
 39.40%
 Rep.
-230,069
+230,064
 27.47%
 Other
-34,534
+34,533
 4.12%
 NPA
-242,993
+242,992
 29.01%
 Total
-837,671
+837,660
 100%
 Party Name
 Count
 Florida Democratic Party
-330,075
+330,071
 NO PARTY AFFILIATION
-242,993
+242,992
 Republican Party Of Florida
-230,069
+230,064
 Independent Party of Florida
-19,180
+19,179
 Boricua Party
-3,252
+3,253
 America First Party of Florida
 2,873
 Conservative Party of Florida
@@ -205,7 +205,7 @@ Coalition With A Purpose Party
 American Solidarity Party of Florida
 815
 Green Party of Florida
-747
+746
 Ecology Party of Florida
 362
 Party for Socialism and Liberation – Florida
@@ -219,13 +219,13 @@ Jeffersonian Party of Florida
 MGTOW Party
 6
 Total
-837,671
+837,660
 Vote By Mail Standing Request Totals
-as of 12/16/2026
+as of 12/17/2026
 Election Name
 Count
 Permanent VBM requests 2027-2028
-1,770
+1,778
 BY THE NUMBERS
 Get a quick snapshot of elections in Orange County. We highlight key statistics that capture the scale, accuracy, and impact of our election operations.
 8
