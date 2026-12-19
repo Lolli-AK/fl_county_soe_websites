@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.votealachua.gov/Calendar.aspx?EID=359"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-18T14:30:22Z",
-  "html_sha256": "7da03aa4235481d57c59fafd6f77dc8c525137c8972fcfebddfe94a643a8b023",
-  "text_sha256": "0c7ad37fa626f3ed0fdc9c4bb7ae3137412adafa31b4dd647ac72467b0379ca9",
-  "byte_size": 96544,
-  "title": "Calendar • 2026 Primary Election Early Voting Dates",
+  "fetched_at": "2026-12-19T13:42:02Z",
+  "html_sha256": "8b673a34e662a47411388ba8022b8638d9f5ff57edd2ed8f9ad05c5d6d284dc8",
+  "text_sha256": "237f60d41345ea598178a27f10a4c62664488fd13e3ec92dad57d51c2f7d2aff",
+  "byte_size": 3331,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

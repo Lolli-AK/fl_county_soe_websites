@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-18T14:30:22Z",
-  "html_sha256": "21d1eaca1a8267c2cdab084e4578784bd75a9db46bcb9256a07a2bf44935927e",
+  "fetched_at": "2026-12-19T13:42:02Z",
+  "html_sha256": "6171fd1a72b28f6055d226520df6c95bee340273392fc7597ed829dcd60558ca",
   "text_sha256": "85cf1815be4ee3226fcf5efdcabdd30bdcb2c8e92b388f844b26c68e09239bd1",
-  "byte_size": 226286,
+  "byte_size": 226342,
   "title": "Election Info | Highlands County Supervisor of Elections | Sebring, FL",
   "noncitizen_voting": {
     "present": false,

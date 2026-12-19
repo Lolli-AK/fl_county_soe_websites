@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-18T14:30:22Z",
-  "html_sha256": "badc5bbd51d22106a378a8b8bada2e2fc55cf878854fa905b071db3f34ae1b97",
+  "fetched_at": "2026-12-19T13:42:02Z",
+  "html_sha256": "bef5765694aac2ef2cfb2c04e9b7afffab8193610fbfaf9aa783c41c60f2d045",
   "text_sha256": "f32318b8d0795d1e26598d67ee5377cb5d0addf49a848f64850594d0917d7d90",
-  "byte_size": 57852,
+  "byte_size": 57840,
   "title": "Military & Overseas Citizens Voting | Charlotte County Elections, FL",
   "noncitizen_voting": {
     "present": false,

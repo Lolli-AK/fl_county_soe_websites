@@ -51,11 +51,13 @@ Learn everything you need to know about forming a political committee.
 Poll Watchers
 Each political party and each candidate may have one poll watcher in each voting location
 or early voting area at any one time during an election.
-Statistics & Historical Data
-Statistics & Historical Data
+Statistical and Municipal Data
+Statistical and Municipal Data
 Access election results, data and more election-related information.
 Past Election Results
 Access past statistics and results of elections.
+Municipal and Clerk Information
+A listing of all Miami-Dade County Municipalities and Municipal Clerks
 Current Precincts, Districts and Municipalities
 Get breakdowns of current voting precincts, districts and municipalities, including
 municipal codes, after 2023 reprecincting.
@@ -110,7 +112,7 @@ Current Precincts, Districts and Municipalities
 Current Precincts, Districts and Municipalities (After 2023 Reprecincting)
 We offer breakdowns of current voting precincts, districts and municipalities, including municipal codes (after 2023 Reprecincting).
 Municipalities
-Municipal Clerks
+Municipal and Clerk Information
 Precincts within Municipalities
 Precincts within Miami Districts
 Precincts within Miami Gardens Districts

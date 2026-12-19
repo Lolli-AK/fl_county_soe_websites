@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-18T14:30:22Z",
-  "html_sha256": "71175a76a25f32aa0ec3241f160f1ac2f1d500ad8dd67549d8049ba62962b8ee",
+  "fetched_at": "2026-12-19T13:42:02Z",
+  "html_sha256": "58f4a6e9ab3514e8a3fbf37ffc14d5f5527b3605fbd4aba7b3a892474847321e",
   "text_sha256": "919a15c396bdc6566051aba1435796db8140d322236df72708951a4c76bb5434",
-  "byte_size": 65714,
+  "byte_size": 65738,
   "title": "Current & Upcoming Elections | Pinellas County Election, FL",
   "noncitizen_voting": {
     "present": false,

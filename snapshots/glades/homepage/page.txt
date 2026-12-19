@@ -99,11 +99,11 @@ Precinct District Assignments
 Public Notices
 Voting System Post-Election Audit Report
 [rotating image slideshow removed for determinism]
-Active Registered Voters as of 12/18/2026:
-Dem: 1,469
-Rep: 4,200
-Oth: 1,345
-Total: 7,014
+Active Registered Voters as of 12/19/2026:
+Dem: 1,467
+Rep: 4,208
+Oth: 1,346
+Total: 7,021
 Register to Vote
 Election Dates
 Polling Location
@@ -181,6 +181,7 @@ Muse Community Association Mtg.
 22
 1
 23
+1
 24
 1
 25
@@ -191,9 +192,11 @@ BHR Community Meeting & Potluck
 6:00 PM
 30076 E SR 78 Okeechobee, FL 34974
 Christmas-Office Closed
-12/24/2026 - 12/25/2026
+12/23/2026 - 12/25/2026
 Christmas-Office Closed
-12/24/2026 - 12/25/2026
+12/23/2026 - 12/25/2026
+Christmas-Office Closed
+12/23/2026 - 12/25/2026
 27
 28
 1
@@ -230,6 +233,8 @@ December 22, 2026
 BHR Community Meeting & Potluck
 6:00 PM
 30076 E SR 78 Okeechobee, FL 34974
+December 23, 2026
+Christmas-Office Closed
 December 24, 2026
 Christmas-Office Closed
 December 25, 2026
