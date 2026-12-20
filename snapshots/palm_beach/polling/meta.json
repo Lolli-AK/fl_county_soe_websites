@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:42:02Z",
-  "html_sha256": "d9ce2d92323333b28ba8182ba69eb68f08a716cd636dc71cb694e4d8322a3b3e",
+  "fetched_at": "2026-12-20T13:55:47Z",
+  "html_sha256": "b5b4867f375696b3b654b9def20ccc98ae7cc26d828bb40d746d9ccb091f3a36",
   "text_sha256": "93ff2b58822a26ba5c4a56fe6a08de4b6eb75e41b69bc8796899770d2290a326",
-  "byte_size": 53283,
+  "byte_size": 53478,
   "title": "Election Day Voting | Palm Beach County Elections, FL",
   "noncitizen_voting": {
     "present": false,

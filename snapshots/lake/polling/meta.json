@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:42:02Z",
-  "html_sha256": "c0e3404003f7cfcabf42b2f389fc35ee68c974f9f3ceb7854e2da8b1db0358cf",
+  "fetched_at": "2026-12-20T13:55:47Z",
+  "html_sha256": "b312e86b977e966a293494862e2d04f6c60bc1dda7dad93e2da202bf29b795bc",
   "text_sha256": "40fd986cd7e288a46c22e430dc4a436a1c6946e586e6e6ebcbfce420da7396ab",
-  "byte_size": 54562,
+  "byte_size": 54757,
   "title": "Find My Precinct | Lake County Elections, FL",
   "noncitizen_voting": {
     "present": false,

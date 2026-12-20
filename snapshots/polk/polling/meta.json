@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:42:02Z",
-  "html_sha256": "a2eab032e29d41fb3f2f93ab824b868e07a5ecb2431723091629cc9a13a3c5a4",
+  "fetched_at": "2026-12-20T13:55:47Z",
+  "html_sha256": "77ff7a86509fb6c3b7da444a42dfdeae5913caad9c59c43771188c93503dc040",
   "text_sha256": "93c0f37fbd63e1fc64977ab1fc66b4bc0773381a070ba0bc0518e743e1e63f7f",
-  "byte_size": 52097,
+  "byte_size": 52332,
   "title": "Where Do I Vote | Polk County SOE, FL",
   "noncitizen_voting": {
     "present": false,

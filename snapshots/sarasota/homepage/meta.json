@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:42:02Z",
-  "html_sha256": "6c32d826ec4801fd7f43a8547ddfd8418410a12d59690d1e2305d08082b0bb31",
+  "fetched_at": "2026-12-20T13:55:47Z",
+  "html_sha256": "b62e2f8c0251de349bb95c3dc642bb0d7e942c72148f2ea9cea77a6fd1012bfd",
   "text_sha256": "4bd9c68bced4a5192bc6e0e8ca614b5d407f5b0d8a6fb9191a51c938a580a4fd",
-  "byte_size": 73193,
+  "byte_size": 73428,
   "title": "Sarasota County Supervisor of Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

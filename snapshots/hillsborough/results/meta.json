@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:42:02Z",
-  "html_sha256": "8e20c4cac1c475c5a320aecf575819ea110b66cf7dadaf350848c1ae70edaada",
+  "fetched_at": "2026-12-20T13:55:47Z",
+  "html_sha256": "2c1b39fa44b4e3ff951fca5dcaa3bf232c6aa3d9f5f89727d122930688a49de5",
   "text_sha256": "fcd7a2dd95d3ca773bc5a2d93740cce1c53400482379900850c54e94e3f0f54d",
-  "byte_size": 97470,
+  "byte_size": 97665,
   "title": "Election Results | Hillsborough County Elections, FL",
   "noncitizen_voting": {
     "present": false,

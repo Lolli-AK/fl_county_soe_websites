@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:42:02Z",
-  "html_sha256": "3a0a624a9e44d9d125a163bd7371479de06eebd9c5cb7bfbe3ee72d5be4e9266",
+  "fetched_at": "2026-12-20T13:55:47Z",
+  "html_sha256": "a61c2dc1dec420d5998c55bdf27c970ea577b04d9f9c961dd5177f33dc89f243",
   "text_sha256": "95ecb3070a165321bd90c9a568025a1d015b59f294fdbbaa6849be409b721c71",
-  "byte_size": 59017,
+  "byte_size": 59232,
   "title": "Military & Overseas Voters | Sarasota County Supervisor of Elections, FL",
   "noncitizen_voting": {
     "present": false,

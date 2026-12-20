@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-19T13:42:02Z",
-  "html_sha256": "e8d490e84ce572861dd34a9992239dc57a68aa40a8b0d217f43c8c077512d7f0",
+  "fetched_at": "2026-12-20T13:55:47Z",
+  "html_sha256": "30b6bda42effc788a3c4f01de3b1dead4cecffd66e9ba4233740521d959da03a",
   "text_sha256": "3387ffbb7078137b75573b047d6778a60ccd2e0237151d0bce9c910d646253c3",
-  "byte_size": 142680,
+  "byte_size": 142915,
   "title": "Registration Form Locations | Polk County SOE, FL",
   "noncitizen_voting": {
     "present": false,
