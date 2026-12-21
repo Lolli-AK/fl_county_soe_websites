@@ -7,25 +7,23 @@
     "https://wcsoe.gov/election-information/dates-and-deadline/"
   ],
   "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-20T13:55:47Z",
-  "html_sha256": "c0d20f59f5af3b5b75e3e03093ef5c715b38ba255fbe6f56ea5a3f8f7c7eb2a6",
-  "text_sha256": "9e6dce9297e47e6012b2c48a401f3a56d61e7705324eba069027f54d8e722f2d",
-  "byte_size": 67188,
-  "title": "Dates and Deadline – Washington County (FL) Supervisor of Elections",
+  "fetched_at": "2026-12-21T17:23:54Z",
+  "html_sha256": "3b21f211d4c9002ea7ae5a811a3a73826c31efbeca27081924831f66911ca61e",
+  "text_sha256": "bc862b8202909cd7e410f861178f99df93a803ed79a57bd3972e72191509b14a",
+  "byte_size": 488,
+  "title": "One moment, please...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 6
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }

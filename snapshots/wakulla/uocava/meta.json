@@ -7,29 +7,23 @@
     "https://wakullavotes.gov/military-overseas-voters/"
   ],
   "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-20T13:55:47Z",
-  "html_sha256": "ed6a1db58775320b4d2a6b26a1be5e733b1b140cab400dbe190e0d58b4c93660",
-  "text_sha256": "b1a4d9ab8cb02923710d982e31c41d85d4c08cf348831e9ff8f4d72f5d73f446",
-  "byte_size": 90801,
-  "title": "Military/Overseas Voters – Wakulla County Supervisor of Elections",
+  "fetched_at": "2026-12-21T17:23:54Z",
+  "html_sha256": "3b21f211d4c9002ea7ae5a811a3a73826c31efbeca27081924831f66911ca61e",
+  "text_sha256": "bc862b8202909cd7e410f861178f99df93a803ed79a57bd3972e72191509b14a",
+  "byte_size": 488,
+  "title": "One moment, please...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava",
-      "uocava_form",
-      "fvap",
-      "military_overseas_voter",
-      "citizen_abroad"
-    ],
-    "count": 37
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }
