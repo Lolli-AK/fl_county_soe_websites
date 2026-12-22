@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.voteosceola.gov/en-us/polling-locations/"
   ],
-  "http_status": 403,
+  "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-21T17:23:54Z",
-  "html_sha256": "99ca133d7ecd4740bc097b6b791b1b60c5bf54f95b191d9729c35dbc78ae32c2",
-  "text_sha256": "da7e722053350d9ab18e5853dbf1bdba358654a4d0f8b50b51c0469f0fb52426",
-  "byte_size": 3184,
-  "title": "Just a moment...",
+  "fetched_at": "2026-12-22T15:44:45Z",
+  "html_sha256": "a1ed0688f7001d5c95cf9295a39f1adf5d52e3ab59787dfefa5adcf4a19295d9",
+  "text_sha256": "af40ce28b1a5c42ec59c05cde0655e15d2955e0e302dc620956e5cb941db8c90",
+  "byte_size": 50698,
+  "title": "Polling Locations – Vote Osceola",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

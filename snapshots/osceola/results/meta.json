@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.voteosceola.gov/en-us/election-results/2024-election-results/"
   ],
-  "http_status": 200,
+  "http_status": 403,
   "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-21T17:23:54Z",
-  "html_sha256": "138338dd5bebb75c0034a6cfcf69764a95f683b756199d8eb4771a23ac96d7b3",
-  "text_sha256": "f469e17bf38c69fde4d33e13266564695fbdd957a2e7f9d185d6d54fd2a90505",
-  "byte_size": 51628,
-  "title": "2024 Election Results – Vote Osceola",
+  "fetched_at": "2026-12-22T15:44:45Z",
+  "html_sha256": "09ae93034b55f61e93eb72e2af117b566e30e6c4a71298173d943cd4a6f0565d",
+  "text_sha256": "4dc8a7d05481b968e1b6b716026e7f6a32e06d7f0e9d6ad6a41b48639c764f0c",
+  "byte_size": 3184,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

@@ -164,15 +164,15 @@ Election Worker Resources
 Election Worker Login
 Active Registered
 Voters
-(12/21/2026)
+(12/22/2026)
 Democrats
-24,716
+24,677
 Republicans
-76,836
+76,819
 Other
-29,882
+29,841
 Total
-131,434
+131,337
 Upcoming Elections
 All Upcoming Elections
 Municipal Super Tuesday
@@ -198,7 +198,7 @@ All Upcoming Dates
 Stay Up to Date
 Bay County
 Supervisor of Elections
-posted 3 hours ago
+posted 1 day ago
 🎄🎄🎄In observance of the Christmas Holiday, the Supervisor of Elections office will be closed December 23rd - 25th. Normal business hours will resume on December 28, 2026.
 Remember, voter registration services are always available online at
 www.bayvotesfl.gov
