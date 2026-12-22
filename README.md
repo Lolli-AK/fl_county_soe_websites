@@ -49,6 +49,21 @@ an empty `url` and the reason in `notes`, and there is no snapshot folder.
 The fetch time is stored only in `meta.json`, so `meta.json` changes on every
 run, while `page.txt` and `page.html` change only when the page itself does.
 
+## County attributes
+
+`attributes/county_attributes.csv` has one row per county: FIPS code, population,
+registered voters, urban-rural code, website platform, and what the county spent
+on elections in fiscal years 2022 to 2025. Both repos use the same columns, so
+the two files can be stacked.
+
+Use `fips` to match it to other data; county names are often spelled differently
+from one source to another. To match it to the captures here, use
+`snapshot_folder`, which is the county's folder name under `snapshots/`.
+
+[`attributes/README.md`](attributes/README.md) gives the source of each column
+and what to watch for. **Spending is not measured the same way in the two
+states**, so read that first before comparing them.
+
 ## The two flags
 
 `meta.json` carries two yes/no flags, both computed from `page.txt`:

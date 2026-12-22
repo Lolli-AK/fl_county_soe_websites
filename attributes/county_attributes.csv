@@ -1,0 +1,68 @@
+fips,state,county,snapshot_folder,population_2020,population_2025,registered_voters_2026,rucc_2023,metro,platform,election_spending_fy2022,election_spending_fy2022_basis,election_spending_fy2023,election_spending_fy2023_basis,election_spending_fy2024,election_spending_fy2024_basis,election_spending_fy2025,election_spending_fy2025_basis,election_spending_avg,election_spending_avg_years,election_spending_measure
+12001,FL,Alachua,alachua,278468,290028,164928,2,yes,CivicPlus,3014328,audited,3029899,audited,4279691,audited,3841854,audited,3541443,4,whole Supervisor of Elections office
+12003,FL,Baker,baker,28259,29737,17754,1,yes,other/unknown,577037,audited,673893,audited,687094,audited,710751,audited,662194,4,whole Supervisor of Elections office
+12005,FL,Bay,bay,175216,204479,126286,3,yes,WordPress,1861698,audited,2258716,audited,2575062,audited,,,2231825,3,whole Supervisor of Elections office
+12007,FL,Bradford,bradford,28303,28307,16720,6,no,Revize,517648,audited,560682,audited,568359,audited,567955,audited,553661,4,whole Supervisor of Elections office
+12009,FL,Brevard,brevard,606612,663982,439740,2,yes,DotNetNuke,6158828,audited,7223737,audited,7343566,audited,9583292,audited,7577356,4,whole Supervisor of Elections office
+12011,FL,Broward,broward,1944375,2013317,1085244,1,yes,Drupal,27351368,audited,30628743,audited,32986210,audited,34962544,audited,31482216,4,whole Supervisor of Elections office
+12013,FL,Calhoun,calhoun,13648,13289,7555,8,no,WordPress,347075,audited,391041,audited,432604,audited,416530,audited,396812,4,whole Supervisor of Elections office
+12015,FL,Charlotte,charlotte,186847,217212,153264,3,yes,CivicPlus,2462177,audited,2618258,audited,2672371,audited,3268985,audited,2755448,4,whole Supervisor of Elections office
+12017,FL,Citrus,citrus,153843,171666,119498,3,yes,CivicPlus,1769849,audited,1639867,audited,2177345,audited,2933557,audited,2130154,4,whole Supervisor of Elections office
+12019,FL,Clay,clay,218245,239593,153676,1,yes,WordPress,1963786,audited,1986202,audited,2168368,audited,2418208,audited,2134141,4,whole Supervisor of Elections office
+12021,FL,Collier,collier,375752,417131,262142,2,yes,CivicPlus,4278340,audited,4720535,audited,5775968,audited,5205429,audited,4995068,4,whole Supervisor of Elections office
+12023,FL,Columbia,columbia,69698,74094,41374,4,no,Revize,1233955,audited,1323131,audited,1389078,audited,1349940,audited,1324026,4,whole Supervisor of Elections office
+12027,FL,DeSoto,desoto,33976,37078,15869,6,no,WordPress,437686,audited,458541,audited,523556,audited,581531,audited,500328,4,whole Supervisor of Elections office
+12029,FL,Dixie,dixie,16759,18038,9943,8,no,WordPress,359898,audited,384886,audited,435026,audited,,,393270,3,whole Supervisor of Elections office
+12031,FL,Duval,duval,995567,1062963,645825,1,yes,CivicPlus,11101000,audited,10812000,audited,12424000,audited,7075000,audited,10353000,4,whole Supervisor of Elections office
+12033,FL,Escambia,escambia,321905,333834,204328,2,yes,WordPress,2374180,audited,2638117,audited,3058583,audited,3649061,audited,2929985,4,whole Supervisor of Elections office
+12035,FL,Flagler,flagler,115378,140360,98714,2,yes,Granicus,1806033,audited,2119676,audited,2572674,audited,2700381,audited,2299691,4,whole Supervisor of Elections office
+12037,FL,Franklin,franklin,12451,13029,7606,8,no,Revize,494940,audited,520831,audited,595085,audited,609728,audited,555146,4,whole Supervisor of Elections office
+12039,FL,Gadsden,gadsden,43826,44298,26644,2,yes,WordPress,904745,audited,960752,audited,1147480,audited,1026636,audited,1009903,4,whole Supervisor of Elections office
+12041,FL,Gilchrist,gilchrist,17864,20488,12863,2,yes,Revize,382906,audited,424928,audited,464453,audited,473773,audited,436515,4,whole Supervisor of Elections office
+12043,FL,Glades,glades,12126,13270,6765,8,no,WordPress,441738,audited,525311,audited,531155,audited,565270,audited,515868,4,whole Supervisor of Elections office
+12045,FL,Gulf,gulf,14192,15943,11038,8,no,WordPress,454300,audited,473934,audited,559322,audited,509529,audited,499271,4,whole Supervisor of Elections office
+12047,FL,Hamilton,hamilton,14004,14180,7061,8,no,WordPress,401173,audited,486044,audited,507892,audited,529473,audited,481146,4,whole Supervisor of Elections office
+12049,FL,Hardee,hardee,25327,25932,11385,6,no,WordPress,495433,audited,597535,audited,614937,audited,611328,audited,579808,4,whole Supervisor of Elections office
+12051,FL,Hendry,hendry,39619,48276,18980,4,no,Revize,620771,audited,660089,audited,721102,audited,749034,audited,687749,4,whole Supervisor of Elections office
+12053,FL,Hernando,hernando,194515,221701,136152,1,yes,CivicPlus,1843529,audited,1834890,audited,2042953,audited,2174352,audited,1973931,4,whole Supervisor of Elections office
+12055,FL,Highlands,highlands,101235,111122,62235,3,yes,Duda,1255667,audited,1311635,audited,1407165,audited,1398365,audited,1343208,4,whole Supervisor of Elections office
+12057,FL,Hillsborough,hillsborough,1459762,1574115,807260,1,yes,CivicPlus,11386180,audited,14060704,audited,17406278,audited,14806794,audited,14414989,4,whole Supervisor of Elections office
+12059,FL,Holmes,holmes,19653,20119,11321,8,no,WordPress,446706,audited,430760,audited,504594,audited,546804,audited,482216,4,whole Supervisor of Elections office
+12061,FL,Indian River,indian_river,159788,172799,118078,3,yes,Revize,1863807,audited,1823618,audited,2278216,audited,2341527,audited,2076792,4,whole Supervisor of Elections office
+12063,FL,Jackson,jackson,47319,49629,27052,6,no,WordPress,770953,audited,782882,audited,855750,audited,816285,audited,806468,4,whole Supervisor of Elections office
+12065,FL,Jefferson,jefferson,14510,16007,9909,2,yes,WordPress,592964,audited,491276,audited,578325,audited,628221,audited,572696,4,whole Supervisor of Elections office
+12067,FL,Lafayette,lafayette,8226,8792,4238,9,no,WordPress,353290,audited,332228,audited,370637,audited,392746,audited,362225,4,whole Supervisor of Elections office
+12069,FL,Lake,lake,383956,456068,278917,1,yes,CivicPlus,4016326,audited,5490689,audited,6123830,audited,6431528,audited,5515593,4,whole Supervisor of Elections office
+12071,FL,Lee,lee,760822,875607,494303,2,yes,CivicPlus,9873418,audited,10011480,audited,12426202,audited,10232026,audited,10635782,4,whole Supervisor of Elections office
+12073,FL,Leon,leon,292198,299048,182806,2,yes,DotNetNuke,5374777,audited,6125959,audited,6695300,audited,6517859,audited,6178474,4,whole Supervisor of Elections office
+12075,FL,Levy,levy,42915,48520,30023,2,yes,WordPress,815223,audited,864747,audited,978246,audited,970854,audited,907268,4,whole Supervisor of Elections office
+12077,FL,Liberty,liberty,7974,8035,4572,8,no,WordPress,490771,audited,472767,audited,545844,audited,537750,audited,511783,4,whole Supervisor of Elections office
+12079,FL,Madison,madison,17968,18759,10420,8,no,WordPress,518729,audited,551851,audited,595986,audited,587994,audited,563640,4,whole Supervisor of Elections office
+12081,FL,Manatee,manatee,399710,468200,282417,2,yes,WordPress,2884311,audited,2884154,audited,3934294,audited,3161410,audited,3216042,4,whole Supervisor of Elections office
+12083,FL,Marion,marion,375908,442660,266192,2,yes,CivicPlus,3057826,audited,3934944,audited,4021899,audited,4431725,audited,3861598,4,whole Supervisor of Elections office
+12085,FL,Martin,martin,158431,166272,115631,2,yes,WordPress,1269937,audited,1420457,audited,1652006,audited,1606429,audited,1487207,4,whole Supervisor of Elections office
+12086,FL,Miami-Dade,miami-dade,2701767,2802029,1288295,1,yes,other/unknown,24747000,audited,29274000,audited,38591000,audited,43952000,audited,34141000,4,whole Supervisor of Elections office
+12087,FL,Monroe,monroe,82874,80406,54628,4,no,DotNetNuke,1974151,audited,2044826,audited,2743280,audited,2596663,audited,2339730,4,whole Supervisor of Elections office
+12089,FL,Nassau,nassau,90352,106879,80933,1,yes,Duda,2255553,audited,2008402,audited,2652901,audited,2996257,audited,2478278,4,whole Supervisor of Elections office
+12091,FL,Okaloosa,okaloosa,211668,221810,146166,2,yes,WordPress,2004042,audited,2343099,audited,2299152,audited,2832230,audited,2369631,4,whole Supervisor of Elections office
+12093,FL,Okeechobee,okeechobee,39644,42608,20604,4,no,WordPress,607743,audited,685159,audited,704313,audited,845989,audited,710801,4,whole Supervisor of Elections office
+12095,FL,Orange,orange,1429908,1528002,804620,1,yes,WordPress,,,,,22168921,audited,20038708,audited,21103814,2,whole Supervisor of Elections office
+12097,FL,Osceola,osceola,388656,481718,231802,1,yes,WordPress,3870052,audited,4370882,audited,6213944,audited,4844619,audited,4824874,4,whole Supervisor of Elections office
+12099,FL,Palm Beach,palm_beach,1492191,1575726,876189,1,yes,CivicPlus,24676815,audited,21051541,audited,31017226,audited,24663024,audited,25352152,4,whole Supervisor of Elections office
+12101,FL,Pasco,pasco,561891,674516,400459,1,yes,Revize,5346884,audited,5415456,audited,8059740,audited,6498563,audited,6330161,4,whole Supervisor of Elections office
+12103,FL,Pinellas,pinellas,959107,948563,605325,1,yes,CivicPlus,10403274,audited,11075799,audited,15156729,audited,12963446,audited,12399812,4,whole Supervisor of Elections office
+12105,FL,Polk,polk,725046,874790,453991,2,yes,CivicPlus,4563945,audited,4772581,audited,6215807,audited,6209155,audited,5440372,4,whole Supervisor of Elections office
+12107,FL,Putnam,putnam,73321,77734,44806,4,no,Revize,1084879,audited,1174707,audited,1264347,audited,1319417,audited,1210838,4,whole Supervisor of Elections office
+12109,FL,St. Johns,st._johns,273425,346328,239742,1,yes,Duda,3020174,audited,3168227,audited,3793703,audited,4835711,audited,3704454,4,whole Supervisor of Elections office
+12111,FL,St. Lucie,st._lucie,329226,402449,241760,2,yes,Revize,4875579,audited,4368756,audited,5377422,audited,5285108,audited,4976716,4,whole Supervisor of Elections office
+12113,FL,Santa Rosa,santa_rosa,188000,211115,141852,2,yes,WordPress,1638004,audited,1845907,audited,2086239,audited,2632488,audited,2050660,4,whole Supervisor of Elections office
+12115,FL,Sarasota,sarasota,434006,479958,328751,2,yes,CivicPlus,7101681,audited,7143351,audited,8360531,audited,7586548,audited,7548028,4,whole Supervisor of Elections office
+12117,FL,Seminole,seminole,470856,491884,339590,1,yes,WordPress,3627401,audited,4143644,audited,4386422,audited,4690799,audited,4212066,4,whole Supervisor of Elections office
+12119,FL,Sumter,sumter,129752,157772,128239,3,yes,CivicPlus,,,2210260,audited,2356757,audited,2579072,audited,2382030,3,whole Supervisor of Elections office
+12121,FL,Suwannee,suwannee,43474,48149,26668,6,no,WordPress,815830,audited,865422,audited,937077,audited,,,872776,3,whole Supervisor of Elections office
+12123,FL,Taylor,taylor,21796,21210,11649,6,no,WordPress,715358,audited,653432,audited,712991,audited,,,693927,3,whole Supervisor of Elections office
+12125,FL,Union,union,16147,16250,7273,8,no,WordPress,514696,audited,551622,audited,543528,audited,570804,audited,545162,4,whole Supervisor of Elections office
+12127,FL,Volusia,volusia,553543,606573,396164,2,yes,Solodev,5121188,audited,3857915,audited,6978038,audited,5784574,audited,5435429,4,whole Supervisor of Elections office
+12129,FL,Wakulla,wakulla,33764,38089,25616,2,yes,WordPress,578178,audited,549808,audited,807384,audited,682909,audited,654570,4,whole Supervisor of Elections office
+12131,FL,Walton,walton,75305,93288,62522,2,yes,WordPress,1040044,audited,1162570,audited,1114548,audited,1302423,audited,1154896,4,whole Supervisor of Elections office
+12133,FL,Washington,washington,25318,26695,14741,3,yes,WordPress,638677,audited,535294,audited,685116,audited,639338,audited,624606,4,whole Supervisor of Elections office
