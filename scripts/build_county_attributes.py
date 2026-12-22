@@ -78,6 +78,19 @@ def detect_platform(county: str) -> str:
     missing from the list entirely, and the WordPress test required an ABSOLUTE
     asset URL on the county's own host, so sites referencing /wp-includes/ by
     relative path or from a CDN were missed.
+
+    A hand-check of the 17 remaining `other/unknown` counties (2026-09-30) found
+    the same thing again, and added five tells: Duda (`cdn-website.com`,
+    `dms3rep`), Solodev (`<meta name="author" content="Solodev">`), DotNetNuke by
+    its `/Portals/` path as well as `/desktopmodules/`, and two WordPress tells the
+    old test could not see -- the `wp-singular` / `wp-theme-*` body class and the
+    `xmlrpc.php?rsd` EditURI link, plus `wp-includes` when it appears JSON-escaped
+    (`\\/wp-includes\\/`) or under a `/wordpress/` prefix. A WordPress site's
+    `Link: rel="https://api.w.org/"` RESPONSE HEADER is the cleanest tell of all,
+    but meta.json does not store response headers, so that one was used to confirm
+    the hand-check and cannot run here. What still lands in `other/unknown` is
+    Baker, whose stored homepage is a Cloudflare 522 error page, and Miami-Dade,
+    whose enterprise CMS names no product in its HTML.
     """
     slug = county.lower().replace(" ", "_")
     d = ROOT / "snapshots" / slug / "homepage"
@@ -92,10 +105,13 @@ def detect_platform(county: str) -> str:
 
     # Vendor-named tells first: these are unambiguous and name the builder outright.
     for needle, name in (("revize", "Revize"), ("granicus", "Granicus"),
+                         ("cdn-website.com", "Duda"), ("dms3rep", "Duda"),
+                         ("solodev", "Solodev"),
                          ("civicplus", "CivicPlus"), ("civicengage", "CivicPlus"),
                          ("govoffice", "GovOffice"), ("streamline", "Streamline"),
                          ("squarespace", "Squarespace"), ("wixstatic", "Wix"),
-                         ("/desktopmodules/", "DotNetNuke")):
+                         ("/desktopmodules/", "DotNetNuke"),
+                         ("/portals/0/", "DotNetNuke"), ("/portals/_default/", "DotNetNuke")):
         if needle in low:
             return name
     if "wordpress" in gen:
@@ -105,6 +121,12 @@ def detect_platform(county: str) -> str:
     # /wp-includes/ by relative path or serves assets from a CDN.
     if re.search(r'["\'(]\s*(?:https?://[^"\')]{0,80})?/?wp-(?:content|includes|json)/',
                  low):
+        return "WordPress"
+    # Tells that survive when the asset paths are JSON-escaped (oEmbed/icon blobs
+    # write `https:\/\/host\/wordpress\/wp-includes\/...`) or never appear at all.
+    if (re.search(r'wp-(?:content|includes|json)\\?/', low)
+            or "xmlrpc.php?rsd" in low
+            or re.search(r'<body[^>]+class="[^"]*\bwp-(?:singular|theme-)', low)):
         return "WordPress"
     if "drupal" in gen or "/sites/default/files" in low or "drupal" in low:
         return "Drupal"
