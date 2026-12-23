@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-22T15:44:45Z",
-  "html_sha256": "d171a5bae8a5735e72e64cb02e1dd39ee61c15ca79a7e8f3f9b0ce28df3d2b36",
+  "fetched_at": "2026-12-23T15:19:52Z",
+  "html_sha256": "dbe1dd1d22cc20153506abdf8cb01acba1c2c1137118cc2e700a063ae1578ff4",
   "text_sha256": "d96141143df0d1f74885feafff9d53ee2172f2b48b6c3b13fbc5a9dc9f96baa3",
-  "byte_size": 84766,
+  "byte_size": 84776,
   "title": "Find Your Precinct | Nassau County Supervisor",
   "noncitizen_voting": {
     "present": false,

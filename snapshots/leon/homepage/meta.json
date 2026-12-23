@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-22T15:44:45Z",
-  "html_sha256": "68c2cd441b4a884edae77b4721541f9a7bf3ef12d115b95b6d2dcd551182154a",
-  "text_sha256": "6126784900088a2553e9a3a74bedc95945ae42d44cdabd2a727005a4e894a2a1",
+  "fetched_at": "2026-12-23T15:19:52Z",
+  "html_sha256": "e05426179fb4a465f0eb83eded2a79348e6885ad5f379c4763fa1ac45969d803",
+  "text_sha256": "4f2336382971adfc8f9778f5fd4af8d86b466d36fcec21f2b9a064177852e0bf",
   "byte_size": 117488,
   "title": "Homepage of LeonVotes.gov - the website for the Leon County Supervisor of Elections Office",
   "noncitizen_voting": {

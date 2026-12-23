@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-22T15:44:45Z",
-  "html_sha256": "10285c6991e5d70b9808052027f1c4aa4601db52e04226592921bca1d01a2b78",
+  "fetched_at": "2026-12-23T15:19:52Z",
+  "html_sha256": "10edf5139daca30b592314a86a031af5f46df4b2325aee5909da580938852f6f",
   "text_sha256": "e8c303998f8cbd578b49480f5289bbc5fdbf696e07566343e050cb85c503f21c",
-  "byte_size": 47348,
+  "byte_size": 47799,
   "title": "Register to Vote or Update Registration | Alachua County Elections, FL",
   "noncitizen_voting": {
     "present": false,

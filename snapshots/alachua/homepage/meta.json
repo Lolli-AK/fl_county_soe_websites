@@ -11,9 +11,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-22T15:44:45Z",
-  "html_sha256": "0287dc0e3defe7078b7ea49aed2bcb1e3e0e9567eb51540e2847c289d0fb0229",
-  "text_sha256": "4ffe53939650edb833d1917f4a4d4a1137ec7ad4fb3ab640e60feac81012d6f9",
+  "fetched_at": "2026-12-23T15:19:52Z",
+  "html_sha256": "02361413963401e93eb907ece3a95cd0296469720bd11d84824772c5fef20812",
+  "text_sha256": "54245d455933e79a8178898c3cab0d8a12017d61fe42f4c3e6fe570217de280e",
   "byte_size": 50460,
   "title": "Alachua County Elections, FL | Official Website",
   "noncitizen_voting": {

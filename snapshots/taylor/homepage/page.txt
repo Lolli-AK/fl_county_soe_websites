@@ -161,11 +161,11 @@ Request a Mail Ballot
 Track My Ballot
 Early Voting
 Voting Locations
-Voter Totals as of: 12/22/2026
+Voter Totals as of: 12/23/2026
 Democrats
-2,849
+2,850
 Republicans
-7,679
+7,678
 Other
 1,322
 Total
