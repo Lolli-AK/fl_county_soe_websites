@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-23T15:19:52Z",
-  "html_sha256": "2c987b6dc585b3743bb885052e7d0a6683f20a0b7ce619f2e7434b8b7e5675fb",
-  "text_sha256": "aca1b1d4a93510cfc143c2ba00c8c1a3ca5180a9841b1c67d829497baffcf221",
+  "fetched_at": "2026-12-24T15:13:44Z",
+  "html_sha256": "328f634ba0b2cab45a11edec3bedec674863aa24c85910e7a7c408d59efaaaa5",
+  "text_sha256": "bceb067ee3f9e33f47726852d146a130af1a00a202117a170e5030660e8da16d",
   "byte_size": 57746,
   "title": "Vote Osceola",
   "noncitizen_voting": {

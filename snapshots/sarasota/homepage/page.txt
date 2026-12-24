@@ -65,12 +65,6 @@ View All Election Dates
 /Calendar.aspx
 Office SCHEDULE
 Dec
-23
-Offices Closed - Christmas
-Elections offices are closed in observance of the Christmas holiday.
-Offices Closed - Christmas
-Read on...
-Dec
 24
 Offices Closed - Christmas Eve
 Elections offices are closed in observance of the Christmas holiday.
@@ -82,22 +76,28 @@ Offices Closed - Christmas Day
 Elections offices are closed in observance of the Christmas holiday.
 Offices Closed - Christmas Day
 Read on...
+Jan
+1
+Offices Closed - New Year's Day
+Elections offices are closed in observance of New Year's Day.
+Offices Closed - New Year's Day
+Read on...
 View All Office Dates
 /Calendar.aspx
 Registered Voters
 SARASOTA COUNTY, FL
 As of:
-12/23/26
+12/24/26
 Democrats:
-82,827
+82,826
 Republicans:
-168,331
+168,327
 No Party Affiliation:
-74,842
+74,841
 Other:
-13,181
+13,182
 Total:
-339,181
+339,176
 Stay Connected
 READ AND SUBSCRIBE TO OUR ELECTION CONNECTION NEWSLETTER
 Election Connection

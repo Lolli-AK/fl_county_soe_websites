@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-23T15:19:52Z",
-  "html_sha256": "2412d5a97cd9ae5b7b3397040fb64a9722d643c74be16f6c9359c32bfb59ceb2",
+  "fetched_at": "2026-12-24T15:13:44Z",
+  "html_sha256": "ed33bcf52558d7d3ad3b42b03277b834ffd23df89ab2ddd1e566c5d9261100e9",
   "text_sha256": "27dd7d72822f192fa55ef16000bb5472497f50da1c3c2f09f4f14685bd84aff2",
-  "byte_size": 161457,
+  "byte_size": 161548,
   "title": "Vote in Nassau County - Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

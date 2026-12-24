@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-23T15:19:52Z",
-  "html_sha256": "599b1c7a009a993a2e3cd0aeb362c10a900f00320602a474a7d6eaef1367baec",
+  "fetched_at": "2026-12-24T15:13:44Z",
+  "html_sha256": "283edeb3bca2d9eb6a0915a2ff4978e97752d6a6fe5687c8b944d7e0546bae0b",
   "text_sha256": "57e0001f74978755e14b88450a48bfa9678b19c424ac2437172b2898de7840fe",
-  "byte_size": 62379,
+  "byte_size": 62291,
   "title": "Pinellas County Election, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

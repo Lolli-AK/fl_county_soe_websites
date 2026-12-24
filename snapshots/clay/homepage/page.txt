@@ -118,11 +118,6 @@ Calendar
 All Events
 Thu,
 Dec
-24,
-2026
-Christmas
-Thu,
-Dec
 31,
 2026
 New Year’s Holiday
@@ -138,15 +133,15 @@ Apr
 Municipal Super Tuesday Election
 View All Events
 Clay County Voter Totals
-December 23, 2026
+December 24, 2026
 Republicans:
-89579
+89561
 Democrats:
-32347
+32358
 NPA:
-29670
+29658
 Others:
-6764
+6769
 Total:
 Loading...
 Subscribe to Alerts

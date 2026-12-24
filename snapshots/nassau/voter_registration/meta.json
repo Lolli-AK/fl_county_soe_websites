@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-23T15:19:52Z",
-  "html_sha256": "86cb756c6408b095e27daf62517b7c3c985764af25bab98baae68f357de3405c",
+  "fetched_at": "2026-12-24T15:13:44Z",
+  "html_sha256": "7a0493353f04436d9259ec3dabdd8fcd4f791d98f45734741d404baf8544a8a5",
   "text_sha256": "3bd6d2e5cac3fc0299c814eb40fa8c201d874175a756ac669ca17060aca708e5",
-  "byte_size": 125264,
+  "byte_size": 125371,
   "title": "Register to Vote | Nassau County - Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,
