@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "41d7afb3b3f23907f3179166f14bcf7a37c4f9fcd717eb76f6c47e28647f0048",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "ce35bb4bb8cf87bb79d8fd4477962bd15a9d348ef9194ec6458e970865c4f73a",
   "text_sha256": "fb8b78239374f25b5303a19375bf5db882d68e9ae1b0440aeefae18be437f82a",
-  "byte_size": 93282,
+  "byte_size": 92765,
   "title": "Military & Overseas Voter Registration | Orange County Florida | UOCAVA",
   "noncitizen_voting": {
     "present": false,

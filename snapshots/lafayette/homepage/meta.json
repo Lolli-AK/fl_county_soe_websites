@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "4b89d7e454a55b39f93165218ce70bbd3e3abd1bafe724c4b7dab1cc2d6263c1",
-  "text_sha256": "4b0ff057de1b405fa1473e793f9bdbe312004cc7a8a03aaec3b97e03e047e859",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "74c3a054df1882f14532025262c7c0f3064e49c08b2c4911fa6bfbd10efc162a",
+  "text_sha256": "69da93e6236ca3ec0494ba5bd30369f1fb3d6dc09f79cf64470ede93a923a5f1",
   "byte_size": 120377,
   "title": "Lafayette County Supervisor of Elections",
   "noncitizen_voting": {

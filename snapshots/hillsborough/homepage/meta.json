@@ -2,19 +2,20 @@
   "county": "Hillsborough",
   "page_type": "homepage",
   "requested_url": "https://www.votehillsborough.gov",
-  "final_url": "https://www.votehillsborough.gov",
+  "final_url": "https://www.votehillsborough.gov/",
   "redirect_chain": [
-    "https://www.votehillsborough.gov"
+    "https://www.votehillsborough.gov",
+    "https://www.votehillsborough.gov/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "3c2a8b5275c58c6f8a93f403686af35282b08864e9d1bd2cf5e68ec4c4dd7e1c",
-  "text_sha256": "16d20725698a688e839aa47f18ff6f19d3bd532812cb2c652e86995f3515e03f",
-  "byte_size": 55458,
-  "title": "Hillsborough County Elections, FL | Official Website",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "52458e1644bcf16c0de110cb432ffd109ed58cceb118510604c7ef817aed8897",
+  "text_sha256": "a3d34324a83518eaf095eabaab97923fb02c59739305c144f88995314a448d8f",
+  "byte_size": 3332,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +26,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

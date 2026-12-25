@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.votealachua.gov/205/Register-to-Vote-or-Update-Registration"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "945e42cdab10521b6c716fce50cde3aabc355c77398040ae533756cb8f4773c2",
-  "text_sha256": "2893cc5fff18452991f3dff797aec1491863b8aefdd660620abb611351f8dc7f",
-  "byte_size": 46497,
-  "title": "Register to Vote or Update Registration | Alachua County Elections, FL",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "78fc8faeac09fc4abe68fb3a1136510f6f5544d516fac5b51580552d6655e304",
+  "text_sha256": "77c9d8f0cc2f44d206fd99f92a1f5921ff6765f191c906ff48a4b208bf7fbedf",
+  "byte_size": 3332,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

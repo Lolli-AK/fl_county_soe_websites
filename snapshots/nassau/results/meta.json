@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "9ccb4a4319f468a0cf7c7c41b15aa776f97e3a80b2c3b2aa629a8a036d6b38fc",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "6a93e1ef9b2c362f1ebaf4be9e8a0a56e4715081c403b9a6c4b91207334e1327",
   "text_sha256": "8f54f6b37369b33a5f278cf7077c04f8b53545a48c1c351bbe4c3e591e5199b1",
-  "byte_size": 87921,
+  "byte_size": 87931,
   "title": "Election Night Results | Nassau County Supervisor",
   "noncitizen_voting": {
     "present": false,

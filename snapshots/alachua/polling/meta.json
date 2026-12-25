@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.votealachua.gov/207/Precinct-Voting"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "61811b9cb8f968667a63a3bbdf4c58958780f1b5f2096dec7ebaeb339984f54a",
-  "text_sha256": "5c8235a2f0b4ed6cf10043827a86bc9d0ce3ef08dff91ffd156886856536335f",
-  "byte_size": 43195,
-  "title": "Precinct Voting | Alachua County Elections, FL",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "691775efd63232a0cae80ef051cd84625a9d7886f7c4a2529d014e836eb8d8db",
+  "text_sha256": "f7d27b58f4a2adcfbe57fe90f33533621def349b644838e5629ca1a54a658b51",
+  "byte_size": 3210,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

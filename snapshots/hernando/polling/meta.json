@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.hernandovotes.gov/1195/Precincts-Polling-Locations"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "31bd372f0b71dfd23417c41c02ee0db8f3b7d613afafa5fc586ee941290c57b8",
-  "text_sha256": "6ed5e9cd97e5d912af10153187cd18e0d02a1d448cabc4ef49316fd0d9278fb4",
-  "byte_size": 58008,
-  "title": "Precincts & Polling Locations | Hernando County SOE, FL",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "492e2105b7129c0bddb06a968e1164e9ebd2fcd84c7abafee9c98e0f7aa5e433",
+  "text_sha256": "2eee38fdf1f7442f201f087600664385ca8b5cef4bb4102116323dc18988fee3",
+  "byte_size": 3332,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

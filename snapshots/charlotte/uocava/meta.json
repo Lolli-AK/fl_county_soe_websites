@@ -6,30 +6,24 @@
   "redirect_chain": [
     "https://www.soecharlottecountyfl.gov/1221/Military-Overseas-Citizens-Voting"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "d4b386d42bab70f2eb87ea78e8f528cd8ddc8905adf4a8a92e2064946a139804",
-  "text_sha256": "62003989615ce75dab7043346958eaa3b88faa0f9793fbc0ee48c63c0986e5de",
-  "byte_size": 58058,
-  "title": "Military & Overseas Citizens Voting | Charlotte County Elections, FL",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "1a7ed4f9e043ac11072684a2d2c6bd93d502b38dc5285713f4642efc6da7a73a",
+  "text_sha256": "1cd8e72b31e76c5aefee4f28d4e396294c9e3f9ccb4d5ee3d14ced8c5dd29895",
+  "byte_size": 3237,
+  "title": "Just a moment...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava",
-      "uocava_form",
-      "fvap",
-      "military_overseas_voter",
-      "citizen_abroad"
-    ],
-    "count": 28
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

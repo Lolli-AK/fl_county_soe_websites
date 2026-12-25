@@ -6,28 +6,24 @@
   "redirect_chain": [
     "https://www.duvalelections.gov/212/Request-a-Ballot"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "ac367cae0062f9d62c7a629f7691a619360927a60d9d072e71c108a0686a906d",
-  "text_sha256": "371b6b031e4cfd5805cd517505c9957638cdf1611fcf08dcc32a94c451846937",
-  "byte_size": 62050,
-  "title": "Request a Ballot  | Duval County Elections, FL Official Website",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "c5264a6bf16eadafb1788457acdc9aef7177874fd0d527b02dbe0a1a7af87ec6",
+  "text_sha256": "4beb614772873e0231afa2cab22ce35374235c68ac520bb34c5f9069a88883d7",
+  "byte_size": 3332,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "uocava",
-      "uocava_form",
-      "military_overseas_voter"
-    ],
-    "count": 39
+    "present": false,
+    "terms": [],
+    "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

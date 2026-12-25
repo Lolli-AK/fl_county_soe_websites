@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.lakevotes.gov/200/Early-Voting-Locations-Status"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "plain",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-24T15:13:44Z",
-  "html_sha256": "64b62187c0c66148b7d0674afd92a583e9782d874689f3be9682a78fb33cfd22",
-  "text_sha256": "5d61c7436891ec131415b56d6fc528f5afbc592ca08c09e5255d544d68688a40",
-  "byte_size": 53239,
-  "title": "Early Voting Locations & Status | Lake County Elections, FL",
+  "fetched_at": "2026-12-25T15:19:35Z",
+  "html_sha256": "a646ed9dd37dbbc17aaae2ecd666523c90df421b5e23e00ffe8ba17dccf86ee5",
+  "text_sha256": "8cda1ee5af447830e9020fff1d2bb724ff86c6851e2931c4e7fbbd1d6020c3f5",
+  "byte_size": 3332,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }
