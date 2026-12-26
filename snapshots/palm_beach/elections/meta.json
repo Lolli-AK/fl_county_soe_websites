@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.votepalmbeach.gov/191/Election-Dates-Deadlines"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "101bf7122aa97da23898adeadcfa7987fc059e12fa246ccdecc92db9f2f1d496",
-  "text_sha256": "9eba75760d716beb1775cc06a3831b8f6902f19cd24e2c6778cae619eb2429d4",
-  "byte_size": 3332,
-  "title": "Attention Required! | Cloudflare",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "2bbfb473762e5723dd81af21209a030d5fe2e8ec1ec5ce27acbca99e59ac7bab",
+  "text_sha256": "03224fd2178f198650039f4b9a98c5699f8cf999541971ca59bbc4e0a46e360f",
+  "byte_size": 51449,
+  "title": "Election Dates & Deadlines | Palm Beach County Elections, FL",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

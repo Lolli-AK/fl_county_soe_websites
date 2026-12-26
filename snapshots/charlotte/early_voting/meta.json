@@ -6,24 +6,26 @@
   "redirect_chain": [
     "https://www.soecharlottecountyfl.gov/1315/Early-Voting-Locations"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "e735d70dce48a1da0dc8421939ea7102db3098a327acda4787ecc69a5043a350",
-  "text_sha256": "d50359f01f38ea066ddcead5747d9eb02f5a7f5d1d1965d434b9c44f38e90477",
-  "byte_size": 3332,
-  "title": "Attention Required! | Cloudflare",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "c1871ca55449b5c0a9c7f9af5055d1dad55a7d9c15863b6ecbc61fc8c2746f80",
+  "text_sha256": "ab37e07c05c31d43104acbe5f50a66ba60cc1bcdf866bcb58fc08ddd4e6c7be2",
+  "byte_size": 56229,
+  "title": "Early Voting Locations | Charlotte County Elections, FL",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 1
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

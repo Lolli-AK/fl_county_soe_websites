@@ -7,15 +7,15 @@
     "https://www.votepalmbeach.gov",
     "https://www.votepalmbeach.gov/"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "6fd32dc5e901ac7beece2c25e484c01471e9cb2ad86cf790b27a80c7f5871266",
-  "text_sha256": "f7083f9db9fcc9c1aa001aadaa455680190670a4d1aea44effb6ac804e83ae51",
-  "byte_size": 68255,
-  "title": "Palm Beach County Elections, FL | Official Website",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "5e12b397b490e1f77f08c716a010ce2bc61cf6eafac778967a34d2b2f80c44bf",
+  "text_sha256": "6f212548681c8e9c696aab168a7ddb1cae0cf26f186c2bbaa5483df22b71179c",
+  "byte_size": 3330,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -26,5 +26,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

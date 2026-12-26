@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.lakevotes.gov/164/Find-My-Precinct"
   ],
-  "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
+  "http_status": 403,
+  "content_type": "text/html; charset=UTF-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "af5dbafb08932e8495ad0dd4d5b1a422eb38faa0736791b3443590a46c33c2ed",
-  "text_sha256": "dc792c22987f64aea43b5557fd5e6d23013061017e4d4816cf7c4e10c6913277",
-  "byte_size": 56307,
-  "title": "Find My Precinct | Lake County Elections, FL",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "584b362c18cf20fd485388ddd2e3e9b5e70b5646420e66eaba32fed3986cf348",
+  "text_sha256": "eefb561927ab4f57991208fba56536f164a271ae32669ea9302c53df84e0b8f5",
+  "byte_size": 3330,
+  "title": "Attention Required! | Cloudflare",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": null
+  "error": "bot_challenge_not_cleared: captured security-check page, not content"
 }

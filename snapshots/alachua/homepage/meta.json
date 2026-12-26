@@ -7,15 +7,15 @@
     "https://www.votealachua.gov",
     "https://www.votealachua.gov/"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "871a6a8a78646fcac734834e4d96354bd44fb7f984b2dcf70c473e6cfdda1fea",
-  "text_sha256": "7ee779f540f40fb0d2b10f5fffffa0e2cec5f44f2dd5718280126a1e1a3a74ec",
-  "byte_size": 3210,
-  "title": "Just a moment...",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "78572ff9f78a5d2c71088e242a8b25fa657f6089c27e5f21243cf3d46b830e18",
+  "text_sha256": "4db0b6293ef900c8572c553e37458940242461c8e3743a829561c1c7f18f88c4",
+  "byte_size": 49178,
+  "title": "Alachua County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -26,5 +26,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

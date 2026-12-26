@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.votealachua.gov/Calendar.aspx?EID=359"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "0c849f926cf28df2cc714288f4ef93429d62d71607049890fc6b0453ef0ff607",
-  "text_sha256": "cdc422d066641d4ca9ae470bdfd12629c9ecabbb87ece28acacebb28ad0292ff",
-  "byte_size": 3332,
-  "title": "Attention Required! | Cloudflare",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "324e6d253be43ebf1844820eb223e6197270eec5eb7afc4250c3547ce80b0078",
+  "text_sha256": "c56aa6acef7274813a0b84197f214e97cf1ec6b42ea8efd99d6b6135987e9957",
+  "byte_size": 96614,
+  "title": "Calendar • 2026 Primary Election Early Voting Dates • Alachu",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

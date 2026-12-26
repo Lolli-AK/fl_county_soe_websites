@@ -7,25 +7,23 @@
     "https://wakullavotes.gov/"
   ],
   "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "535e80ac7a3ace25315fc72d71b780cfca77eb8b4a70761a577c91170fe1399e",
-  "text_sha256": "8676540f60fc592433c9b4a1b97ae5ba4b1534c7e8a963c8da0cff9e64a468a9",
-  "byte_size": 88797,
-  "title": "Wakulla County Supervisor of Elections",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "3b21f211d4c9002ea7ae5a811a3a73826c31efbeca27081924831f66911ca61e",
+  "text_sha256": "bc862b8202909cd7e410f861178f99df93a803ed79a57bd3972e72191509b14a",
+  "byte_size": 488,
+  "title": "One moment, please...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 2
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }

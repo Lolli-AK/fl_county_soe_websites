@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.colliervotes.gov/308/Upcoming-Elections"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "23ac234e8b24d51e12aa3c96965333f33e8f853008ca71f05d3be9245d989c93",
-  "text_sha256": "25ecf2553cc8c37b05d1aaa45b048799a48c0ce4abf5dabaf45a637798fe5d80",
-  "byte_size": 3213,
-  "title": "Just a moment...",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "2efb2c9285e1402fdfcbd6784d7c19593c93d5f5e7f515f31e9c7b5416253fca",
+  "text_sha256": "ee4570178639f04a102ea721eaea32eb69e03415215e60a793eae75293b8d9f7",
+  "byte_size": 48056,
+  "title": "Upcoming Elections | Collier County Elections, FL",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

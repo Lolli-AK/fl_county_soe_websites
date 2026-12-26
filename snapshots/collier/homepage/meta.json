@@ -2,19 +2,18 @@
   "county": "Collier",
   "page_type": "homepage",
   "requested_url": "https://www.colliervotes.gov",
-  "final_url": "https://www.colliervotes.gov/",
+  "final_url": "https://www.colliervotes.gov",
   "redirect_chain": [
-    "https://www.colliervotes.gov",
-    "https://www.colliervotes.gov/"
+    "https://www.colliervotes.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "4397e6e4f9ff9e80bfe62260935bb80dc30a05849c8ed77bfe372717de3d87ca",
-  "text_sha256": "2380d78bd68f5a6c1430978c7b4485eb6a426ee81ad60f743add7e7bca92b397",
-  "byte_size": 104353,
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "e23d37395e3ca4543fe9c363d966545e00eb50920dfdfc521f88fd587d6dc8b8",
+  "text_sha256": "0dd9e8e241d621d67adb915fbc2f32a38ff0fab1f21087815d35c8353e4b6c82",
+  "byte_size": 81595,
   "title": "Collier County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

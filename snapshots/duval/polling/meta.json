@@ -6,24 +6,26 @@
   "redirect_chain": [
     "https://www.duvalelections.gov/204/Polling-Location-Finder"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "5b6d016fde392a1db7bf1d3e7f7627792f3b0d4ec5834338782fcfa496cff6c3",
-  "text_sha256": "ad20bd6aa6aee94dc881c3ccc7426b89c91286cbc76aefba5ef5a8cc3592b7d3",
-  "byte_size": 3332,
-  "title": "Attention Required! | Cloudflare",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "a22c82472658d588cf1f333240529de870b007e727f5a3fda10c799a420a3166",
+  "text_sha256": "a8a1eac235b16ee7b2793d51f99c649cca2ad54a059f64e518fa31a0eb825b4b",
+  "byte_size": 78781,
+  "title": "Polling Location Finder | Duval County Elections, FL Official Website",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 5
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

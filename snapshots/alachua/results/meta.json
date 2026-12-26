@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.votealachua.gov/263/Election-Results"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "56796a2a538b6578417f198a6e229febad4fa9808c355190909533a25c2679e3",
-  "text_sha256": "2a3b8fdaad7f7108a79942a454688c2cd657203908605a6e297bd1b59ffe5757",
-  "byte_size": 3332,
-  "title": "Attention Required! | Cloudflare",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "c70feabb3e243d177b48c7f4cc7ad00ffea401ee86b7053aca68c144fdc8c2af",
+  "text_sha256": "6e8dc8e598d6e9a958918862989976cc920d2473e50238760fe6c6a12779d42a",
+  "byte_size": 209767,
+  "title": "Election Results | Alachua County Elections, FL",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

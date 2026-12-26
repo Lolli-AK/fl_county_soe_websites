@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.colliervotes.gov/165/Find-My-Precinct"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "7fd911153afb3fbc59550d6befb38ad7064cdd23f5ecf7a2fb92d38bb16d89a5",
-  "text_sha256": "1fcc233cc20846142deee2d3d624a0ef6efb84fda5ccc3f3640ba1b2e2935737",
-  "byte_size": 3213,
-  "title": "Just a moment...",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "6a91ea4c002955bb86128d44a4d2833a4128f706f89d17dc7e92024da0bb6fbc",
+  "text_sha256": "2fc334d974dd958805c52328f300d3a24b495f367335746ba7c011b76bc9c505",
+  "byte_size": 63906,
+  "title": "Find My Precinct | Collier County Elections, FL",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

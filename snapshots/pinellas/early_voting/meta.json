@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.votepinellas.gov/200/Early-Voting"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "77c8ae650c707a9a6e9cc31b218ce290a1893c0daf13ea63e16842e81c72d160",
-  "text_sha256": "9664243158456ce9a304ce43c565d847ab13fc43a1f740d0bfdd9b12824c1fe1",
-  "byte_size": 3332,
-  "title": "Attention Required! | Cloudflare",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "55a9d4f100af1da78266eadd3a5fe3b9cc5c8023d403e698023ebd15bd378a38",
+  "text_sha256": "7f4136963c02742b0a1e7790c87a987ab62e5860d9784d49440ac5ab3d1940c5",
+  "byte_size": 49362,
+  "title": "Early Voting | Pinellas County Election, FL",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

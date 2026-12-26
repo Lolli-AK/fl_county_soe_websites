@@ -7,25 +7,23 @@
     "https://votejacksonfl.gov/"
   ],
   "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "62803f0fea238ece1bb422a239cbe1c9fbb50c8c95be051d167d420af4d19330",
-  "text_sha256": "ce0d9f84a6432cf8c809ed72c2f284ca8e19471d8ca4c2d052b77be6a44f7282",
-  "byte_size": 117743,
-  "title": "Jackson County (FL) Supervisor of Elections",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "3b21f211d4c9002ea7ae5a811a3a73826c31efbeca27081924831f66911ca61e",
+  "text_sha256": "bc862b8202909cd7e410f861178f99df93a803ed79a57bd3972e72191509b14a",
+  "byte_size": 488,
+  "title": "One moment, please...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 2
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }

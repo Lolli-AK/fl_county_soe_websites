@@ -7,25 +7,23 @@
     "https://votejacksonfl.gov/election-information/polling-place-hours/"
   ],
   "http_status": 200,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "plain",
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "75877523ade6b5b48c183b1d2d9d420ab52097b50a6b438686452e982248835b",
-  "text_sha256": "a1d120536f1955dc839ade3543314e68d4f6d317dc011da3533f62d4ac060a05",
-  "byte_size": 61019,
-  "title": "Polling Place Hours – Jackson County (FL) Supervisor of Elections",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "3b21f211d4c9002ea7ae5a811a3a73826c31efbeca27081924831f66911ca61e",
+  "text_sha256": "bc862b8202909cd7e410f861178f99df93a803ed79a57bd3972e72191509b14a",
+  "byte_size": 488,
+  "title": "One moment, please...",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": true,
-    "terms": [
-      "military_overseas_voter"
-    ],
-    "count": 2
+    "present": false,
+    "terms": [],
+    "count": 0
   },
   "error": null
 }

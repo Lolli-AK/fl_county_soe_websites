@@ -7,15 +7,15 @@
     "https://www.soecharlottecountyfl.gov",
     "https://www.soecharlottecountyfl.gov/"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "0e98abcbbe8971ad987877cb6983d9dcc7497a421f8f781a3d41b46423c2a50b",
-  "text_sha256": "9b7e59e48ffb571d748c27657c4a6c9d332b30cdf453fd9e2f5064edf4411227",
-  "byte_size": 3237,
-  "title": "Just a moment...",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "b83bbe91f6aac979f29124f26b6090ca3957607cae7efe1f0233484cbc8736f8",
+  "text_sha256": "48fc121acd9c30d046ab902e1d7640665dbd85058d92c467f09285d866b315bf",
+  "byte_size": 47261,
+  "title": "Charlotte County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -26,5 +26,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

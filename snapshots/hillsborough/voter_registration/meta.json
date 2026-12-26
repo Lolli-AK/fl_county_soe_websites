@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://www.votehillsborough.gov/168/Register-to-Vote"
   ],
-  "http_status": 403,
-  "content_type": "text/html; charset=UTF-8",
-  "render_mode": "headless",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "8e4cc9d4a407d8528784db8b2dcd1e349b52fbf9fc02d3784ae596f9ba528866",
-  "text_sha256": "faf48b099a6a14b2968e4bd2d8928813e66009f87ede332d5c9192f60e0380c4",
-  "byte_size": 3332,
-  "title": "Attention Required! | Cloudflare",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "e937923b20598d98b49afd6775bea61ed368b13bf5eb52ed4ce7e9c0156949f2",
+  "text_sha256": "bb7ccd65810aca8022a80d7f30e66ae30b96973f4d6f1a997c0758e7aa30042d",
+  "byte_size": 41843,
+  "title": "Register to Vote | Hillsborough County Elections, FL",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
@@ -25,5 +25,5 @@
     "terms": [],
     "count": 0
   },
-  "error": "bot_challenge_not_cleared: captured security-check page, not content"
+  "error": null
 }

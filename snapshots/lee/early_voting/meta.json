@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-25T15:19:35Z",
-  "html_sha256": "13bcfe20e14a539ad7d552ef722a4170a6eb438031d1e6ab89039a0ae03fed9a",
+  "fetched_at": "2026-12-26T14:33:22Z",
+  "html_sha256": "1d0466195b561aea3d838b0eac273f2253582240b16fd1d63587a7eebb403196",
   "text_sha256": "d051c12e0238dd53560c58bcbb43672a9b720bf52c3691de01a71cdaca065453",
-  "byte_size": 55369,
+  "byte_size": 55349,
   "title": "Early Voting Dates and Locations | Lee County Elections, FL",
   "noncitizen_voting": {
     "present": false,
