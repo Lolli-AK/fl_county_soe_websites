@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-26T14:33:22Z",
-  "html_sha256": "b047f2da9a8436c265a5fa6f4be132f6254f405e1b9ffb627718cf1fa844415e",
+  "fetched_at": "2026-12-27T14:56:56Z",
+  "html_sha256": "7b600a2233f93143f663de7774db4ebed7d6412843eafdf93db2415a5fa9a2bd",
   "text_sha256": "2a0883ab8feaadd171f46832b3ea983629d613830ce0964f6c564e91bfc52bcd",
-  "byte_size": 47631,
+  "byte_size": 47651,
   "title": "Early Voting | Sarasota County Supervisor of Elections, FL",
   "noncitizen_voting": {
     "present": false,

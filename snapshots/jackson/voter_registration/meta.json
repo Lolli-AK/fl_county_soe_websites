@@ -7,23 +7,25 @@
     "https://votejacksonfl.gov/voter-education/register-to-vote-or-update-your-registration/"
   ],
   "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-26T14:33:22Z",
-  "html_sha256": "3b21f211d4c9002ea7ae5a811a3a73826c31efbeca27081924831f66911ca61e",
-  "text_sha256": "bc862b8202909cd7e410f861178f99df93a803ed79a57bd3972e72191509b14a",
-  "byte_size": 488,
-  "title": "One moment, please...",
+  "fetched_at": "2026-12-27T14:56:56Z",
+  "html_sha256": "2908fef6757cdfa979030dbacc32ccefec5b2c0cddb7f0a6bebc3e81e725c242",
+  "text_sha256": "74d0cb0c8fce7746c441a7e289b5b77cdcd7fede42f4a7fcaa094c5383ed35ec",
+  "byte_size": 80320,
+  "title": "Update Your Registration – Jackson County (FL) Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 2
   },
   "error": null
 }

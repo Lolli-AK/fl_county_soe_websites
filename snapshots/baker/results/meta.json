@@ -6,15 +6,15 @@
   "redirect_chain": [
     "https://votebakerfl.gov/election-night-archive/"
   ],
-  "http_status": 522,
+  "http_status": 200,
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-26T14:33:22Z",
-  "html_sha256": "b8cc1159c48ff2f7174329aceae92ce3cc43aee6651752d67c04d2837167289d",
-  "text_sha256": "a808fcf04c67d1728221fdffbb85f371b6cc4aa056fdb06867664d2b741bf77a",
-  "byte_size": 6883,
-  "title": "votebakerfl.gov | 522: Connection timed out",
+  "fetched_at": "2026-12-27T14:56:56Z",
+  "html_sha256": "b0b7d2b620d595dc2d3900d97e9ac15d17f7b035a9c0054d24325a899f86f029",
+  "text_sha256": "ce52283ba47cd86075926962a82cef3273f4d7df3a63dc934e149372211e6622",
+  "byte_size": 12907,
+  "title": "Baker County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,
     "terms": [],

@@ -7,23 +7,25 @@
     "https://votejacksonfl.gov/early-voting/"
   ],
   "http_status": 200,
-  "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "content_type": "text/html; charset=UTF-8",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-26T14:33:22Z",
-  "html_sha256": "3b21f211d4c9002ea7ae5a811a3a73826c31efbeca27081924831f66911ca61e",
-  "text_sha256": "bc862b8202909cd7e410f861178f99df93a803ed79a57bd3972e72191509b14a",
-  "byte_size": 488,
-  "title": "One moment, please...",
+  "fetched_at": "2026-12-27T14:56:56Z",
+  "html_sha256": "1fa9643cf8632e89d1841a430889e3a4984b592d5cda883c3ef1bfe3b088a0d3",
+  "text_sha256": "bc0f33cc1f229ae48499ef83a2474e936d4f5441206dd5befae2760d371eca7d",
+  "byte_size": 68179,
+  "title": "Early Voting – Jackson County (FL) Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,
     "terms": [],
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "military_overseas_voter"
+    ],
+    "count": 2
   },
   "error": null
 }

@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-26T14:33:22Z",
-  "html_sha256": "432265c0b912192d9bd4066f71e61f7dff0a1d73997bdf0c75189d98bd5de854",
-  "text_sha256": "760af53824cf3b85f3bf2f60bb10ef4a898479fbe0170f5751be6b1ab8530cdc",
+  "fetched_at": "2026-12-27T14:56:56Z",
+  "html_sha256": "85f6325c5c7dd9bc5deffb1249dc32550846a1b812592dc64d3efe877a25a09c",
+  "text_sha256": "e55fc2118feb0e7d804187edfed0d4bc9cc020c83eb56b3fb06816631c7251c7",
   "byte_size": 79076,
   "title": "Sample Ballots – Okeechobee County, FL",
   "noncitizen_voting": {

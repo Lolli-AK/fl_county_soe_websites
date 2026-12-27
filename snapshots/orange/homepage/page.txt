@@ -159,35 +159,35 @@ Read More
 View Calendar
 VOTER STATISTICS
 Registered Active Voters
-as of 12/25/2026
+as of 12/26/2026
 Switch to details
 Switch to summary
 Party
 Count
 Percentage
 Dem.
-329,343
+329,348
 39.43%
 Rep.
-229,261
+229,266
 27.45%
 Other
 34,440
 4.12%
 NPA
-242,224
+242,228
 29.00%
 Total
-835,268
+835,282
 100%
 Party Name
 Count
 Florida Democratic Party
-329,343
+329,348
 NO PARTY AFFILIATION
-242,224
+242,228
 Republican Party Of Florida
-229,261
+229,266
 Independent Party of Florida
 19,095
 Boricua Party
@@ -219,9 +219,9 @@ Jeffersonian Party of Florida
 MGTOW Party
 6
 Total
-835,268
+835,282
 Vote By Mail Standing Request Totals
-as of 12/25/2026
+as of 12/26/2026
 Election Name
 Count
 Permanent VBM requests 2027-2028
