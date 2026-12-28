@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-27T14:56:56Z",
-  "html_sha256": "8fc31cfaab05e7f732db8702d9ff1bf8d80fa41f3b8150bdd9bff5a247b1f603",
+  "fetched_at": "2026-12-28T18:18:02Z",
+  "html_sha256": "f983081f0b92a4a4e0d9e31f798b8427cc57c63cc764f635766ee66860dc4d64",
   "text_sha256": "34c844c87be9e7ae021391c4977678037b119d04be2365902a4f3a25358b598f",
-  "byte_size": 55934,
+  "byte_size": 55955,
   "title": "Military and Overseas Citizens Voting | Broward County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

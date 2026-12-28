@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-27T14:56:56Z",
-  "html_sha256": "44c559fd4e7e0eef779bd70f96c80647b2ed7e9675d83ebb7ee6552371ab65d9",
+  "fetched_at": "2026-12-28T18:18:02Z",
+  "html_sha256": "009ee4bff7f91bfdb20993659d6367a738d4dcd9eae2e5ffc5936e4e1054cb70",
   "text_sha256": "8358932e57779e72d343c1bb948504c28525795186f26aebd7d22fd15003e72a",
-  "byte_size": 122111,
+  "byte_size": 122167,
   "title": "Polling Place Info | Highlands County Supervisor of Elections | Sebring, FL",
   "noncitizen_voting": {
     "present": false,

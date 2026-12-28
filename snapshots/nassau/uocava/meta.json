@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-27T14:56:56Z",
-  "html_sha256": "1c2f3fbce03f28c1ab620ac87d98cc3555f317eb05ac02d8b434f55b261bf273",
+  "fetched_at": "2026-12-28T18:18:02Z",
+  "html_sha256": "08cd6a285fc6720abd1adb052df09320049b1401fb272c34c3b996166081a657",
   "text_sha256": "8b063f8f31b3e255fc47a91946cf756b26e0190fc61253919b660951e02180f5",
-  "byte_size": 105627,
+  "byte_size": 105631,
   "title": "Military Overseas Voters Resources | Nassau County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

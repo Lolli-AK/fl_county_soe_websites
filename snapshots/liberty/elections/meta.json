@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-27T14:56:56Z",
-  "html_sha256": "293bd0bb811167097f784903308330b8868ef3d696869fd0d9a8a1862fcee62b",
-  "text_sha256": "3ff700fa6f9c54b7912f82af1ead1671a17d91010af6ecbef05babad5caf74b4",
-  "byte_size": 58203,
+  "fetched_at": "2026-12-28T18:18:02Z",
+  "html_sha256": "8527724f5c7570ce75577fbbcb5b29cd08c42bff11b6280a04b0d7cad40cdadb",
+  "text_sha256": "678a34fc68605b8b7f1b4740a97dd8939bc28edfcb68e6f6e9bd4197fb853cd7",
+  "byte_size": 61090,
   "title": "Election Dates – Liberty County (FL) Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,
@@ -21,9 +21,11 @@
     "count": 0
   },
   "uocava": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "uocava"
+    ],
+    "count": 3
   },
   "error": null
 }
