@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-28T18:18:02Z",
-  "html_sha256": "a43705bf9d6c65f0042bc538a21ae605488b84066d31e6782b86a12962da19a2",
+  "fetched_at": "2026-12-29T16:04:37Z",
+  "html_sha256": "edd4b0b924cd70dd057d1368ac0d51a7652ca96d37998fe32d575cf25b8690c7",
   "text_sha256": "8087d984d9a2dc97ae56fd157b70e449563bcaf1602e3394ae2f23aedba0977b",
-  "byte_size": 35270,
+  "byte_size": 35247,
   "title": "Voter Information",
   "noncitizen_voting": {
     "present": false,

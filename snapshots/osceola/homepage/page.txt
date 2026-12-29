@@ -169,9 +169,9 @@ Learn More
 Democrats
 73,566
 Republicans
-85,237
+85,241
 Other Parties
-246,686
+246,690
 Total Registered
 Active Registered Voters
 Active Registered Voters as of 10/5/25
@@ -198,7 +198,6 @@ Hours: M-F 8am – 5pm
 Supervisor of Elections Mary Jane Arrington
 P: 407-742-6000
 TDD: 1-800-955-8771
-E:
-[email protected]
+E: soe@voteosceola.gov
 Copyright Ⓒ Osceola County Supervisor of Elections. All Rights reserved.
 Website by Vast

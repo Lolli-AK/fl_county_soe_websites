@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-28T18:18:02Z",
-  "html_sha256": "a62dd1de9efec0b05221fe73f8b367aa63a0b6a218b3a6b43eff92ed14cd60d3",
+  "fetched_at": "2026-12-29T16:04:37Z",
+  "html_sha256": "e3346ee52dd93080014a91e731a976de11882a35b49ad9b85bc2c634e838a7d3",
   "text_sha256": "72ddb61946f96883acf71bb9211245bfec100d32b4d7678f1220326d83e09024",
-  "byte_size": 37039,
+  "byte_size": 37016,
   "title": "Early Voting",
   "noncitizen_voting": {
     "present": false,

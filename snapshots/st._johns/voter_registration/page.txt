@@ -10,6 +10,7 @@ Registration Statistics
 2026
 Financial Disclosure
 News & Legal Notices
+2027
 2026
 2025
 2024
@@ -62,7 +63,6 @@ Candidates
 Voter Bill of Rights
 Voter Responsibilities
 Community Outreach
-Voter Education Materials
 Voter Guide
 Current Elected Officials
 Candidate Information
@@ -98,6 +98,7 @@ Registration Statistics
 2026
 Financial Disclosure
 News & Legal Notices
+2027
 2026
 2025
 2024
@@ -150,7 +151,6 @@ Candidates
 Voter Bill of Rights
 Voter Responsibilities
 Community Outreach
-Voter Education Materials
 Voter Guide
 Current Elected Officials
 Candidate Information
@@ -174,7 +174,6 @@ English
 ), (
 Español
 ) to your Supervisor of Elections Office.
-﻿
 Registration forms are available on our website, at any Elections office, driver license office, public libraries, public assistance agencies (HRS), armed forces recruitment offices, and government offices including:
 St. Johns County Tax Collector Offices
 St. Johns County Public Libraries Branch Locations

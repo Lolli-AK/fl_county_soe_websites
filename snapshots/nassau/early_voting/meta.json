@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-28T18:18:02Z",
-  "html_sha256": "d530feba0d0c47af2414eccc03bfeb90d3fd326fb5161fded223e4e8e869b0e5",
+  "fetched_at": "2026-12-29T16:04:37Z",
+  "html_sha256": "769c7f28bdbecffe4f95915854c5dd72f90b33a26701ce1006d84efe2e2dd18a",
   "text_sha256": "bb1f4ec392676ec3ed055bef7a1707f87654b662dc2a5ef1d264f5933c087e45",
-  "byte_size": 87698,
+  "byte_size": 87712,
   "title": "Early Voting Info | Nassau County Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,
