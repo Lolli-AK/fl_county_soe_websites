@@ -2,19 +2,18 @@
   "county": "Sumter",
   "page_type": "homepage",
   "requested_url": "https://elections.sumtercountyfl.gov",
-  "final_url": "https://elections.sumtercountyfl.gov/",
+  "final_url": "https://elections.sumtercountyfl.gov",
   "redirect_chain": [
-    "https://elections.sumtercountyfl.gov",
-    "https://elections.sumtercountyfl.gov/"
+    "https://elections.sumtercountyfl.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-29T16:04:37Z",
-  "html_sha256": "1dd231203a1e8bc443cc6cdfc8e7873a0d16fc42e634e0dc4f75ee2b58312210",
-  "text_sha256": "fe6ef42591c7d5410b86a055b68c9a18c4e9c21c5d95bf1a7bacae3bb5e040d9",
-  "byte_size": 77704,
+  "fetched_at": "2026-12-30T15:39:02Z",
+  "html_sha256": "6a47b422aee9cb5b838a945b5e46c543c054d71e65ba354657375695a16f0196",
+  "text_sha256": "03481b6a97c318d4e5328a0544d2d7b3615484074fe09da2cd96a8c2e20891f7",
+  "byte_size": 71812,
   "title": "Sumter County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

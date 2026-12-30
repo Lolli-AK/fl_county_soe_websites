@@ -1,4 +1,5 @@
 Collier County Elections, FL | Official Website
+This website is AudioEye enabled and is being optimized for accessibility. To open the AudioEye Toolbar, press "shift + =". Some assistive technologies may require the use of a passthrough function before this keystroke. For more information, activate the button labeled "Explore your accessibility options".
 Skip to Main Content
 Voters
 Election Info
@@ -44,15 +45,19 @@ News
 PUBLIC NOTICE: Announcement of Book Closing for Voter Registration
 Pursuant to 97.055, Florida Statutes, to vote on the Tuesday, February 2, 2027, City of Naples Special Election, you must be registered to vote by 12:00 a.m. (midnight), Monday, January 4, 2027.
 Read on...
+about
+Collier County Supervisor of Elections Begins First Mailing of Vote-by-Mail Ballots to Domestic Vote
+Collier County, Fla.— December 30, 2026: There are two ways to vote in the upcoming 2027 City of Naples Special Election. Voters can vote in person at their designated polling location on Election Day, February 2, or they can vote by mail.
+Read on...
+about
 The Voter Registration Deadline for the 2027 City of Naples Special Election is January 4
 Collier County, Fla. — December 28, 2026: The deadline to register to vote for the 2027 City of Naples Special Election is Monday, January 4, 2027.
 Read on...
-More Than a Polling Place: Our Partners in Elections
-Election administration involves hundreds of people, countless moving parts and months of preparation. It also requires some things that cannot be stored in our operations center or delivered on a truck, and that is the community
-Read on...
+about
 /CivicAlerts.aspx
 Upcoming Events
 December 2026
+Calendar
 S
 M
 T
@@ -133,3 +138,4 @@ Loading
 Do Not Show Again
 Close
 []
+Explore your accessibility options

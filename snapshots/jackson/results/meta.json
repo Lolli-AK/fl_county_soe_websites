@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-29T16:04:37Z",
-  "html_sha256": "0cdb5be95f4d9df1d8583223eb0638103d5c932e2f4a58be59a9ecfc12ce8dae",
+  "fetched_at": "2026-12-30T15:39:02Z",
+  "html_sha256": "12b096a0a4712d9b7ccc014236d43953ad8e622c39165f7c4d4115515158e400",
   "text_sha256": "9a3a3fe3d6017fa1c4ffc66a7cbb4503a6d288f5023ba8d890a628ee3949df94",
-  "byte_size": 61019,
+  "byte_size": 61040,
   "title": "Election Results – Jackson County (FL) Supervisor of Elections",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-29T16:04:37Z",
-  "html_sha256": "b8ac85c8d9f96bdca434970ff94e3f912af7876ec7b5c3dee406cca70f437b6f",
-  "text_sha256": "5c4ac6643ce99cd7894e2d25549750466f8d0d2820bbcfd19109bfa7e6def250",
-  "byte_size": 57988,
+  "fetched_at": "2026-12-30T15:39:02Z",
+  "html_sha256": "165eee1a878ea7852ebc60ea960cbd408e9f2ed063622ae5afb519a74fe35557",
+  "text_sha256": "e4ca71845e3feb809ec6329ba9a7fe7048596f64d995b1be7516d50faa8acaa3",
+  "byte_size": 55896,
   "title": "Early Voting & Election Dates",
   "noncitizen_voting": {
     "present": false,
@@ -25,7 +25,7 @@
     "terms": [
       "military_overseas_voter"
     ],
-    "count": 3
+    "count": 1
   },
   "error": null
 }

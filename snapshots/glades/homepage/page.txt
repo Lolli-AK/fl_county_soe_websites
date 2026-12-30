@@ -99,11 +99,11 @@ Precinct District Assignments
 Public Notices
 Voting System Post-Election Audit Report
 [rotating image slideshow removed for determinism]
-Active Registered Voters as of 12/29/2026:
-Dem: 1,467
-Rep: 4,222
-Oth: 1,350
-Total: 7,039
+Active Registered Voters as of 12/30/2026:
+Dem: 1,466
+Rep: 4,237
+Oth: 1,354
+Total: 7,057
 Register to Vote
 Election Dates
 Polling Location
@@ -203,10 +203,13 @@ Christmas-Office Closed
 29
 30
 31
+1
 BOCC Meeting - CANCELED
 12/28/2026 - 12/28/2026
 6:00 PM - 8:00 PM
 500 Ave J., Moore Haven, FL 33471
+New Year's Day-Office Closed
+12/31/2026 - 1/1/2027
 Event Type:
 All Events
 Test
