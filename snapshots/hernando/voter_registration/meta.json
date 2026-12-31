@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "headless",
   "external": false,
-  "fetched_at": "2026-12-30T15:39:02Z",
-  "html_sha256": "2d4ff6ac2d043d5ac794cd36b8426fdbfeec299bb2c1308d6deb3e6e0a6f49c6",
-  "text_sha256": "c2e75af3fe21c27e22c921db1481a8bfa88628bb22b5ceec963dd138c152af47",
-  "byte_size": 69203,
+  "fetched_at": "2026-12-31T15:52:19Z",
+  "html_sha256": "834bf775d03f7df40f7267a8b6cd2801341930474e35ad8debbd50c3ebff084f",
+  "text_sha256": "a88f2acb09fb185334924546db8f9ba10b8520beda9d38979ce4aabc85e6204a",
+  "byte_size": 57612,
   "title": "Online Voter Registration | Hernando County SOE, FL",
   "noncitizen_voting": {
     "present": false,
@@ -25,7 +25,7 @@
     "terms": [
       "military_overseas_voter"
     ],
-    "count": 3
+    "count": 2
   },
   "error": null
 }

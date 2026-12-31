@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-30T15:39:02Z",
-  "html_sha256": "766d8bf420be26e1dde8fa6121a28ca44e990c914fbf38230eb5d3a512bec58d",
+  "fetched_at": "2026-12-31T15:52:19Z",
+  "html_sha256": "3a0ca63c7e17769c08c3ea929ce68409527983365ab239bf206b369a1811b2c3",
   "text_sha256": "84f2643fbc4b32723af9f072a3019a499d66da362eef064d1bd3f5c1e488a38a",
-  "byte_size": 112195,
+  "byte_size": 112131,
   "title": "Precinct Locations | Citrus County Elections, FL",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-30T15:39:02Z",
-  "html_sha256": "5cb96594bab1a8cd2398344faa2d627d663ad856895ec1d76875f3afc3f52b5e",
+  "fetched_at": "2026-12-31T15:52:19Z",
+  "html_sha256": "d1582ae0a261e7f0cb75f2cc0d6cb67fbe60e745fb1890d5831b582c5650a970",
   "text_sha256": "6bcbe44d6250b6a4382cdd5624db32b709df0da2d0dc51a2a91ec333bcc5d7b5",
-  "byte_size": 149302,
+  "byte_size": 149306,
   "title": "Register to Vote | St. Augustine, FL",
   "noncitizen_voting": {
     "present": false,

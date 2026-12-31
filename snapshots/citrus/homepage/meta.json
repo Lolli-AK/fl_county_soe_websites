@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-30T15:39:02Z",
-  "html_sha256": "82b663465cb603d7999c36bc07c227c269df60a5046a148a96f46c0624aa514d",
+  "fetched_at": "2026-12-31T15:52:19Z",
+  "html_sha256": "65ad252b62e81714871faf9933db28d9184a2d5b38996cec51b775aec639d79a",
   "text_sha256": "cb4159fbb36eaec93b10755420a34079b547055aa09a91b92d30f2de49496cd6",
-  "byte_size": 125006,
+  "byte_size": 124942,
   "title": "Citrus County Elections, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-30T15:39:02Z",
-  "html_sha256": "273283e6152da1cad823de813b38b2963afc12f3a437ff86ccb084cffb302282",
+  "fetched_at": "2026-12-31T15:52:19Z",
+  "html_sha256": "b7f2b8c81398cd487c762966413ec2b855bbcfe014bc85fd1f25613f92a46b6a",
   "text_sha256": "8ddeba68951ede926ce4880ddb08723c9773a49a7d3bc3ef61c8f24d047f0579",
-  "byte_size": 107453,
+  "byte_size": 107389,
   "title": "2026 Early Voting Sites & Schedule | Citrus County Elections, FL",
   "noncitizen_voting": {
     "present": false,

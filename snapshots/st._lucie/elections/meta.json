@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-30T15:39:02Z",
-  "html_sha256": "e7f8b840a2f2133b21630ceda77eddbb3289b040a60a6cf5b43f2505d416ff31",
+  "fetched_at": "2026-12-31T15:52:19Z",
+  "html_sha256": "5242f31189e5ad7caf1459e4ea08b7c60ceff24564eab0938e1887c0d769ecb5",
   "text_sha256": "a17f9a9c55f0a245df83dba90c3cd391252c0af5288893b295e72e962d1433f4",
-  "byte_size": 47680,
+  "byte_size": 47769,
   "title": "St. Lucie Supervisor of Elections, FL",
   "noncitizen_voting": {
     "present": false,

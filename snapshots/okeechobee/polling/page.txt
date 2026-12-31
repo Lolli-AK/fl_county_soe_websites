@@ -1,11 +1,11 @@
 Sample Ballots – Okeechobee County, FL
 Skip to content
-Active Registered Voters as of 12/30/2026:
-Dem: 4,495
-Rep: 12,725
-Oth: 942
-NPA: 3,229
-Total: 21,391
+Active Registered Voters as of 12/31/2026:
+Dem: 4,493
+Rep: 12,732
+Oth: 944
+NPA: 3,227
+Total: 21,396
 Home
 Voter Information
 Update Your Voter Registration Information
@@ -47,6 +47,7 @@ Candidate File Access
 Candidate & Committee Financial Reports
 Committee Forms
 Committee Login
+Payment Portal
 Your Elected Officials
 Elected Officials
 Local Government
@@ -93,6 +94,7 @@ Candidate File Access
 Candidate & Committee Financial Reports
 Committee Forms
 Committee Login
+Payment Portal
 Your Elected Officials
 Elected Officials
 Local Government
@@ -140,6 +142,7 @@ Candidate File Access
 Candidate & Committee Financial Reports
 Committee Forms
 Committee Login
+Payment Portal
 Your Elected Officials
 Elected Officials
 Local Government
@@ -176,12 +179,12 @@ elections@voteokeechobee.gov
 Contact Us Form
 Site powered by
 SOE Software
-Active Registered Voters as of 12/30/2026:
-Dem: 4,495
-Rep: 12,725
-Oth: 942
-NPA: 3,229
-Total: 21,391
+Active Registered Voters as of 12/31/2026:
+Dem: 4,493
+Rep: 12,732
+Oth: 944
+NPA: 3,227
+Total: 21,396
 General Election Sample Ballots
 ENGLISH
 SPANISH

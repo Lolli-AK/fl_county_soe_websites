@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-30T15:39:02Z",
-  "html_sha256": "c387a9971788c4a5cf3118d9d01366bb5da790ec822d7724eef84cecacca5172",
+  "fetched_at": "2026-12-31T15:52:19Z",
+  "html_sha256": "002d67ed270526561ee1a4daca8593724c782873cd2bd13b85fb1d3b93d3d0b5",
   "text_sha256": "f3727c71a5efb68d808a5e0446907a8f8ac080de16a66eec6e8e8c9898658c4b",
-  "byte_size": 102594,
+  "byte_size": 102530,
   "title": "Uniformed & Overseas Citizens Absentee Voting Act (UOCAVA) | Citrus County Elections, FL",
   "noncitizen_voting": {
     "present": false,
