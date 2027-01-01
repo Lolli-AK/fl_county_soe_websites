@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "1522d61e013903115567ee888705569a2156e2026ee37ffe8d88d7bac1984b0b",
-  "text_sha256": "e4fa0491287c5e8bc3df132d1378ff8f8516d355ebd55f08228d69069e4b6500",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "ebd50332a20457971e3625c6e2e4bd867156a435375005b48f5c47936c40e878",
+  "text_sha256": "86bf4e1f7457d10cf5a122955d29d294bf6b60a0e35424f9d8ce11dc5db6f530",
   "byte_size": 73428,
   "title": "Voting Locations | Union County Supervisor of Elections",
   "noncitizen_voting": {

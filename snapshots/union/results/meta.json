@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "d54ba0aeba5f2b13bbff0958247bfe22612a9e2241f258e14788bc10b32637d4",
-  "text_sha256": "f8cb611ad908e6f60f68c090d1d9da40887e3e62f7840c220d53ba7c2d190edc",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "993ca3d50c6cd6fc50eb07ecd34e01d6dca489f01ea05ff197510b6863a14742",
+  "text_sha256": "ba9f5aeb70c13a015449ec5799c90329917d50995b0dab86f1906eaf8b2accda",
   "byte_size": 71601,
   "title": "Election Results | Union County Supervisor of Elections",
   "noncitizen_voting": {

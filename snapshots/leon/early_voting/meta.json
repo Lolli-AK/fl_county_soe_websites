@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "bf77d54d5b6fbd526e05ad37ec7131c920cd717d1d06f810cab69b5d63ff85c2",
-  "text_sha256": "5dd7e6f1152c91e065d1ba6e444310af2b41102b7c35ecc2e8ca62297834ae56",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "fe841054a86d0889796566392e0b87c1954c6b771bed198cd548b41a59979300",
+  "text_sha256": "0a34a603930b4b2e86b42ca12219284889d2fdc817b24fbbb762d41bf28671ac",
   "byte_size": 121033,
   "title": "Early Voting Locations Map",
   "noncitizen_voting": {

@@ -44,7 +44,7 @@ Additional Info...
 Additional Info...
 View All News
 /CivicAlerts.aspx
-December 2026
+January 2027
 S
 M
 T
@@ -52,8 +52,11 @@ W
 T
 F
 S
+27
+28
 29
 30
+31
 1
 2
 3
@@ -87,8 +90,12 @@ S
 31
 1
 2
-Thu, Dec. 31
-Office Closed
+3
+4
+5
+6
+Fri, Jan. 1
+New Year's Day (Office Closed)
 View All Events
 /Calendar.aspx
 Marion County Election Center

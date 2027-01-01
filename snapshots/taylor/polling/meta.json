@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "2e586c3568c8082ff92ad1aa3fc5605dd6bd449090f365121ab7901f287710ce",
-  "text_sha256": "97be9dc6bb71b5fd320123de14976360f48c3496c30abfc2d8b486194742ab67",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "13f5cea885dc5f413ed4912e58e3f39663f3a1f38e1d46ca2c3f3cd3957ffae3",
+  "text_sha256": "e02e94ed56164981f3e07d4405a4f4c41091ce79631504f608ff90d92cb3add3",
   "byte_size": 69458,
   "title": "Where to Vote in Person",
   "noncitizen_voting": {

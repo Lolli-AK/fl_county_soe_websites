@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "4463fe598a0b73b5d2dbf95b75ff05a5f52968f94e7f8e677b83f2b9d8ecd1f5",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "1dbd52a787764abd588a04742aa714749bb4a69865ce92fbaaa30ec54aaa81e1",
   "text_sha256": "cd55db6af25c7e71819a529a51f905761a1022b7037911a11c7fcbc5cf522986",
-  "byte_size": 119992,
+  "byte_size": 119962,
   "title": "Brevard County Supervisor of Elections > Voter Information > Register to Vote",
   "noncitizen_voting": {
     "present": false,

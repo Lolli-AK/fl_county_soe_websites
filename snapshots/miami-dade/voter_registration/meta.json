@@ -10,15 +10,17 @@
   "content_type": "text/html;charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "7daff369ee3472c0e28add9a5b19a6c70eebfe8dda358963f803a16b15ccb1e4",
-  "text_sha256": "c5618fb651cf4be11a1d590a353700dba0237f718e68ae5c469bf2d41f72ffca",
-  "byte_size": 72305,
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "97e9074282a0d1a7e5b2637dcc513522d18781213bd03449310323b6d620a9ed",
+  "text_sha256": "2772f9be1f926c4e932f3ab0bce978600656248cf36f6e58f9e46a4773bb2295",
+  "byte_size": 74442,
   "title": "Register to Vote",
   "noncitizen_voting": {
-    "present": false,
-    "terms": [],
-    "count": 0
+    "present": true,
+    "terms": [
+      "proof_of_citizenship"
+    ],
+    "count": 1
   },
   "uocava": {
     "present": true,

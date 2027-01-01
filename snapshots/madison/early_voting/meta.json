@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "8649429d17d2354ca473f8a0c328074fa9e5d3123b5a1c57fee4315077be9a0a",
-  "text_sha256": "55887ffcf4c49d1943afb713f17612ef73b65ed999d1db590cb25a963c931e99",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "af0ef4bdcbf7be293c1ebc866e8d0e73da2f21555b462749ad1d6f2e7cedefa1",
+  "text_sha256": "6b46220de4f9da3dcedde68cb3973e01f6c25f5ad09462ba05831adf6febdb2b",
   "byte_size": 60580,
   "title": "Vote Early",
   "noncitizen_voting": {

@@ -121,7 +121,7 @@ Who Can Register to Vote?
 Anyone who is at least 18 years old
 Though you can pre-register at 16 years old.
 Any United States citizen
-You can register right after you’ve become a citizen.
+You can register to vote after you become a citizen.  Your citizenship status must be verified prior to voting in an election.
 A Miami-Dade County resident
 There is no length of time you must live in the county as long as you register at least 29 days before the election in which you wish to vote.
 Who Cannot Register to Vote?
@@ -178,12 +178,16 @@ Voter Registration Application
 Español
 ) (
 Kreyòl
-), which must include your full name, address, date of birth, new party affiliation (if applicable), Florida Driver License number, Florida Identification number, or last four digits of your Social Security number and original signature.
+). You will need to provide your full name, new address, date of birth, signature (written requests only), either your Florida Driver License number, Florida Identification number, or last four digits of your Social Security.
 A change to a voter's party affiliation must be made 29 days before an election, if the election is for the purpose of nominating a political party nominee.
 Voter Registration Roll Removal Request
 Miami-Dade County registered voters can request to be removed from the voter registration rolls by submitting a signed
 Request to be Removed Form
 . The completed form may be returned by mail, email, fax or in person to the Miami-Dade Supervisor of Elections.
+When making an Address, Political Party, or Name change, your citizenship status will need to be verified if it has not been confirmed in our records.
+View a list of
+acceptable proof of citizenship documents
+.
 Voter Registration List Maintenance Activities FAQs
 Supervisors of Elections are required to conduct annual voter registration list maintenance activities to protect the integrity of the electoral process by ensuring accurate and current voter registration records in the Florida Voter Registration System.
 WHAT LAWS GOVERN VOTER LIST MAINTENANCE ACTIVITIES?
@@ -308,6 +312,7 @@ Featured Links
 Voters with Special Needs
 Current Precincts, Districts and Municipalities
 Petition Amendments, Initiatives and Referendums
+Payment for Documents and other Requests
 Resources
 Florida Division of Elections
 Florida Elections Commission

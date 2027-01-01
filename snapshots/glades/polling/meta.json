@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "53e0a33595ac16c2ff80d71d2b69acbcd5296d8900e0f379f906556433e783c5",
-  "text_sha256": "b92bd5e5f621659cae176ed08a4f72b87ba7b0b804fea4befd639a5576ddf230",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "efd1fcad6eecf177a8630dfe9ce9d9937a8d60c739a350b5c599f7197be51e42",
+  "text_sha256": "92d57637aaa4d111f765c2b31c46dd41ddc5d1e3f0877a6a14f27e2523f4f5ef",
   "byte_size": 61347,
   "title": "Precinct Finder – Glades, FL",
   "noncitizen_voting": {

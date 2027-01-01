@@ -149,7 +149,9 @@ Complete the following Florida Voter Registration Application. Then print it, si
 302 N Wilson St, Ste 102,
 Crestview, FL 32536-3474
 Print Paper Registration Form:
-English
+English (Effective January 1, 2027)
+Spanish (Effective January 1. 2027)
+English (use Prior to January 1, 2027)
 Important Information
 If you are registering for the first time by mail, please read the directions on the voter registration form carefully. There are additional requirements for providing a copy of identification along with your form if you are not eligible for one of the exemptions listed below:
 Persons 65 years of age or older
@@ -199,7 +201,7 @@ Monday - Friday
 8:00 am to 5:00 pm
 Email
 [email protected]
-©2026 Okaloosa County Supervisor of Elections.
+©2027 Okaloosa County Supervisor of Elections.
 All rights reserved.
 |
 Privacy Policy

@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "95c29d0c82c4822018a4815e5d2ad36fc6ac50bafe946dd6d5f58b70d7d857be",
-  "text_sha256": "7e3035c00907b295d0ca09f684fdbdf5b96bbb0a0d9080e2a7107ec81f51b927",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "c2dd914e38bcf37718d28fc8bd7d64ec6afe07ccd156cb06536d38257fb604dc",
+  "text_sha256": "3816f85cbd1324b34375287148e70a4447952c6e57c906fa656195f34e9671e6",
   "byte_size": 56461,
   "title": "Voting Locations | Jefferson County Supervisor of Elections",
   "noncitizen_voting": {

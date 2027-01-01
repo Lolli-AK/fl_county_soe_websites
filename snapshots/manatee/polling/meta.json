@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "0af7f68d93158a8bf7e6707de3c10299f0e57a15c756a5161725c8b4ff89fd99",
-  "text_sha256": "edc834f1e76ad5edda666523ef3cfd41a3024eec00fe3ff90782417e77d27891",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "eaf9d5810d2bb2f2ec47e6340dc9b52002dd4f79c0e5afdcdb156535e555437a",
+  "text_sha256": "d5ae6b839c1d315c83415b94db177cf9a98bad9d1dffb310bcd6093a6baba4f3",
   "byte_size": 95847,
   "title": "Polling Locations - Vote Manatee",
   "noncitizen_voting": {

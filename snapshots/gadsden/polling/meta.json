@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "9fdcd50b6f2bbcec299eab6d0f1b658792c4374582b7dccc36e9e72a140deab1",
-  "text_sha256": "ef6ca0d9e1238dcd560e884709303136dc8977cbc76f80bbbcc0a1dd8faaefe0",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "b16d95e99b3d7375af18d08f69dbb772bc613bb9b5d3b5002fb203db72e574b1",
+  "text_sha256": "85110aef22d23a51fa987ed2a2334393c1bb5bc410e4ad75ec330858c7f07c9a",
   "byte_size": 60511,
   "title": "Precinct Lookup – Gadsden County Supervisor of Elections",
   "noncitizen_voting": {

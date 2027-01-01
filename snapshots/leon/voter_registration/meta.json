@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2026-12-31T15:52:19Z",
-  "html_sha256": "908a8161f0bebc52a969c5ebcc912254945fe7d2ac131937002e388d5010e1b6",
-  "text_sha256": "02a264e4ee93b2872d98e4971fc007fa4a97c59455c0db0ea12a04a22112e2e3",
+  "fetched_at": "2027-01-01T16:14:32Z",
+  "html_sha256": "06d88d86e33d5f592a8aaaa021977f4022fda25a19c61279c7bca386768c42a5",
+  "text_sha256": "9588894b30b43379600c80a332d69e82418b4e0cf55c34e9baa5617d27433029",
   "byte_size": 147246,
   "title": "Update Your Registration",
   "noncitizen_voting": {
