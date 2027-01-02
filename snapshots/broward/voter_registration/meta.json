@@ -10,10 +10,10 @@
   "content_type": "text/html; charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2027-01-01T16:14:32Z",
-  "html_sha256": "bc5c1e302b3df9a5771ecf9fd74beea5161b66e455627510ac90e48034893a39",
+  "fetched_at": "2027-01-02T14:56:18Z",
+  "html_sha256": "31bebb188ca6c1fca8a88edff33c060a5dbe20fe3511c4733b68b06526fefca7",
   "text_sha256": "e0e826a096bf344b6aca6b8f026e1486add40bfbb3ee9547421d136aef5ce007",
-  "byte_size": 88736,
+  "byte_size": 88679,
   "title": "How to Register",
   "noncitizen_voting": {
     "present": false,

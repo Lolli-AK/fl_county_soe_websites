@@ -59,12 +59,6 @@ View All Election Dates
 /Calendar.aspx
 Office SCHEDULE
 Jan
-1
-Offices Closed - New Year's Day
-Elections offices are closed in observance of New Year's Day.
-Offices Closed - New Year's Day
-Read on...
-Jan
 18
 Offices Closed - Martin Luther King Jr. Day
 Elections offices are closed in observance of Martin Luther King Jr. Day.
@@ -75,6 +69,12 @@ Feb
 Offices Closed - Presidents Day
 Elections offices are closed in observance of Presidents Day.
 Offices Closed - Presidents Day
+Read on...
+May
+24
+Offices Closed - Memorial Day
+Elections offices are closed in observance of Memorial Day.
+Offices Closed - Memorial Day
 Read on...
 View All Office Dates
 /Calendar.aspx

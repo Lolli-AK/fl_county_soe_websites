@@ -2,19 +2,18 @@
   "county": "Duval",
   "page_type": "homepage",
   "requested_url": "https://www.duvalelections.gov",
-  "final_url": "https://www.duvalelections.gov/",
+  "final_url": "https://www.duvalelections.gov",
   "redirect_chain": [
-    "https://www.duvalelections.gov",
-    "https://www.duvalelections.gov/"
+    "https://www.duvalelections.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2027-01-01T16:14:32Z",
-  "html_sha256": "f6ef8bdf9d073cf6f1b51b8e58fc16cbd1135340d129d571887ad39f8f64aed3",
-  "text_sha256": "45b66bbbcb341b782d064db44f0409586982e4792a2fd16939bc65d3e2260058",
-  "byte_size": 100074,
+  "fetched_at": "2027-01-02T14:56:18Z",
+  "html_sha256": "01fa098893becefb89df0b3a3c395f1a35f7f4d129d4bdf8fa5566ac94f2acc6",
+  "text_sha256": "a5176203e73ee531e0ae99ac18d5effb073ba70fca31f63e7635e513af6f0980",
+  "byte_size": 73381,
   "title": "Duval County Elections, FL Official Website | Official Website",
   "noncitizen_voting": {
     "present": false,

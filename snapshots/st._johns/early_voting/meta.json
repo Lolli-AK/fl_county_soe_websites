@@ -10,10 +10,10 @@
   "content_type": "text/html;charset=utf-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2027-01-01T16:14:32Z",
-  "html_sha256": "2844b2ad458037995f522942269421791ec3d3199375c63c16b224e47d88947f",
+  "fetched_at": "2027-01-02T14:56:18Z",
+  "html_sha256": "1a811316730f8295255299d2b468a2a7a667f61d4a4808c4a7cf614bca3a8ced",
   "text_sha256": "7f837b22bb9d0a545e8d58aa013ff20f3a34ecba82f885cfcb0a3fd2e1371d8c",
-  "byte_size": 132703,
+  "byte_size": 132699,
   "title": "Ways to Vote",
   "noncitizen_voting": {
     "present": false,

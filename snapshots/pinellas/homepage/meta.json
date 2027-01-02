@@ -2,19 +2,18 @@
   "county": "Pinellas",
   "page_type": "homepage",
   "requested_url": "https://www.votepinellas.gov",
-  "final_url": "https://www.votepinellas.gov/",
+  "final_url": "https://www.votepinellas.gov",
   "redirect_chain": [
-    "https://www.votepinellas.gov",
-    "https://www.votepinellas.gov/"
+    "https://www.votepinellas.gov"
   ],
   "http_status": 200,
   "content_type": "text/html; charset=utf-8",
-  "render_mode": "headless",
+  "render_mode": "plain",
   "external": false,
-  "fetched_at": "2027-01-01T16:14:32Z",
-  "html_sha256": "b1c5e6ff2e938e72fefac9973d35b01cb3a6ab14375a63444ad4ed8e2ea940e4",
-  "text_sha256": "e1d91789f19c30c64ea5ae5f1c0ed61342f1b15789b5d7a1415f949beac287ba",
-  "byte_size": 83361,
+  "fetched_at": "2027-01-02T14:56:18Z",
+  "html_sha256": "63ad2a9f5c03759ad4de8425d6460876c5b4db5152724cbbc00ce48f66292d0c",
+  "text_sha256": "7af964c6f14e50c63f13ba9520b7812dfee60347973f5d95dd3c9ffa6da8d9d5",
+  "byte_size": 63828,
   "title": "Pinellas County Election, FL | Official Website",
   "noncitizen_voting": {
     "present": false,

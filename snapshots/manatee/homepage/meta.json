@@ -10,9 +10,9 @@
   "content_type": "text/html; charset=UTF-8",
   "render_mode": "plain",
   "external": false,
-  "fetched_at": "2027-01-01T16:14:32Z",
-  "html_sha256": "63dd65e25e407eeb084e20f1f180f800273d78651aebcfa2db909617c9039fec",
-  "text_sha256": "7b68390b337ab5f809efe0cabcd0d0ff48bd3d009f4763443d790c1a02d4811a",
+  "fetched_at": "2027-01-02T14:56:18Z",
+  "html_sha256": "6e77e11f5be84db0ee04829daaed61b9a65ec1feaf9266569862dedc191cdca1",
+  "text_sha256": "1282ee3a97b888e4e78d5c5d967efe76d445c012e94124610f7f797acf1d42b3",
   "byte_size": 145576,
   "title": "Home - Vote Manatee",
   "noncitizen_voting": {
